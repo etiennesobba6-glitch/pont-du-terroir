@@ -3,120 +3,140 @@
   "id": "s12-01",
   "fr": "Combien y en a-t-il ?",
   "en": "How many are there?",
+  "de": "Wie viele gibt es?",
   "moundang": "A kəɗəne? '"
  },
  {
   "id": "s12-02",
   "fr": "Il y en a un.",
   "en": "There is one.",
+  "de": "Es gibt eins.",
   "moundang": "A voŋno."
  },
  {
   "id": "s12-03",
   "fr": "Il y en a deux.",
   "en": "There are two.",
+  "de": "Es gibt zwei.",
   "moundang": "A gwaa"
  },
  {
   "id": "s12-04",
   "fr": "J'ai trois livres.",
   "en": "I have three books.",
+  "de": "Ich habe drei Bücher.",
   "moundang": "Ame ne liivər sai."
  },
  {
   "id": "s12-05",
   "fr": "Elle a quatre enfants.",
   "en": "She has four children.",
+  "de": "Sie hat vier Kinder.",
   "moundang": "Ako nə wee nai"
  },
  {
   "id": "s12-06",
   "fr": "Nous sommes cinq.",
   "en": "There are five of us.",
+  "de": "Wir sind fünf.",
   "moundang": "Ru za dappe."
  },
  {
   "id": "s12-07",
   "fr": "Compte jusqu'à dix.",
   "en": "Count to ten.",
+  "de": "Zähl bis zehn.",
   "moundang": "Mo kee fan ka təŋ tə vaŋno ka dai jamma"
  },
  {
   "id": "s12-08",
   "fr": "Ajoute deux à trois.",
   "en": "Add two to three.",
+  "de": "Zähle zwei zu drei dazu.",
   "moundang": "Mo rək gwaa ge tə sai."
  },
  {
   "id": "s12-09",
   "fr": "Deux plus trois font cinq.",
   "en": "Two plus three equals five.",
+  "de": "Zwei plus drei ist fünf.",
   "moundang": "Gwaa tai ne sai joŋ dappe."
  },
  {
   "id": "s12-10",
   "fr": "Dix moins quatre font six.",
   "en": "Ten minus four equals six.",
+  "de": "Zehn minus vier ist sechs.",
   "moundang": "Jamma nəə ge lal nai a soɓ yea"
  },
  {
   "id": "s12-11",
   "fr": "Trois fois quatre font douze.",
   "en": "Three times four equals twelve.",
+  "de": "Drei mal vier ist zwölf.",
   "moundang": "Sai sai zahləŋ nai a joŋ jamma tətəl gwaa."
  },
  {
   "id": "s12-12",
   "fr": "Douze divisé par trois font quatre.",
   "en": "Twelve divided by three equals four.",
+  "de": "Zwölf geteilt durch drei ist vier.",
   "moundang": "Jamma tətəl gwaa ɓəl kəsyil sai a joŋ nai."
  },
  {
   "id": "s12-13",
   "fr": "Quel est le résultat ?",
   "en": "What is the answer?",
+  "de": "Was ist das Ergebnis?",
   "moundang": "A lwaa kəɗəne?"
  },
  {
   "id": "s12-14",
   "fr": "La réponse est correcte.",
   "en": "The answer is correct.",
+  "de": "Die Antwort ist richtig.",
   "moundang": "Zyii fii ah a pəsãhe."
  },
  {
   "id": "s12-15",
   "fr": "Tu t'es trompé.",
   "en": "You made a mistake.",
+  "de": "Du hast dich geirrt.",
   "moundang": "Mo zyak ɓo."
  },
  {
   "id": "s12-16",
   "fr": "Recommence le calcul.",
   "en": "Do the calculation again.",
+  "de": "Rechne noch einmal.",
   "moundang": "Mo jin təŋ mor in lisaafi ah pəfuu."
  },
  {
   "id": "s12-17",
   "fr": "Ce nombre est grand.",
   "en": "This number is large.",
+  "de": "Diese Zahl ist groß.",
   "moundang": "Pãa fan mai a pəlii."
  },
  {
   "id": "s12-18",
   "fr": "Ce nombre est petit.",
   "en": "This number is small.",
+  "de": "Diese Zahl ist klein.",
   "moundang": "Pãa fan mai a mbiŋ."
  },
  {
   "id": "s12-19",
   "fr": "Écris le nombre en lettres.",
   "en": "Write the number in words.",
+  "de": "Schreib die Zahl in Worten.",
   "moundang": "Mo wŋəə pãa ah ne syel masyin."
  },
  {
   "id": "s12-20",
   "fr": "Les mathématiques sont intéressantes.",
   "en": "Mathematics is interesting.",
+  "de": "Mathematik ist interessant.",
   "moundang": "A pəsãh ka tan liisafi."
  }
 ]

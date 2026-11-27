@@ -36,7 +36,9 @@ function normaliser(t) {
 /* ---------- Audio : audio/<langue>/<id>.mp3 ---------- */
 function jouer(langue, id, bouton) {
   if (audioEnCours) audioEnCours.pause();
-  const a = new Audio(`audio/${langue}/${id}.mp3`);
+  const l = LANGUES.find((x) => x.code === langue);
+  const base = (l && l.audio) || `audio/${langue}`;
+  const a = new Audio(`${base}/${id}.mp3`);
   audioEnCours = a;
   bouton.textContent = "🔊";
   a.play().catch(() => {
@@ -213,6 +215,8 @@ async function init() {
     contenu.appendChild(el("p", "info", "Impossible de charger les données. Ouvre la page depuis un serveur (GitHub Pages ou localhost)."));
     return;
   }
+  const st = document.querySelector(".sous-titre");
+  if (st) st.textContent = "Phrases courantes · " + LANGUES.map((l) => l.nom).join(" · ");
   remplir(source, "fr", "langue-source");
   remplir(cible, "moundang", "langue-cible");
 

@@ -3,120 +3,140 @@
   "id": "s40-01",
   "fr": "Allô !",
   "en": "Hello!",
+  "de": "Hallo!",
   "moundang": "Alo!"
  },
  {
   "id": "s40-02",
   "fr": "Qui est à l'appareil ?",
   "en": "Who is calling?",
+  "de": "Wer ist am Apparat?",
   "moundang": "Azu ye zah apparey ne?"
  },
  {
   "id": "s40-03",
   "fr": "C'est moi.",
   "en": "It's me.",
+  "de": "Ich bin's.",
   "moundang": "Ame yo."
  },
  {
   "id": "s40-04",
   "fr": "Comment vas-tu ?",
   "en": "How are you?",
+  "de": "Wie geht's?",
   "moundang": "Mo ga ɗəne?"
  },
  {
   "id": "s40-05",
   "fr": "Je t'appelle plus tard.",
   "en": "I will call you later.",
+  "de": "Ich rufe dich später an.",
   "moundang": "Me ɗii mo ga pel njee baa."
  },
  {
   "id": "s40-06",
   "fr": "Peux-tu m'entendre ?",
   "en": "Can you hear me?",
+  "de": "Kannst du mich hören?",
   "moundang": "Mo gak laa me no ne?"
  },
  {
   "id": "s40-07",
   "fr": "La communication est mauvaise.",
   "en": "The connection is poor.",
+  "de": "Die Verbindung ist schlecht.",
   "moundang": "Rezo ka pəsãh ya."
  },
  {
   "id": "s40-08",
   "fr": "Je n'ai plus de crédit.",
   "en": "I have no more airtime.",
+  "de": "Ich habe kein Guthaben mehr.",
   "moundang": "Me ka ne credi yao."
  },
  {
   "id": "s40-09",
   "fr": "Envoie-moi un message.",
   "en": "Send me a message.",
+  "de": "Schick mir eine Nachricht.",
   "moundang": "Mo pee mesazyə ge me o."
  },
  {
   "id": "s40-10",
   "fr": "J'ai reçu ton message.",
   "en": "I received your message.",
+  "de": "Ich habe deine Nachricht erhalten.",
   "moundang": "Me lwaa mesazyə ɓo ɓe."
  },
  {
   "id": "s40-11",
   "fr": "Merci pour ton appel.",
   "en": "Thank you for your call.",
+  "de": "Danke für deinen Anruf.",
   "moundang": "Soko mor ɗii ɓo mo ɗii me."
  },
  {
   "id": "s40-12",
   "fr": "Mon téléphone est déchargé.",
   "en": "My phone battery is dead.",
+  "de": "Mein Handy-Akku ist leer.",
   "moundang": "Bateri ɓe ɗər ɓo."
  },
  {
   "id": "s40-13",
   "fr": "Je recharge mon téléphone.",
   "en": "I am charging my phone.",
+  "de": "Ich lade mein Handy auf.",
   "moundang": "Me mãa telefon ɓo zah wii."
  },
  {
   "id": "s40-14",
   "fr": "Quel est ton numéro ?",
   "en": "What is your phone number?",
+  "de": "Wie ist deine Nummer?",
   "moundang": "Lamba ɓo ɗəne?"
  },
  {
   "id": "s40-15",
   "fr": "Voici mon numéro.",
   "en": "Here is my phone number.",
+  "de": "Hier ist meine Nummer.",
   "moundang": "Lamba ɓe nyẽeno."
  },
  {
   "id": "s40-16",
   "fr": "Je t'enverrai les informations.",
   "en": "I will send you the information.",
+  "de": "Ich schicke dir die Informationen.",
   "moundang": "Me pee ɓə ah ga nyii mo baa."
  },
  {
   "id": "s40-17",
   "fr": "Nous pouvons parler maintenant.",
   "en": "We can talk now.",
+  "de": "Wir können jetzt sprechen.",
   "moundang": "Təzəə̃ na gak faɓəə no."
  },
  {
   "id": "s40-18",
   "fr": "Bonne journée !",
   "en": "Have a nice day!",
+  "de": "Einen schönen Tag noch!",
   "moundang": "Mo kaa com jam."
  },
  {
   "id": "s40-19",
   "fr": "À bientôt au téléphone.",
   "en": "Talk to you soon.",
+  "de": "Bis bald am Telefon.",
   "moundang": "Na lwaa kii pə telefon baa."
  },
  {
   "id": "s40-20",
   "fr": "Au revoir !",
   "en": "Goodbye!",
+  "de": "Auf Wiedersehen!",
   "moundang": "Sai pel o."
  }
 ]

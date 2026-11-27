@@ -1,14 +1,6 @@
 [
- {
-  "code": "fr",
-  "nom": "Français"
- },
- {
-  "code": "en",
-  "nom": "English"
- },
- {
-  "code": "moundang",
-  "nom": "Moundang"
- }
+ {"code":"fr","nom":"Français"},
+ {"code":"en","nom":"English"},
+ {"code":"de","nom":"Deutsch"},
+ {"code":"moundang","nom":"Moundang"}
 ]

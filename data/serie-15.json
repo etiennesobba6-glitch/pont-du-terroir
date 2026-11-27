@@ -3,120 +3,140 @@
   "id": "s15-01",
   "fr": "Quel temps fait-il aujourd'hui ?",
   "en": "What's the weather like today?",
+  "de": "Wie ist das Wetter heute?",
   "moundang": "Cok a tə'nah ɗəne?"
  },
  {
   "id": "s15-02",
   "fr": "Il fait beau.",
   "en": "The weather is nice.",
+  "de": "Das Wetter ist schön.",
   "moundang": "Cok a pə'nyãhre."
  },
  {
   "id": "s15-03",
   "fr": "Il fait chaud.",
   "en": "It is hot.",
+  "de": "Es ist heiß.",
   "moundang": "Cok ləə ɓo."
  },
  {
   "id": "s15-04",
   "fr": "Il fait froid.",
   "en": "It is cold.",
+  "de": "Es ist kalt.",
   "moundang": "Cok pə wokki."
  },
  {
   "id": "s15-05",
   "fr": "Il pleut.",
   "en": "It is raining.",
+  "de": "Es regnet.",
   "moundang": "Bam tə tani."
  },
  {
   "id": "s15-06",
   "fr": "Il va pleuvoir.",
   "en": "It is going to rain.",
+  "de": "Es wird regnen.",
   "moundang": "Bam tə ga tə."
  },
  {
   "id": "s15-07",
   "fr": "Le soleil brille.",
   "en": "The sun is shining.",
+  "de": "Die Sonne scheint.",
   "moundang": "Com tə cooni."
  },
  {
   "id": "s15-08",
   "fr": "Le ciel est couvert.",
   "en": "The sky is cloudy.",
+  "de": "Der Himmel ist bewölkt.",
   "moundang": "Cok jiŋ ɓo."
  },
  {
   "id": "s15-09",
   "fr": "Il y a du vent.",
   "en": "It is windy.",
+  "de": "Es ist windig.",
   "moundang": "Zyak tə kuuni."
  },
  {
   "id": "s15-10",
   "fr": "Il y a de l'orage.",
   "en": "There is a thunderstorm.",
+  "de": "Es gibt ein Gewitter.",
   "moundang": "Bam masyaksuu tə tanni."
  },
  {
   "id": "s15-11",
   "fr": "La pluie est forte.",
   "en": "The rain is heavy.",
+  "de": "Der Regen ist stark.",
   "moundang": "Bam tə tan pəllii."
  },
  {
   "id": "s15-12",
   "fr": "Il fait frais ce matin.",
   "en": "It is cool this morning.",
+  "de": "Es ist heute Morgen kühl.",
   "moundang": "Cok pə wok ne zah'nan nyẽeko."
  },
  {
   "id": "s15-13",
   "fr": "La chaleur est intense aujourd'hui.",
   "en": "It is very hot today.",
+  "de": "Es ist heute sehr heiß.",
   "moundang": "Tə'nah cok ləə kal te suu ɓo."
  },
  {
   "id": "s15-14",
   "fr": "La saison des pluies a commencé.",
   "en": "The rainy season has begun.",
+  "de": "Die Regenzeit hat begonnen.",
   "moundang": "Zah bam cee ɓe."
  },
  {
   "id": "s15-15",
   "fr": "La saison sèche est arrivée.",
   "en": "The dry season has arrived.",
+  "de": "Die Trockenzeit ist da.",
   "moundang": "Kal dai ɓe."
  },
  {
   "id": "s15-16",
   "fr": "Prenez un parapluie.",
   "en": "Take an umbrella.",
+  "de": "Nehmt einen Regenschirm mit.",
   "moundang": "Mo ɓaŋ fan rii bamme."
  },
  {
   "id": "s15-17",
   "fr": "Porte un pull, il fait froid.",
   "en": "Wear a sweater; it is cold.",
+  "de": "Zieh einen Pullover an, es ist kalt.",
   "moundang": "Mo ɓoo yeri celle, cok pə wokki."
  },
  {
   "id": "s15-18",
   "fr": "Restons à l'abri de la pluie.",
   "en": "Let's stay out of the rain.",
+  "de": "Bleiben wir vor dem Regen im Trockenen.",
   "moundang": "Na kyeɓ cok kaa bamme."
  },
  {
   "id": "s15-19",
   "fr": "Quel beau temps !",
   "en": "What beautiful weather!",
+  "de": "Was für ein schönes Wetter!",
   "moundang": "Cok joŋ ɓo pə'nãh ɗəne?"
  },
  {
   "id": "s15-20",
   "fr": "J'aime ce temps.",
   "en": "I like this weather.",
+  "de": "Ich mag dieses Wetter.",
   "moundang": "Me 'yah cok mo yea nai ko."
  }
 ]

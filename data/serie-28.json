@@ -3,120 +3,140 @@
   "id": "s28-01",
   "fr": "Bonjour, je voudrais une chambre.",
   "en": "Hello, I would like a room.",
+  "de": "Guten Tag, ich möchte ein Zimmer.",
   "moundang": "Soko, me tə 'yah yaŋ swəl vaŋno."
  },
  {
   "id": "s28-02",
   "fr": "Avez-vous une chambre libre ?",
   "en": "Do you have a vacant room?",
+  "de": "Haben Sie ein freies Zimmer?",
   "moundang": "Mo nə yaŋ swəl vaŋno no ne?"
  },
  {
   "id": "s28-03",
   "fr": "Pour combien de nuits ?",
   "en": "For how many nights?",
+  "de": "Für wie viele Nächte?",
   "moundang": "Mor suŋ kəɗəne?"
  },
  {
   "id": "s28-04",
   "fr": "Je reste deux nuits.",
   "en": "I am staying for two nights.",
+  "de": "Ich bleibe zwei Nächte.",
   "moundang": "Me ga kaa suŋ gwaa."
  },
  {
   "id": "s28-05",
   "fr": "Combien coûte la chambre ?",
   "en": "How much is the room?",
+  "de": "Wie viel kostet das Zimmer?",
   "moundang": "Yaŋ vaŋno soo ah kəɗəne?"
  },
  {
   "id": "s28-06",
   "fr": "La chambre est propre.",
   "en": "The room is clean.",
+  "de": "Das Zimmer ist sauber.",
   "moundang": "Ɓər yaŋ ah tah ɓo."
  },
  {
   "id": "s28-07",
   "fr": "La chambre est confortable.",
   "en": "The room is comfortable.",
+  "de": "Das Zimmer ist bequem.",
   "moundang": "Yaŋ ah nə cok ahe."
  },
  {
   "id": "s28-08",
   "fr": "Voici la clé de votre chambre.",
   "en": "Here is the key to your room.",
+  "de": "Hier ist der Schlüssel zu Ihrem Zimmer.",
   "moundang": "Lakəle zah yaŋ ɓo nyẽeno."
  },
  {
   "id": "s28-09",
   "fr": "Le petit-déjeuner est inclus.",
   "en": "Breakfast is included.",
+  "de": "Das Frühstück ist inbegriffen.",
   "moundang": "A ne farel zah'nan gŋ."
  },
  {
   "id": "s28-10",
   "fr": "À quelle heure est le petit-déjeuner ?",
   "en": "What time is breakfast?",
+  "de": "Um wie viel Uhr gibt es Frühstück?",
   "moundang": "Farel zah'nan a ne vãm kəɗəne?"
  },
  {
   "id": "s28-11",
   "fr": "J'ai besoin d'une serviette.",
   "en": "I need a towel.",
+  "de": "Ich brauche ein Handtuch.",
   "moundang": "Me ne 'yah zyim ma tah suu."
  },
  {
   "id": "s28-12",
   "fr": "Pouvez-vous nettoyer la chambre ?",
   "en": "Can you clean the room?",
+  "de": "Können Sie das Zimmer reinigen?",
   "moundang": "Mo gak tah yaŋ ah no ne?"
  },
  {
   "id": "s28-13",
   "fr": "Il n'y a pas d'eau chaude.",
   "en": "There is no hot water.",
+  "de": "Es gibt kein heißes Wasser.",
   "moundang": "Bii cok kəka."
  },
  {
   "id": "s28-14",
   "fr": "Le Wi-Fi fonctionne bien.",
   "en": "The Wi-Fi works well.",
+  "de": "Das WLAN funktioniert gut.",
   "moundang": "Wifi a joŋ yeɓ no."
  },
  {
   "id": "s28-15",
   "fr": "Je voudrais régler la facture.",
   "en": "I would like to pay the bill.",
+  "de": "Ich möchte die Rechnung bezahlen.",
   "moundang": "Me 'yah me soo lak ahe."
  },
  {
   "id": "s28-16",
   "fr": "Voici votre reçu.",
   "en": "Here is your receipt.",
+  "de": "Hier ist Ihre Quittung.",
   "moundang": "Ɗerewol soo ah nyẽeno."
  },
  {
   "id": "s28-17",
   "fr": "Merci pour votre hospitalité.",
   "en": "Thank you for your hospitality.",
+  "de": "Danke für Ihre Gastfreundschaft.",
   "moundang": "Soko mor tə'yak nyii gwəə ɓo."
  },
  {
   "id": "s28-18",
   "fr": "J'ai passé un agréable séjour.",
   "en": "I had a pleasant stay.",
+  "de": "Ich hatte einen angenehmen Aufenthalt.",
   "moundang": "Me laa kal ɓe nyẽe pə'nyãhre."
  },
  {
   "id": "s28-19",
   "fr": "Bon séjour !",
   "en": "Enjoy your stay!",
+  "de": "Schönen Aufenthalt!",
   "moundang": "Mo kaa ne jam."
  },
  {
   "id": "s28-20",
   "fr": "Au revoir et à bientôt.",
   "en": "Goodbye and see you soon.",
+  "de": "Auf Wiedersehen und bis bald.",
   "moundang": "Me kal ɓe sai pel o."
  }
 ]

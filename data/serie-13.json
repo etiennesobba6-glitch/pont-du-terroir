@@ -3,120 +3,140 @@
   "id": "s13-01",
   "fr": "Quelle heure est-il ?",
   "en": "What time is it?",
+  "de": "Wie spät ist es?",
   "moundang": "Cok com kəɗəne?"
  },
  {
   "id": "s13-02",
   "fr": "Il est une heure.",
   "en": "It is one o'clock.",
+  "de": "Es ist ein Uhr.",
   "moundang": "Cok com vaŋno yo."
  },
  {
   "id": "s13-03",
   "fr": "Il est deux heures.",
   "en": "It is two o'clock.",
+  "de": "Es ist zwei Uhr.",
   "moundang": "Cok com gwaa yo."
  },
  {
   "id": "s13-04",
   "fr": "Il est midi.",
   "en": "It is noon.",
+  "de": "Es ist zwölf Uhr mittags.",
   "moundang": "Cok com kəsyiitətəl joŋ ɓe."
  },
  {
   "id": "s13-05",
   "fr": "Il est minuit.",
   "en": "It is midnight.",
+  "de": "Es ist Mitternacht.",
   "moundang": "Kəsyiisuŋ joŋ ɓe."
  },
  {
   "id": "s13-06",
   "fr": "Il est six heures et demie.",
   "en": "It is half past six.",
+  "de": "Es ist halb sieben.",
   "moundang": "Vãm yea ne reeta yo."
  },
  {
   "id": "s13-07",
   "fr": "Il est huit heures moins le quart.",
   "en": "It is a quarter to eight.",
+  "de": "Es ist Viertel vor acht.",
   "moundang": "Coŋ ɓo minutə jamma təl dappe ka ka vãm nama mo joŋ."
  },
  {
   "id": "s13-08",
   "fr": "Il est neuf heures et quart.",
   "en": "It is a quarter past nine.",
+  "de": "Es ist Viertel nach neun.",
   "moundang": "Vãm doraŋ ne minutə jamma təl dappe yo."
  },
  {
   "id": "s13-09",
   "fr": "Je suis en avance.",
   "en": "I am early.",
+  "de": "Ich bin früh dran.",
   "moundang": "Me kal ɓo ge pelle."
  },
  {
   "id": "s13-10",
   "fr": "Je suis en retard.",
   "en": "I am late.",
+  "de": "Ich bin spät dran.",
   "moundang": "Me zah falle."
  },
  {
   "id": "s13-11",
   "fr": "Dépêche-toi !",
   "en": "Hurry up!",
+  "de": "Beeil dich!",
   "moundang": "Mo həəre!"
  },
  {
   "id": "s13-12",
   "fr": "Attends un instant.",
   "en": "Wait a moment.",
+  "de": "Warte einen Moment.",
   "moundang": "Mo byak njee ɗao."
  },
  {
   "id": "s13-13",
   "fr": "Prends ton temps.",
   "en": "Take your time.",
+  "de": "Lass dir Zeit.",
   "moundang": "Mo ge suu sak."
  },
  {
   "id": "s13-14",
   "fr": "Nous partirons dans une heure.",
   "en": "We will leave in one hour.",
+  "de": "Wir fahren in einer Stunde los.",
   "moundang": "Coŋ ɓo vãm vaŋno ka na kalle."
  },
  {
   "id": "s13-15",
   "fr": "Le cours commence à huit heures.",
   "en": "The class starts at eight o'clock.",
+  "de": "Der Unterricht beginnt um acht Uhr.",
   "moundang": "Fan fee a təŋ ne vãm nama."
  },
  {
   "id": "s13-16",
   "fr": "Le travail est terminé.",
   "en": "The work is finished.",
+  "de": "Die Arbeit ist beendet.",
   "moundang": "Yeɓ vər ɓe."
  },
  {
   "id": "s13-17",
   "fr": "C'est le bon moment.",
   "en": "It is the right time.",
+  "de": "Es ist der richtige Zeitpunkt.",
   "moundang": "Cok ah ma sãh joŋ ɓe."
  },
  {
   "id": "s13-18",
   "fr": "Il est déjà tard.",
   "en": "It is already late.",
+  "de": "Es ist schon spät.",
   "moundang": "Cok pəə̃ ɓe."
  },
  {
   "id": "s13-19",
   "fr": "À quelle heure viendras-tu ?",
   "en": "What time will you come?",
+  "de": "Um wie viel Uhr kommst du?",
   "moundang": "Mo ga ge ne vãm kəɗəne?"
  },
  {
   "id": "s13-20",
   "fr": "Je viendrai à dix heures.",
   "en": "I will come at ten o'clock.",
+  "de": "Ich komme um zehn Uhr.",
   "moundang": "Me ga ge ne vãm jamma."
  }
 ]

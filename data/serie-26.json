@@ -3,120 +3,140 @@
   "id": "s26-01",
   "fr": "Excusez-moi, pouvez-vous m'aider ?",
   "en": "Excuse me, can you help me?",
+  "de": "Entschuldigen Sie, können Sie mir helfen?",
   "moundang": "Me joŋ bai keesuu ɗao, mo gak gbahjol ɓe no ne?"
  },
  {
   "id": "s26-02",
   "fr": "Où se trouve la mairie ?",
   "en": "Where is the town hall?",
+  "de": "Wo ist das Rathaus?",
   "moundang": "Mẽri a kẽne?"
  },
  {
   "id": "s26-03",
   "fr": "Où est le marché ?",
   "en": "Where is the market?",
+  "de": "Wo ist der Markt?",
   "moundang": "Luma a kẽne?"
  },
  {
   "id": "s26-04",
   "fr": "Où est l'hôpital ?",
   "en": "Where is the hospital?",
+  "de": "Wo ist das Krankenhaus?",
   "moundang": "Lopital a kẽne?"
  },
  {
   "id": "s26-05",
   "fr": "Où est l'école ?",
   "en": "Where is the school?",
+  "de": "Wo ist die Schule?",
   "moundang": "Lekwal a kẽne?"
  },
  {
   "id": "s26-06",
   "fr": "Allez tout droit.",
   "en": "Go straight ahead.",
+  "de": "Gehen Sie geradeaus.",
   "moundang": "Mo syee ge jaŋjaŋ."
  },
  {
   "id": "s26-07",
   "fr": "Prenez la première rue à gauche.",
   "en": "Take the first street on the left.",
+  "de": "Nehmen Sie die erste Straße links.",
   "moundang": "Mo ɓaŋ fahlii ma cak ne jolkələbai."
  },
  {
   "id": "s26-08",
   "fr": "Prenez la deuxième rue à droite.",
   "en": "Take the second street on the right.",
+  "de": "Nehmen Sie die zweite Straße rechts.",
   "moundang": "Mo soɓ fahlii ma cak nə jolkəsãh vaŋno, mo ɓaŋ patə gwaa ahe."
  },
  {
   "id": "s26-09",
   "fr": "C'est près d'ici.",
   "en": "It is near here.",
+  "de": "Es ist ganz in der Nähe.",
   "moundang": "A gwaari ne cok nyẽeko."
  },
  {
   "id": "s26-10",
   "fr": "C'est loin d'ici.",
   "en": "It is far from here.",
+  "de": "Es ist weit von hier.",
   "moundang": "A pə ɗək ne cok nyẽeko."
  },
  {
   "id": "s26-11",
   "fr": "C'est en face de l'église.",
   "en": "It is opposite the church.",
+  "de": "Es ist gegenüber der Kirche.",
   "moundang": "A pel yaŋ Masəŋ jaŋjaŋ."
  },
  {
   "id": "s26-12",
   "fr": "C'est à côté de la banque.",
   "en": "It is next to the bank.",
+  "de": "Es ist neben der Bank.",
   "moundang": "A kah baŋkə."
  },
  {
   "id": "s26-13",
   "fr": "Traversez la route.",
   "en": "Cross the road.",
+  "de": "Überqueren Sie die Straße.",
   "moundang": "We zəə fahlii."
  },
  {
   "id": "s26-14",
   "fr": "Continuez jusqu'au carrefour.",
   "en": "Continue to the crossroads.",
+  "de": "Gehen Sie weiter bis zur Kreuzung.",
   "moundang": "Mo syee ge dai təwaŋga fahlii."
  },
  {
   "id": "s26-15",
   "fr": "Tournez après le pont.",
   "en": "Turn after the bridge.",
+  "de": "Biegen Sie hinter der Brücke ab.",
   "moundang": "Mo zəə poŋ ɓe ka mo cakke."
  },
  {
   "id": "s26-16",
   "fr": "Vous ne pouvez pas le manquer.",
   "en": "You can't miss it.",
+  "de": "Sie können es nicht verfehlen.",
   "moundang": "Mo ka kaa bai lwaa ah ya."
  },
  {
   "id": "s26-17",
   "fr": "Merci pour votre aide.",
   "en": "Thank you for your help.",
+  "de": "Danke für Ihre Hilfe.",
   "moundang": "Soko mor gbahjol ɓo."
  },
  {
   "id": "s26-18",
   "fr": "Je suis arrivé grâce à vous.",
   "en": "I found my way thanks to you.",
+  "de": "Dank Ihnen bin ich angekommen.",
   "moundang": "Nənah ɓo ye me ge dai cokki."
  },
  {
   "id": "s26-19",
   "fr": "Passez une bonne journée.",
   "en": "Have a nice day.",
+  "de": "Einen schönen Tag noch.",
   "moundang": "Mo zok com jam."
  },
  {
   "id": "s26-20",
   "fr": "Au revoir !",
   "en": "Goodbye!",
+  "de": "Auf Wiedersehen!",
   "moundang": "Na soo zyaŋ ba."
  }
 ]

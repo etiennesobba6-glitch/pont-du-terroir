@@ -3,120 +3,140 @@
   "id": "s10-01",
   "fr": "Je porte une chemise.",
   "en": "I am wearing a shirt.",
+  "de": "Ich trage ein Hemd.",
   "moundang": "Me ɓoo mbəro buton ɓo."
  },
  {
   "id": "s10-02",
   "fr": "Elle porte une robe.",
   "en": "She is wearing a dress.",
+  "de": "Sie trägt ein Kleid.",
   "moundang": "Ɓoo ko roɓ ɓo."
  },
  {
   "id": "s10-03",
   "fr": "Il porte un pantalon.",
   "en": "He is wearing trousers.",
+  "de": "Er trägt eine Hose.",
   "moundang": "Mãako sələə ɓo."
  },
  {
   "id": "s10-04",
   "fr": "Mets tes chaussures.",
   "en": "Put on your shoes.",
+  "de": "Zieh deine Schuhe an.",
   "moundang": "Mo mãa səɓalle."
  },
  {
   "id": "s10-05",
   "fr": "Enlève ton manteau.",
   "en": "Take off your coat.",
+  "de": "Zieh deinen Mantel aus.",
   "moundang": "Mo wəə mbəro cel ɓo ge lalle."
  },
  {
   "id": "s10-06",
   "fr": "Ce vêtement est propre.",
   "en": "This clothing is clean.",
+  "de": "Dieses Kleidungsstück ist sauber.",
   "moundang": "Zyim mai ka ne 'nahm ya."
  },
  {
   "id": "s10-07",
   "fr": "Ce vêtement est sale.",
   "en": "This clothing is dirty.",
+  "de": "Dieses Kleidungsstück ist schmutzig.",
   "moundang": "Zyim mai ii ɓo."
  },
  {
   "id": "s10-08",
   "fr": "J'aime cette couleur.",
   "en": "I like this color.",
+  "de": "Ich mag diese Farbe.",
   "moundang": "Me 'yah bii zyim maino."
  },
  {
   "id": "s10-09",
   "fr": "Cette chemise me va bien.",
   "en": "This shirt fits me well.",
+  "de": "Dieses Hemd steht mir gut.",
   "moundang": "Yerri mai a ga ne me pəsãhe."
  },
  {
   "id": "s10-10",
   "fr": "Ces chaussures sont confortables.",
   "en": "These shoes are comfortable.",
+  "de": "Diese Schuhe sind bequem.",
   "moundang": "Səɓal mai a mãa pə'nyãhre."
  },
  {
   "id": "s10-11",
   "fr": "Mon chapeau est neuf.",
   "en": "My hat is new.",
+  "de": "Mein Hut ist neu.",
   "moundang": "Njok ɓe a pəfuu."
  },
  {
   "id": "s10-12",
   "fr": "Où est ma veste ?",
   "en": "Where is my jacket?",
+  "de": "Wo ist meine Jacke?",
   "moundang": "Vestə ɓe a kẽne?"
  },
  {
   "id": "s10-13",
   "fr": "Il fait froid, couvre-toi.",
   "en": "It is cold, cover yourself.",
+  "de": "Es ist kalt, zieh dich warm an.",
   "moundang": "Cok pə wokki, mo rii fan wo suu."
  },
  {
   "id": "s10-14",
   "fr": "Il fait chaud aujourd'hui.",
   "en": "It is hot today.",
+  "de": "Es ist heute heiß.",
   "moundang": "Cok ləə ɓo tə'nah ko."
  },
  {
   "id": "s10-15",
   "fr": "Je vais laver mes vêtements.",
   "en": "I am going to wash my clothes.",
+  "de": "Ich werde meine Kleidung waschen.",
   "moundang": "Me ga vãh zyim ɓe."
  },
  {
   "id": "s10-16",
   "fr": "Les vêtements sèchent au soleil.",
   "en": "The clothes are drying in the sun.",
+  "de": "Die Kleidung trocknet in der Sonne.",
   "moundang": "Zyim a yak ne come."
  },
  {
   "id": "s10-17",
   "fr": "Cette taille me convient.",
   "en": "This size fits me.",
+  "de": "Diese Größe passt mir.",
   "moundang": "Lamba mai a ga ne me."
  },
  {
   "id": "s10-18",
   "fr": "Je voudrais essayer ce pantalon.",
   "en": "I would like to try on these trousers.",
+  "de": "Ich möchte diese Hose anprobieren.",
   "moundang": "Me 'yah me lii sələə maino."
  },
  {
   "id": "s10-19",
   "fr": "Cette robe est très belle.",
   "en": "This dress is very beautiful.",
+  "de": "Dieses Kleid ist sehr schön.",
   "moundang": "Roɓ mai a pəsãh pəlii."
  },
  {
   "id": "s10-20",
   "fr": "Habille-toi rapidement.",
   "en": "Get dressed quickly.",
+  "de": "Zieh dich schnell an.",
   "moundang": "Mo ɓoo zyim gwaari."
  }
 ]

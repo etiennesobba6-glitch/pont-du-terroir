@@ -3,120 +3,140 @@
   "id": "s14-01",
   "fr": "Aujourd'hui, c'est lundi.",
   "en": "Today is Monday.",
+  "de": "Heute ist Montag.",
   "moundang": "Tə'nãh com laaɗii yo."
  },
  {
   "id": "s14-02",
   "fr": "Demain, ce sera mardi.",
   "en": "Tomorrow will be Tuesday.",
+  "de": "Morgen ist Dienstag.",
   "moundang": "Tə'nan comzyiiɗii yo."
  },
  {
   "id": "s14-03",
   "fr": "Hier, c'était dimanche.",
   "en": "Yesterday was Sunday.",
+  "de": "Gestern war Sonntag.",
   "moundang": "Təsoo com'yak ye yeani"
  },
  {
   "id": "s14-04",
   "fr": "Nous sommes en janvier.",
   "en": "We are in January.",
+  "de": "Wir haben Januar.",
   "moundang": "Ana pə fĩ huru."
  },
  {
   "id": "s14-05",
   "fr": "Mon anniversaire est en mars.",
   "en": "My birthday is in March.",
+  "de": "Mein Geburtstag ist im März.",
   "moundang": "Me byaŋ pə fĩ cok cok laŋni."
  },
  {
   "id": "s14-06",
   "fr": "L'année commence en janvier.",
   "en": "The year begins in January.",
+  "de": "Das Jahr beginnt im Januar.",
   "moundang": "Syii a təŋ ne fĩ huru."
  },
  {
   "id": "s14-07",
   "fr": "Une semaine compte sept jours.",
   "en": "A week has seven days.",
+  "de": "Eine Woche hat sieben Tage.",
   "moundang": "Luma vaŋno a ne zah'nan rəŋ."
  },
  {
   "id": "s14-08",
   "fr": "Un mois compte environ trente jours.",
   "en": "A month has about thirty days.",
+  "de": "Ein Monat hat etwa dreißig Tage.",
   "moundang": "Fĩ vaŋno a ɓaŋ zah'nan dei dei jamma sai."
  },
  {
   "id": "s14-09",
   "fr": "Une année compte douze mois.",
   "en": "A year has twelve months.",
+  "de": "Ein Jahr hat zwölf Monate.",
   "moundang": "Syii vaŋno a ne fĩ jamma tətəl gwa."
  },
  {
   "id": "s14-10",
   "fr": "Nous sommes en saison des pluies.",
   "en": "We are in the rainy season.",
+  "de": "Wir haben Regenzeit.",
   "moundang": "Ana pəzyil zalle."
  },
  {
   "id": "s14-11",
   "fr": "Nous sommes en saison sèche.",
   "en": "We are in the dry season.",
+  "de": "Wir haben Trockenzeit.",
   "moundang": "Ana pəzyil kalle."
  },
  {
   "id": "s14-12",
   "fr": "Aujourd'hui est un jour férié.",
   "en": "Today is a public holiday.",
+  "de": "Heute ist ein Feiertag.",
   "moundang": "Tə'nah com fĩ yo."
  },
  {
   "id": "s14-13",
   "fr": "Nous avons rendez-vous demain.",
   "en": "We have an appointment tomorrow.",
+  "de": "Wir haben morgen einen Termin.",
   "moundang": "Zah'nan zyaŋki man a tə'nane."
  },
  {
   "id": "s14-14",
   "fr": "Je suis né au mois d'août.",
   "en": "I was born in August.",
+  "de": "Ich bin im August geboren.",
   "moundang": "Me byaŋ pə fĩ madəmbii."
  },
  {
   "id": "s14-15",
   "fr": "Quel jour sommes-nous ?",
   "en": "What day is it today?",
+  "de": "Welcher Tag ist heute?",
   "moundang": "Ana com fẽne?"
  },
  {
   "id": "s14-16",
   "fr": "Quelle est la date d'aujourd'hui ?",
   "en": "What is today's date?",
+  "de": "Welches Datum haben wir heute?",
   "moundang": "Tə'nah zah'nan kəɗii ye ne?"
  },
  {
   "id": "s14-17",
   "fr": "Ce mois passe vite.",
   "en": "This month is passing quickly.",
+  "de": "Dieser Monat vergeht schnell.",
   "moundang": "Fĩ mai tə ɗuuni."
  },
  {
   "id": "s14-18",
   "fr": "L'année touche à sa fin.",
   "en": "The year is coming to an end.",
+  "de": "Das Jahr geht zu Ende.",
   "moundang": "Syii tə in zah o."
  },
  {
   "id": "s14-19",
   "fr": "Bonne année !",
   "en": "Happy New Year!",
+  "de": "Frohes neues Jahr!",
   "moundang": "Syii mo yea ne jam."
  },
  {
   "id": "s14-20",
   "fr": "Passe un bon week-end !",
   "en": "Have a nice weekend!",
+  "de": "Schönes Wochenende!",
   "moundang": "Mo kaa weekend ne jam."
  }
 ]

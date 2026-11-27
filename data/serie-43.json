@@ -3,120 +3,140 @@
   "id": "s43-01",
   "fr": "J'aime le football.",
   "en": "I like football.",
+  "de": "Ich mag Fußball.",
   "moundang": ""
  },
  {
   "id": "s43-02",
   "fr": "Nous jouons au football.",
   "en": "We are playing football.",
+  "de": "Wir spielen Fußball.",
   "moundang": ""
  },
  {
   "id": "s43-03",
   "fr": "Mon équipe a gagné.",
   "en": "My team won.",
+  "de": "Meine Mannschaft hat gewonnen.",
   "moundang": ""
  },
  {
   "id": "s43-04",
   "fr": "L'autre équipe a bien joué.",
   "en": "The other team played well.",
+  "de": "Die andere Mannschaft hat gut gespielt.",
   "moundang": ""
  },
  {
   "id": "s43-05",
   "fr": "Le match commence bientôt.",
   "en": "The match will start soon.",
+  "de": "Das Spiel beginnt bald.",
   "moundang": ""
  },
  {
   "id": "s43-06",
   "fr": "L'arbitre siffle le début du match.",
   "en": "The referee blows the whistle to start the match.",
+  "de": "Der Schiedsrichter pfeift das Spiel an.",
   "moundang": ""
  },
  {
   "id": "s43-07",
   "fr": "Il a marqué un but.",
   "en": "He scored a goal.",
+  "de": "Er hat ein Tor geschossen.",
   "moundang": ""
  },
  {
   "id": "s43-08",
   "fr": "Bravo à toute l'équipe !",
   "en": "Well done, team!",
+  "de": "Bravo an die ganze Mannschaft!",
   "moundang": ""
  },
  {
   "id": "s43-09",
   "fr": "Faisons de l'exercice chaque jour.",
   "en": "Let's exercise every day.",
+  "de": "Lasst uns jeden Tag Sport treiben.",
   "moundang": ""
  },
  {
   "id": "s43-10",
   "fr": "La marche est bonne pour la santé.",
   "en": "Walking is good for your health.",
+  "de": "Spazierengehen ist gut für die Gesundheit.",
   "moundang": ""
  },
  {
   "id": "s43-11",
   "fr": "J'aime courir le matin.",
   "en": "I like running in the morning.",
+  "de": "Ich laufe gern am Morgen.",
   "moundang": ""
  },
  {
   "id": "s43-12",
   "fr": "Nous jouons aux cartes.",
   "en": "We are playing cards.",
+  "de": "Wir spielen Karten.",
   "moundang": ""
  },
  {
   "id": "s43-13",
   "fr": "Les enfants jouent dans la cour.",
   "en": "The children are playing in the yard.",
+  "de": "Die Kinder spielen im Hof.",
   "moundang": ""
  },
  {
   "id": "s43-14",
   "fr": "La lecture est aussi un loisir.",
   "en": "Reading is also a leisure activity.",
+  "de": "Lesen ist auch ein Hobby.",
   "moundang": ""
  },
  {
   "id": "s43-15",
   "fr": "J'aime écouter la radio.",
   "en": "I like listening to the radio.",
+  "de": "Ich höre gern Radio.",
   "moundang": ""
  },
  {
   "id": "s43-16",
   "fr": "Regardons un match ensemble.",
   "en": "Let's watch a match together.",
+  "de": "Lasst uns zusammen ein Spiel ansehen.",
   "moundang": ""
  },
  {
   "id": "s43-17",
   "fr": "Le sport développe la discipline.",
   "en": "Sport builds discipline.",
+  "de": "Sport fördert die Disziplin.",
   "moundang": ""
  },
  {
   "id": "s43-18",
   "fr": "Le jeu est terminé.",
   "en": "The game is over.",
+  "de": "Das Spiel ist zu Ende.",
   "moundang": ""
  },
  {
   "id": "s43-19",
   "fr": "Merci pour cette belle partie.",
   "en": "Thank you for this great game.",
+  "de": "Danke für diese schöne Partie.",
   "moundang": ""
  },
  {
   "id": "s43-20",
   "fr": "À la prochaine rencontre !",
   "en": "See you at the next match!",
+  "de": "Bis zum nächsten Spiel!",
   "moundang": ""
  }
 ]

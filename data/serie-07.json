@@ -3,120 +3,140 @@
   "id": "s07-01",
   "fr": "J'ai soif.",
   "en": "I am thirsty.",
+  "de": "Ich habe Durst.",
   "moundang": "Koŋ bii i me ɓo."
  },
  {
   "id": "s07-02",
   "fr": "Donne-moi de l'eau.",
   "en": "Give me some water.",
+  "de": "Gib mir Wasser.",
   "moundang": "Mo nyii bii nyii me ɗao."
  },
  {
   "id": "s07-03",
   "fr": "Bois lentement.",
   "en": "Drink slowly.",
+  "de": "Trink langsam.",
   "moundang": "Mo zwə suu sak."
  },
  {
   "id": "s07-04",
   "fr": "L'eau est fraîche.",
   "en": "The water is cool.",
+  "de": "Das Wasser ist kühl.",
   "moundang": "Bii ah pəwokki."
  },
  {
   "id": "s07-05",
   "fr": "L'eau est propre.",
   "en": "The water is clean.",
+  "de": "Das Wasser ist sauber.",
   "moundang": "Bii zwan o."
  },
  {
   "id": "s07-06",
   "fr": "Veux-tu du thé ?",
   "en": "Would you like some tea?",
+  "de": "Möchtest du Tee?",
   "moundang": "Mo 'yah sai no ne?"
  },
  {
   "id": "s07-07",
   "fr": "Je préfère le café.",
   "en": "I prefer coffee.",
+  "de": "Ich trinke lieber Kaffee.",
   "moundang": "Kay pəram kafe."
  },
  {
   "id": "s07-08",
   "fr": "Bois tout ton verre.",
   "en": "Drink all your glass.",
+  "de": "Trink dein ganzes Glas aus.",
   "moundang": "Mo zwə ver ɓo təɗe'."
  },
  {
   "id": "s07-09",
   "fr": "Ce jus est délicieux.",
   "en": "This juice is delicious.",
+  "de": "Dieser Saft ist köstlich.",
   "moundang": "Fan jẽe mai pə'nyãhre."
  },
  {
   "id": "s07-10",
   "fr": "Le lait est bon.",
   "en": "The milk is good.",
+  "de": "Die Milch ist gut.",
   "moundang": "Wun pə'nyãhre."
  },
  {
   "id": "s07-11",
   "fr": "Je ne bois pas d'alcool.",
   "en": "I do not drink alcohol.",
+  "de": "Ich trinke keinen Alkohol.",
   "moundang": "Me ka zwan yim ya."
  },
  {
   "id": "s07-12",
   "fr": "Bois avec modération.",
   "en": "Drink in moderation.",
+  "de": "Trink mit Maß.",
   "moundang": "Mo zwə daidai ɓo to."
  },
  {
   "id": "s07-13",
   "fr": "Cette eau est potable.",
   "en": "This water is safe to drink.",
+  "de": "Dieses Wasser ist trinkbar.",
   "moundang": "Bii mai bii zwan o."
  },
  {
   "id": "s07-14",
   "fr": "Remplis la bouteille.",
   "en": "Fill the bottle.",
+  "de": "Füll die Flasche.",
   "moundang": "Mo baa gbel ahe."
  },
  {
   "id": "s07-15",
   "fr": "La tasse est vide.",
   "en": "The cup is empty.",
+  "de": "Die Tasse ist leer.",
   "moundang": "Tasah ah a təkolle."
  },
  {
   "id": "s07-16",
   "fr": "La bouteille est pleine.",
   "en": "The bottle is full.",
+  "de": "Die Flasche ist voll.",
   "moundang": "Gbel ah baa ɓo caõ."
  },
  {
   "id": "s07-17",
   "fr": "Verse-moi un peu d'eau.",
   "en": "Pour me some water.",
+  "de": "Schenk mir etwas Wasser ein.",
   "moundang": "Mo rak bii nyii me njee ɗao."
  },
  {
   "id": "s07-18",
   "fr": "Merci pour la boisson.",
   "en": "Thank you for the drink.",
+  "de": "Danke für das Getränk.",
   "moundang": "Soko mo nyii fan zwan nyii me ɓe."
  },
  {
   "id": "s07-19",
   "fr": "Santé !",
   "en": "Cheers!",
+  "de": "Prost!",
   "moundang": "Jam suu."
  },
  {
   "id": "s07-20",
   "fr": "Bois suffisamment d'eau chaque jour.",
   "en": "Drink enough water every day.",
+  "de": "Trink jeden Tag genug Wasser.",
   "moundang": "Zah'nan daŋ mo zwə bii pəlli."
  }
 ]

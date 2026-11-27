@@ -3,120 +3,140 @@
   "id": "s49-01",
   "fr": "Comment t'appelles-tu ?",
   "en": "What is your name?",
+  "de": "Wie heißt du?",
   "moundang": ""
  },
  {
   "id": "s49-02",
   "fr": "Quel âge as-tu ?",
   "en": "How old are you?",
+  "de": "Wie alt bist du?",
   "moundang": ""
  },
  {
   "id": "s49-03",
   "fr": "Où habites-tu ?",
   "en": "Where do you live?",
+  "de": "Wo wohnst du?",
   "moundang": ""
  },
  {
   "id": "s49-04",
   "fr": "D'où viens-tu ?",
   "en": "Where are you from?",
+  "de": "Woher kommst du?",
   "moundang": ""
  },
  {
   "id": "s49-05",
   "fr": "Quelle est ta profession ?",
   "en": "What is your profession?",
+  "de": "Was ist dein Beruf?",
   "moundang": ""
  },
  {
   "id": "s49-06",
   "fr": "Quelle heure est-il ?",
   "en": "What time is it?",
+  "de": "Wie spät ist es?",
   "moundang": ""
  },
  {
   "id": "s49-07",
   "fr": "Quel jour sommes-nous ?",
   "en": "What day is it today?",
+  "de": "Welcher Tag ist heute?",
   "moundang": ""
  },
  {
   "id": "s49-08",
   "fr": "Quelle est la date d'aujourd'hui ?",
   "en": "What is today's date?",
+  "de": "Welches Datum haben wir heute?",
   "moundang": ""
  },
  {
   "id": "s49-09",
   "fr": "Combien cela coûte-t-il ?",
   "en": "How much does it cost?",
+  "de": "Wie viel kostet das?",
   "moundang": ""
  },
  {
   "id": "s49-10",
   "fr": "Puis-je vous aider ?",
   "en": "May I help you?",
+  "de": "Kann ich Ihnen helfen?",
   "moundang": ""
  },
  {
   "id": "s49-11",
   "fr": "Où allez-vous ?",
   "en": "Where are you going?",
+  "de": "Wohin gehen Sie?",
   "moundang": ""
  },
  {
   "id": "s49-12",
   "fr": "Que cherchez-vous ?",
   "en": "What are you looking for?",
+  "de": "Was suchen Sie?",
   "moundang": ""
  },
  {
   "id": "s49-13",
   "fr": "Pouvez-vous répéter ?",
   "en": "Can you repeat, please?",
+  "de": "Können Sie das bitte wiederholen?",
   "moundang": ""
  },
  {
   "id": "s49-14",
   "fr": "Que signifie ce mot ?",
   "en": "What does this word mean?",
+  "de": "Was bedeutet dieses Wort?",
   "moundang": ""
  },
  {
   "id": "s49-15",
   "fr": "Comment dit-on cela en anglais ?",
   "en": "How do you say that in English?",
+  "de": "Wie sagt man das auf Englisch?",
   "moundang": ""
  },
  {
   "id": "s49-16",
   "fr": "Comment dit-on cela en français ?",
   "en": "How do you say that in French?",
+  "de": "Wie sagt man das auf Französisch?",
   "moundang": ""
  },
  {
   "id": "s49-17",
   "fr": "Pouvez-vous parler plus lentement ?",
   "en": "Can you speak more slowly?",
+  "de": "Können Sie bitte langsamer sprechen?",
   "moundang": ""
  },
  {
   "id": "s49-18",
   "fr": "Avez-vous compris ?",
   "en": "Have you understood?",
+  "de": "Haben Sie verstanden?",
   "moundang": ""
  },
  {
   "id": "s49-19",
   "fr": "Oui, j'ai compris.",
   "en": "Yes, I have understood.",
+  "de": "Ja, ich habe verstanden.",
   "moundang": ""
  },
  {
   "id": "s49-20",
   "fr": "Non, je n'ai pas compris.",
   "en": "No, I have not understood.",
+  "de": "Nein, ich habe nicht verstanden.",
   "moundang": ""
  }
 ]

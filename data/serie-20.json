@@ -3,120 +3,140 @@
   "id": "s20-01",
   "fr": "Bonjour, puis-je vous aider ?",
   "en": "Hello, may I help you?",
+  "de": "Guten Tag, kann ich Ihnen helfen?",
   "moundang": "Soko. Me gbahjol ɓo ɗao ne?"
  },
  {
   "id": "s20-02",
   "fr": "J'ai un rendez-vous.",
   "en": "I have an appointment.",
+  "de": "Ich habe einen Termin.",
   "moundang": "Cok com mai mo ɗiira me ɓo ne ko joŋ ɓe."
  },
  {
   "id": "s20-03",
   "fr": "Veuillez patienter un instant.",
   "en": "Please wait a moment.",
+  "de": "Bitte warten Sie einen Moment.",
   "moundang": "Mo byak njee ɗao."
  },
  {
   "id": "s20-04",
   "fr": "Entrez, s'il vous plaît.",
   "en": "Please come in.",
+  "de": "Bitte treten Sie ein.",
   "moundang": "Mo dan ge o."
  },
  {
   "id": "s20-05",
   "fr": "Asseyez-vous, je vous prie.",
   "en": "Please have a seat.",
+  "de": "Bitte nehmen Sie Platz.",
   "moundang": "Mo ɓaŋ cok kal o."
  },
  {
   "id": "s20-06",
   "fr": "Quel est votre nom ?",
   "en": "What is your name?",
+  "de": "Wie heißen Sie?",
   "moundang": "A ɗiira mo ɗəne?"
  },
  {
   "id": "s20-07",
   "fr": "Remplissez ce formulaire.",
   "en": "Fill out this form.",
+  "de": "Füllen Sie dieses Formular aus.",
   "moundang": "Mo wŋəə zyiizah fiira camcam pə ɗerewol mai no."
  },
  {
   "id": "s20-08",
   "fr": "Signez ici, s'il vous plaît.",
   "en": "Sign here, please.",
+  "de": "Bitte unterschreiben Sie hier.",
   "moundang": "Mo kan jol nyeeno."
  },
  {
   "id": "s20-09",
   "fr": "Montrez-moi votre pièce d'identité.",
   "en": "Show me your identity card.",
+  "de": "Zeigen Sie mir Ihren Ausweis.",
   "moundang": "Mo cuu kardaŋte ɓo nyii me ɗao."
  },
  {
   "id": "s20-10",
   "fr": "Votre dossier est complet.",
   "en": "Your file is complete.",
+  "de": "Ihre Unterlagen sind vollständig.",
   "moundang": "Dosye ɓo baa daŋ ɓe."
  },
  {
   "id": "s20-11",
   "fr": "Il manque un document.",
   "en": "One document is missing.",
+  "de": "Ein Dokument fehlt.",
   "moundang": "Coŋ ɗerewol ɓo vaŋno."
  },
  {
   "id": "s20-12",
   "fr": "Revenez demain.",
   "en": "Come back tomorrow.",
+  "de": "Kommen Sie morgen wieder.",
   "moundang": "Mo jin ge tə'nani."
  },
  {
   "id": "s20-13",
   "fr": "Votre demande est acceptée.",
   "en": "Your request has been approved.",
+  "de": "Ihr Antrag wurde genehmigt.",
   "moundang": "Nyiira demaŋnde ɓo ɓe."
  },
  {
   "id": "s20-14",
   "fr": "Votre demande est en cours de traitement.",
   "en": "Your request is being processed.",
+  "de": "Ihr Antrag wird bearbeitet.",
   "moundang": "Tə ẽera demaŋnde ɓo."
  },
  {
   "id": "s20-15",
   "fr": "Merci de votre patience.",
   "en": "Thank you for your patience.",
+  "de": "Danke für Ihre Geduld.",
   "moundang": "Soko mor ɓə moyen ɓo."
  },
  {
   "id": "s20-16",
   "fr": "Le bureau est fermé.",
   "en": "The office is closed.",
+  "de": "Das Büro ist geschlossen.",
   "moundang": "Biiro coo ɓe."
  },
  {
   "id": "s20-17",
   "fr": "Le bureau ouvre à huit heures.",
   "en": "The office opens at eight o'clock.",
+  "de": "Das Büro öffnet um acht Uhr.",
   "moundang": "Biiro a gbər ne vãm nama."
  },
  {
   "id": "s20-18",
   "fr": "Voici votre document.",
   "en": "Here is your document.",
+  "de": "Hier ist Ihr Dokument.",
   "moundang": "Derewal ɓo nyẽeno."
  },
  {
   "id": "s20-19",
   "fr": "Bonne journée !",
   "en": "Have a nice day!",
+  "de": "Einen schönen Tag noch!",
   "moundang": "Mo zok com jam o."
  },
  {
   "id": "s20-20",
   "fr": "Au plaisir de vous revoir.",
   "en": "We look forward to seeing you again.",
+  "de": "Wir freuen uns auf ein Wiedersehen.",
   "moundang": "A yea pə'nyãh ka na so zyaŋ comki."
  }
 ]

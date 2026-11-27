@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Génère les audios français et anglais de « Pont du terroir ».
+"""Génère les audios de « Pont du terroir ».
 
 Usage (depuis le dossier du projet) :
     python generer_audio.py          -> français puis anglais
     python generer_audio.py fr       -> français seulement
     python generer_audio.py en       -> anglais seulement
+    python generer_audio.py de       -> allemand seulement
 
 Les fichiers déjà créés sont ignorés : on peut relancer sans risque
 si la connexion s'interrompt.
@@ -21,7 +22,7 @@ except ImportError:
     sys.exit("gTTS n'est pas installé. Tape : pip install gTTS")
 
 DOSSIER = os.path.dirname(os.path.abspath(__file__))
-LANGUES = {"fr": "fr", "en": "en"}
+LANGUES = {"fr": "fr", "en": "en", "de": "de", "es": "es"}
 
 
 def nettoyer(texte):
@@ -79,7 +80,7 @@ if __name__ == "__main__":
     choix = sys.argv[1:] or ["fr", "en"]
     for c in choix:
         if c not in LANGUES:
-            sys.exit(f"Langue inconnue : {c} (choisis fr ou en)")
+            sys.exit(f"Langue inconnue : {c} (choisis fr, en, de ou es)")
     ok = all([generer(c) for c in choix])
     if not ok:
         print("\nCertains audios ont échoué : relance simplement la même commande.")

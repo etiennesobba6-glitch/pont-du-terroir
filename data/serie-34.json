@@ -3,120 +3,140 @@
   "id": "s34-01",
   "fr": "Les arbres donnent de l'ombre.",
   "en": "Trees provide shade.",
+  "de": "Bäume spenden Schatten.",
   "moundang": "Kpuu a nyii cee kalle."
  },
  {
   "id": "s34-02",
   "fr": "Les fleurs embellissent la nature.",
   "en": "Flowers make nature beautiful.",
+  "de": "Blumen verschönern die Natur.",
   "moundang": "Faĩ fan a joŋ cok kwan pəsãhe."
  },
  {
   "id": "s34-03",
   "fr": "La rivière coule lentement.",
   "en": "The river flows slowly.",
+  "de": "Der Fluss fließt langsam.",
   "moundang": "Bii pə'el a ɗuu suu sak."
  },
  {
   "id": "s34-04",
   "fr": "La montagne est haute.",
   "en": "The mountain is high.",
+  "de": "Der Berg ist hoch.",
   "moundang": "Waa a səŋ pə wahe."
  },
  {
   "id": "s34-05",
   "fr": "La forêt est dense.",
   "en": "The forest is dense.",
+  "de": "Der Wald ist dicht.",
   "moundang": "Pəzyil gbyaŋ kpuu kaŋki ɓo"
  },
  {
   "id": "s34-06",
   "fr": "Le vent souffle fort aujourd'hui.",
   "en": "The wind is blowing strongly today.",
+  "de": "Der Wind weht heute stark.",
   "moundang": "Zyak tə kuu nə swah tə'nahko."
  },
  {
   "id": "s34-07",
   "fr": "Le soleil se lève à l'est.",
   "en": "The sun rises in the east.",
+  "de": "Die Sonne geht im Osten auf.",
   "moundang": "Com a zoo fah mor comzah'nane."
  },
  {
   "id": "s34-08",
   "fr": "Le soleil se couche à l'ouest.",
   "en": "The sun sets in the west.",
+  "de": "Die Sonne geht im Westen unter.",
   "moundang": "Com a dan fah mor com lillii."
  },
  {
   "id": "s34-09",
   "fr": "La lune brille la nuit.",
   "en": "The moon shines at night.",
+  "de": "Der Mond scheint nachts.",
   "moundang": "Fĩŋ a səə cok nə suŋni."
  },
  {
   "id": "s34-10",
   "fr": "Les étoiles sont nombreuses.",
   "en": "There are many stars.",
+  "de": "Es gibt viele Sterne.",
   "moundang": "Wŋəəməŋgai pə pãare."
  },
  {
   "id": "s34-11",
   "fr": "Plantons des arbres.",
   "en": "Let's plant trees.",
+  "de": "Lasst uns Bäume pflanzen.",
   "moundang": "Na pea kpuu."
  },
  {
   "id": "s34-12",
   "fr": "Ne jetez pas les déchets par terre.",
   "en": "Do not throw litter on the ground.",
+  "de": "Werft keinen Müll auf den Boden.",
   "moundang": "We zãa cok ka."
  },
  {
   "id": "s34-13",
   "fr": "Gardons notre village propre.",
   "en": "Let's keep our village clean.",
+  "de": "Halten wir unser Dorf sauber.",
   "moundang": "Na gbəə təgəə yaŋ man ka mo yea ne 'nahm ka."
  },
  {
   "id": "s34-14",
   "fr": "L'eau est précieuse.",
   "en": "Water is precious.",
+  "de": "Wasser ist kostbar.",
   "moundang": "Bii fan kyẽm ye ka."
  },
  {
   "id": "s34-15",
   "fr": "Économisons l'eau.",
   "en": "Let's save water.",
+  "de": "Sparen wir Wasser.",
   "moundang": "Na.ɓeɓ bii ka."
  },
  {
   "id": "s34-16",
   "fr": "Protégeons la nature.",
   "en": "Let's protect nature.",
+  "de": "Schützen wir die Natur.",
   "moundang": "Na byak fan mai mo no kpak daŋ."
  },
  {
   "id": "s34-17",
   "fr": "L'air est pur ce matin.",
   "en": "The air is fresh this morning.",
+  "de": "Die Luft ist heute Morgen rein.",
   "moundang": "Nə zah'nan nyẽe ɓəm kəka."
  },
  {
   "id": "s34-18",
   "fr": "Le feu détruit la forêt.",
   "en": "Fire destroys the forest.",
+  "de": "Feuer zerstört den Wald.",
   "moundang": "Wii a vər gbyaŋni."
  },
  {
   "id": "s34-19",
   "fr": "Chaque arbre est important.",
   "en": "Every tree is important.",
+  "de": "Jeder Baum ist wichtig.",
   "moundang": "Kpuu daŋ a nə yək ahe."
  },
  {
   "id": "s34-20",
   "fr": "Prenons soin de notre environnement.",
   "en": "Let's take care of our environment.",
+  "de": "Kümmern wir uns um unsere Umwelt.",
   "moundang": "Na byak fan daŋ, ka mo yea nə cok ahe."
  }
 ]

@@ -3,120 +3,140 @@
   "id": "s18-01",
   "fr": "Je sais lire.",
   "en": "I can read.",
+  "de": "Ich kann lesen.",
   "moundang": "Ame tə kee ɗerewol ɓe."
  },
  {
   "id": "s18-02",
   "fr": "Je sais écrire.",
   "en": "I can write.",
+  "de": "Ich kann schreiben.",
   "moundang": "Me tə wŋəə̃ fan ɓe."
  },
  {
   "id": "s18-03",
   "fr": "Lis cette phrase.",
   "en": "Read this sentence.",
+  "de": "Lies diesen Satz.",
   "moundang": "Mo kee fan wŋəə̃ mai ɗao."
  },
  {
   "id": "s18-04",
   "fr": "Écris ton nom.",
   "en": "Write your name.",
+  "de": "Schreib deinen Namen.",
   "moundang": "Mo wŋəə̃ təɗii ɓo"
  },
  {
   "id": "s18-05",
   "fr": "Écris avec un stylo.",
   "en": "Write with a pen.",
+  "de": "Schreib mit einem Stift.",
   "moundang": "Mo wŋəə̃ ne byak."
  },
  {
   "id": "s18-06",
   "fr": "Utilise un crayon.",
   "en": "Use a pencil.",
+  "de": "Benutze einen Bleistift.",
   "moundang": "Mo wŋəə̃ ne karyoŋ."
  },
  {
   "id": "s18-07",
   "fr": "Écris proprement.",
   "en": "Write neatly.",
+  "de": "Schreib ordentlich.",
   "moundang": "Mo wŋəə̃ bai 'namme."
  },
  {
   "id": "s18-08",
   "fr": "Lis lentement.",
   "en": "Read slowly.",
+  "de": "Lies langsam.",
   "moundang": "Mo kee suu sak."
  },
  {
   "id": "s18-09",
   "fr": "Lis plus fort.",
   "en": "Read louder.",
+  "de": "Lies lauter.",
   "moundang": "Mo kee ge səŋ ne swahe."
  },
  {
   "id": "s18-10",
   "fr": "Épelez ce mot.",
   "en": "Spell this word.",
+  "de": "Buchstabiert dieses Wort.",
   "moundang": "Mo cuu syel masyin ãh vaŋno vaŋno"
  },
  {
   "id": "s18-11",
   "fr": "Ce mot est facile.",
   "en": "This word is easy.",
+  "de": "Dieses Wort ist leicht.",
   "moundang": "Fan mai ka wŋəə̃ ne gaɓ ya."
  },
  {
   "id": "s18-12",
   "fr": "Ce texte est difficile.",
   "en": "This text is difficult.",
+  "de": "Dieser Text ist schwierig.",
   "moundang": "Laa mor fan wŋəə̃ mai a pəgaɓɓe."
  },
  {
   "id": "s18-13",
   "fr": "Copie cette phrase.",
   "en": "Copy this sentence.",
+  "de": "Schreib diesen Satz ab.",
   "moundang": "Mo wŋəə̃ ɗal fan ma nyẽeno."
  },
  {
   "id": "s18-14",
   "fr": "Corrige cette faute.",
   "en": "Correct this mistake.",
+  "de": "Verbessere diesen Fehler.",
   "moundang": "Mo zyeɓ fan mai mo zyak ɓo nyẽeno."
  },
  {
   "id": "s18-15",
   "fr": "Tourne la page.",
   "en": "Turn the page.",
+  "de": "Blättere um.",
   "moundang": "Mo gbər paze ma pelle."
  },
  {
   "id": "s18-16",
   "fr": "J'aime lire des livres.",
   "en": "I like reading books.",
+  "de": "Ich lese gern Bücher.",
   "moundang": "Me 'yah kee liivər."
  },
  {
   "id": "s18-17",
   "fr": "J'écris une lettre.",
   "en": "I am writing a letter.",
+  "de": "Ich schreibe einen Brief.",
   "moundang": "Me tə wŋəə̃ leetər."
  },
  {
   "id": "s18-18",
   "fr": "Que signifie ce mot ?",
   "en": "What does this word mean?",
+  "de": "Was bedeutet dieses Wort?",
   "moundang": "Moo mai 'yah faa ɗəne?"
  },
  {
   "id": "s18-19",
   "fr": "Lis jusqu'à la fin.",
   "en": "Read to the end.",
+  "de": "Lies bis zum Ende.",
   "moundang": "Mo kee dai in zah ahe."
  },
  {
   "id": "s18-20",
   "fr": "Continue à apprendre.",
   "en": "Keep learning.",
+  "de": "Lerne weiter.",
   "moundang": "Mo ge pel ne fee fanne."
  }
 ]

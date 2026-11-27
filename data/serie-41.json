@@ -3,120 +3,140 @@
   "id": "s41-01",
   "fr": "Je suis heureux.",
   "en": "I am happy.",
+  "de": "Ich bin glücklich.",
   "moundang": ""
  },
  {
   "id": "s41-02",
   "fr": "Je suis triste.",
   "en": "I am sad.",
+  "de": "Ich bin traurig.",
   "moundang": ""
  },
  {
   "id": "s41-03",
   "fr": "Je suis inquiet.",
   "en": "I am worried.",
+  "de": "Ich mache mir Sorgen.",
   "moundang": ""
  },
  {
   "id": "s41-04",
   "fr": "Je suis calme.",
   "en": "I am calm.",
+  "de": "Ich bin ruhig.",
   "moundang": ""
  },
  {
   "id": "s41-05",
   "fr": "Je suis en colère.",
   "en": "I am angry.",
+  "de": "Ich bin wütend.",
   "moundang": ""
  },
  {
   "id": "s41-06",
   "fr": "J'ai peur.",
   "en": "I am afraid.",
+  "de": "Ich habe Angst.",
   "moundang": ""
  },
  {
   "id": "s41-07",
   "fr": "Je suis surpris.",
   "en": "I am surprised.",
+  "de": "Ich bin überrascht.",
   "moundang": ""
  },
  {
   "id": "s41-08",
   "fr": "Je suis fier de toi.",
   "en": "I am proud of you.",
+  "de": "Ich bin stolz auf dich.",
   "moundang": ""
  },
  {
   "id": "s41-09",
   "fr": "Je t'aime.",
   "en": "I love you.",
+  "de": "Ich liebe dich.",
   "moundang": ""
  },
  {
   "id": "s41-10",
   "fr": "Merci pour ton affection.",
   "en": "Thank you for your affection.",
+  "de": "Danke für deine Zuneigung.",
   "moundang": ""
  },
  {
   "id": "s41-11",
   "fr": "Garde espoir.",
   "en": "Keep hope alive.",
+  "de": "Verlier die Hoffnung nicht.",
   "moundang": ""
  },
  {
   "id": "s41-12",
   "fr": "Ne te décourage pas.",
   "en": "Do not lose heart.",
+  "de": "Lass den Mut nicht sinken.",
   "moundang": ""
  },
  {
   "id": "s41-13",
   "fr": "Tout ira bien.",
   "en": "Everything will be fine.",
+  "de": "Alles wird gut.",
   "moundang": ""
  },
  {
   "id": "s41-14",
   "fr": "Fais confiance à Dieu.",
   "en": "Trust in God.",
+  "de": "Vertrau auf Gott.",
   "moundang": ""
  },
  {
   "id": "s41-15",
   "fr": "Courage !",
   "en": "Be brave!",
+  "de": "Mut!",
   "moundang": ""
  },
  {
   "id": "s41-16",
   "fr": "Je partage ta joie.",
   "en": "I share your joy.",
+  "de": "Ich teile deine Freude.",
   "moundang": ""
  },
  {
   "id": "s41-17",
   "fr": "Je comprends ta peine.",
   "en": "I understand your sorrow.",
+  "de": "Ich verstehe deinen Kummer.",
   "moundang": ""
  },
  {
   "id": "s41-18",
   "fr": "Souris, la vie est belle.",
   "en": "Smile, life is beautiful.",
+  "de": "Lächle, das Leben ist schön.",
   "moundang": ""
  },
  {
   "id": "s41-19",
   "fr": "Merci pour ton encouragement.",
   "en": "Thank you for your encouragement.",
+  "de": "Danke für deine Ermutigung.",
   "moundang": ""
  },
  {
   "id": "s41-20",
   "fr": "Que la paix soit avec toi.",
   "en": "May peace be with you.",
+  "de": "Friede sei mit dir.",
   "moundang": ""
  }
 ]

@@ -3,120 +3,140 @@
   "id": "s22-01",
   "fr": "Je dois voir un médecin.",
   "en": "I need to see a doctor.",
+  "de": "Ich muss zum Arzt gehen.",
   "moundang": "Me tə 'yah lwaa dəɓtər malii."
  },
  {
   "id": "s22-02",
   "fr": "Où est l'hôpital ?",
   "en": "Where is the hospital?",
+  "de": "Wo ist das Krankenhaus?",
   "moundang": "Yaŋ syiŋ a kẽne?"
  },
  {
   "id": "s22-03",
   "fr": "J'ai besoin d'aide.",
   "en": "I need help.",
+  "de": "Ich brauche Hilfe.",
   "moundang": "Me tə 'yah gbahjolle."
  },
  {
   "id": "s22-04",
   "fr": "Le médecin va vous examiner.",
   "en": "The doctor will examine you.",
+  "de": "Der Arzt wird Sie untersuchen.",
   "moundang": "Dəɓtər ma lii ga ẽe mo."
  },
  {
   "id": "s22-05",
   "fr": "Ouvrez la bouche.",
   "en": "Open your mouth.",
+  "de": "Öffnen Sie den Mund.",
   "moundang": "Mo gbər zahe."
  },
  {
   "id": "s22-06",
   "fr": "Respirez profondément.",
   "en": "Breathe deeply.",
+  "de": "Atmen Sie tief ein.",
   "moundang": "Mo i tə'yak pə sãhe."
  },
  {
   "id": "s22-07",
   "fr": "Avez-vous de la douleur ?",
   "en": "Are you in pain?",
+  "de": "Haben Sie Schmerzen?",
   "moundang": "Mo laa fasyen ne?"
  },
  {
   "id": "s22-08",
   "fr": "Depuis quand êtes-vous malade ?",
   "en": "How long have you been sick?",
+  "de": "Seit wann sind Sie krank?",
   "moundang": "Syem ah təŋ mo nə kẽne?"
  },
  {
   "id": "s22-09",
   "fr": "Avez-vous de la fièvre ?",
   "en": "Do you have a fever?",
+  "de": "Haben Sie Fieber?",
   "moundang": "Suu a haŋ mo ne?"
  },
  {
   "id": "s22-10",
   "fr": "Votre tension est normale.",
   "en": "Your blood pressure is normal.",
+  "de": "Ihr Blutdruck ist normal.",
   "moundang": "Təŋsyioŋ ɓo pəsãh no."
  },
  {
   "id": "s22-11",
   "fr": "Vous devez faire une prise de sang.",
   "en": "You need a blood test.",
+  "de": "Sie müssen Blut abnehmen lassen.",
   "moundang": "A fii ka ɓaŋ syim ɓo."
  },
  {
   "id": "s22-12",
   "fr": "Vous pouvez rentrer chez vous.",
   "en": "You may go home.",
+  "de": "Sie können nach Hause gehen.",
   "moundang": "Mo gak jin ga yaŋ no."
  },
  {
   "id": "s22-13",
   "fr": "Revenez dans une semaine.",
   "en": "Come back in one week.",
+  "de": "Kommen Sie in einer Woche wieder.",
   "moundang": "Mo jin ge fahfal luma vaŋno."
  },
  {
   "id": "s22-14",
   "fr": "Suivez les conseils du médecin.",
   "en": "Follow the doctor's advice.",
+  "de": "Befolgen Sie den Rat des Arztes.",
   "moundang": "Mo syee mor ɓə lai dəɓtər malii mo nyii mo."
  },
  {
   "id": "s22-15",
   "fr": "L'infirmier va vous aider.",
   "en": "The nurse will help you.",
+  "de": "Der Pfleger wird Ihnen helfen.",
   "moundang": "Dəɓtər ga gbahjol ɓo."
  },
  {
   "id": "s22-16",
   "fr": "Où est la salle d'attente ?",
   "en": "Where is the waiting room?",
+  "de": "Wo ist das Wartezimmer?",
   "moundang": "Yaŋ za ma kyaŋ a kẽne?"
  },
  {
   "id": "s22-17",
   "fr": "L'urgence est de ce côté.",
   "en": "The emergency room is this way.",
+  "de": "Die Notaufnahme ist in dieser Richtung.",
   "moundang": "Cok syem gaɓra a nə kə nyẽeno."
  },
  {
   "id": "s22-18",
   "fr": "Merci, docteur.",
   "en": "Thank you, doctor.",
+  "de": "Danke, Herr Doktor.",
   "moundang": "Soko, dəɓtər."
  },
  {
   "id": "s22-19",
   "fr": "Je me sens déjà mieux.",
   "en": "I already feel better.",
+  "de": "Ich fühle mich schon besser.",
   "moundang": "Me laa suu ɓe pəram o."
  },
  {
   "id": "s22-20",
   "fr": "Bonne guérison !",
   "en": "Get well soon!",
+  "de": "Gute Besserung!",
   "moundang": "Me cwaa mo lwaa jam."
  }
 ]

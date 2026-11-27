@@ -3,120 +3,140 @@
   "id": "s21-01",
   "fr": "Comment te sens-tu ?",
   "en": "How do you feel?",
+  "de": "Wie fühlst du dich?",
   "moundang": "Mo laa zahsuu ɓo ga ɗəne?"
  },
  {
   "id": "s21-02",
   "fr": "Je me sens bien.",
   "en": "I feel well.",
+  "de": "Ich fühle mich gut.",
   "moundang": "Me laa suu ɓe ga pəswah no."
  },
  {
   "id": "s21-03",
   "fr": "Je suis malade.",
   "en": "I am sick.",
+  "de": "Ich bin krank.",
   "moundang": "Me ne syemme."
  },
  {
   "id": "s21-04",
   "fr": "J'ai de la fièvre.",
   "en": "I have a fever.",
+  "de": "Ich habe Fieber.",
   "moundang": "Suu a haŋ me."
  },
  {
   "id": "s21-05",
   "fr": "J'ai mal à la tête.",
   "en": "I have a headache.",
+  "de": "Ich habe Kopfschmerzen.",
   "moundang": "Tətəl tə 'wah me."
  },
  {
   "id": "s21-06",
   "fr": "J'ai mal au ventre.",
   "en": "I have a stomachache.",
+  "de": "Ich habe Bauchschmerzen.",
   "moundang": "Ɓər tə syen me."
  },
  {
   "id": "s21-07",
   "fr": "J'ai mal au dos.",
   "en": "I have back pain.",
+  "de": "Ich habe Rückenschmerzen.",
   "moundang": "Cel tə syen me."
  },
  {
   "id": "s21-08",
   "fr": "Je tousse beaucoup.",
   "en": "I am coughing a lot.",
+  "de": "Ich huste viel.",
   "moundang": "Me yel pəli."
  },
  {
   "id": "s21-09",
   "fr": "J'ai un rhume.",
   "en": "I have a cold.",
+  "de": "Ich habe eine Erkältung.",
   "moundang": "Me nə məŋjwaa."
  },
  {
   "id": "s21-10",
   "fr": "Je suis fatigué.",
   "en": "I am tired.",
+  "de": "Ich bin müde.",
   "moundang": "Me gaɓ ɓo."
  },
  {
   "id": "s21-11",
   "fr": "Je dors mal.",
   "en": "I sleep badly.",
+  "de": "Ich schlafe schlecht.",
   "moundang": "Me ka nənəm pəsãh ya."
  },
  {
   "id": "s21-12",
   "fr": "J'ai besoin de repos.",
   "en": "I need some rest.",
+  "de": "Ich brauche Ruhe.",
   "moundang": "Me tə 'yah ka 'yak suu."
  },
  {
   "id": "s21-13",
   "fr": "Bois beaucoup d'eau.",
   "en": "Drink plenty of water.",
+  "de": "Trink viel Wasser.",
   "moundang": "Mo zwə bii pəli."
  },
  {
   "id": "s21-14",
   "fr": "Mange des aliments sains.",
   "en": "Eat healthy food.",
+  "de": "Iss gesunde Lebensmittel.",
   "moundang": "Mo re farel ma bai 'namme."
  },
  {
   "id": "s21-15",
   "fr": "Fais un peu d'exercice.",
   "en": "Get some exercise.",
+  "de": "Beweg dich ein wenig.",
   "moundang": "Mo laŋsuu njee njee."
  },
  {
   "id": "s21-16",
   "fr": "Prends soin de toi.",
   "en": "Take care of yourself.",
+  "de": "Pass auf dich auf.",
   "moundang": "Mo gbə suu ɓo pəsãhe."
  },
  {
   "id": "s21-17",
   "fr": "Je vais bientôt mieux.",
   "en": "I am getting better soon.",
+  "de": "Mir geht es bald besser.",
   "moundang": "Me laa suu ɓe ga pəram no."
  },
  {
   "id": "s21-18",
   "fr": "Je suis complètement guéri.",
   "en": "I am completely healed.",
+  "de": "Ich bin völlig genesen.",
   "moundang": "Me laɓ ɓe."
  },
  {
   "id": "s21-19",
   "fr": "Merci pour tes conseils.",
   "en": "Thank you for your advice.",
+  "de": "Danke für deine Ratschläge.",
   "moundang": "Soko mor gbahjol ɓo."
  },
  {
   "id": "s21-20",
   "fr": "Que Dieu te guérisse.",
   "en": "May God heal you.",
+  "de": "Gott möge dich heilen.",
   "moundang": "Masəŋ mo laɓ mo."
  }
 ]
