@@ -1,51 +1,360 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#1b7f4b">
-  <link rel="icon" href="logo.png">
-  <title>Pont du terroir</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="entete">
-    <img class="logo" src="logo.png" alt="Logo Pont du terroir" width="96" height="96">
-    <h1>Pont du terroir</h1>
-    <p class="sous-titre">Phrases courantes · Français · English · Moundang</p>
-  </header>
+<meta charset="utf-8">
+<title>Dictionnaire Moundang</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Charis+SIL:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Concept: a field-linguist's reference book on a phone: one calm column, a fixed search bar, entries set in a face that has ɓ ɗ ŋ ə. */
+:root{
+  --bg:#f2f4f3; --surface:#ffffff; --fg:#17211e; --muted:#5d6b67; --line:#d6ddda;
+  --accent:#0d6b5a; --accent-fg:#ffffff; --mark:#ffe58a; --mark-fg:#17211e; --chip:#e3ebe8;
+  --f-read:"Charis SIL","Gentium Plus","Noto Serif","Segoe UI",Georgia,serif;
+  --f-ui:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --fs:18;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1513; --surface:#18201d; --fg:#e6ece9; --muted:#9aa9a4; --line:#2b3733;
+  --accent:#5fcab3; --accent-fg:#06211b; --mark:#6b5a12; --mark-fg:#fff6d0; --chip:#25312d; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1513; --surface:#18201d; --fg:#e6ece9; --muted:#9aa9a4; --line:#2b3733;
+  --accent:#5fcab3; --accent-fg:#06211b; --mark:#6b5a12; --mark-fg:#fff6d0; --chip:#25312d; color-scheme:dark}
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+html,body{height:auto}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--f-ui);font-size:16px;line-height:1.4;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  -webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-wrap:anywhere}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:46rem;margin:0 auto;padding-bottom:4rem}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-top:.6rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:.5rem;margin-bottom:.55rem}
+.bar h1{font:700 1.05rem/1.1 var(--f-read);margin:0;flex:1;min-width:0}
+.bar h1 small{display:block;font:400 .72rem var(--f-ui);color:var(--muted);margin-top:.15rem}
+.ib{min-width:2.5rem;height:2.5rem;border:1px solid var(--line);background:var(--surface);border-radius:.6rem;display:grid;place-items:center;padding:0 .4rem;font-weight:600}
+.ib[aria-pressed="true"]{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.sizer{display:flex;gap:.25rem;align-items:center}
+.sizer output{font:600 .78rem var(--f-ui);min-width:2rem;text-align:center;color:var(--muted)}
+.search{position:relative}
+.search input{width:100%;height:3rem;border:2px solid var(--line);border-radius:.8rem;background:var(--surface);color:var(--fg);font:1.05rem var(--f-read);padding:0 2.8rem 0 .9rem}
+.search input:focus{border-color:var(--accent);outline:none}
+.search .clr{position:absolute;right:.35rem;top:.35rem;width:2.3rem;height:2.3rem;border:0;background:transparent;font-size:1.3rem;color:var(--muted)}
+.keys{display:flex;gap:.35rem;margin-top:.5rem;overflow-x:auto;scrollbar-width:none;padding-bottom:.1rem}
+.keys::-webkit-scrollbar{display:none}
+.keys button{flex:0 0 auto;min-width:2.4rem;height:2.4rem;border:1px solid var(--line);background:var(--surface);border-radius:.55rem;font:1.1rem var(--f-read)}
+.seg{display:flex;gap:.35rem;margin-top:.5rem}
+.seg button{flex:1;height:2.4rem;border:1px solid var(--line);background:transparent;border-radius:.55rem;font-size:.9rem}
+.seg button[aria-pressed="true"],.tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-fg);border-color:var(--accent);font-weight:600}
+.tabs{display:flex;gap:.35rem;margin-top:.5rem}
+.tabs button{flex:1;height:2.4rem;border:1px solid var(--line);background:transparent;border-radius:.55rem;font-size:.9rem}
+.status{font-size:.82rem;color:var(--muted);padding:.7rem 0 .4rem;min-height:2.2rem}
+.list{display:flex;flex-direction:column;gap:.5rem}
+.card{display:block;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:.7rem;padding:.7rem .85rem;font-family:var(--f-read);font-size:calc(var(--fs)*1px);line-height:1.38;content-visibility:auto;contain-intrinsic-size:auto 5.5rem}
+.card .hw{font-weight:700}
+.card .cat{font:600 .68em var(--f-ui);background:var(--chip);color:var(--muted);border-radius:.35rem;padding:.1em .45em;margin-left:.4em;white-space:nowrap;vertical-align:.12em}
+.card .fr{display:block;margin-top:.15rem;font-style:italic;color:var(--fg)}
+.card .sn{display:block;margin-top:.15rem;font-size:.88em;color:var(--muted)}
+.card .tag{display:block;margin-top:.25rem;font:.66em var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+mark{background:var(--mark);color:var(--mark-fg);border-radius:.15em;padding:0 .05em}
+.more{margin:.9rem auto 0;display:block;height:2.8rem;padding:0 1.4rem;border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:.7rem;font-weight:600}
+.hint{background:var(--surface);border:1px solid var(--line);border-radius:.8rem;padding:1rem}
+.hint p{margin:.2rem 0 .7rem;color:var(--muted);font-size:.92rem}
+.ex{display:flex;flex-wrap:wrap;gap:.4rem}
+.ex button{border:1px solid var(--line);background:var(--bg);border-radius:2rem;padding:.35rem .8rem;font:1rem var(--f-read)}
+.letters{display:flex;flex-wrap:wrap;gap:.3rem;margin-bottom:.4rem}
+.letters button{min-width:2.4rem;height:2.4rem;border:1px solid var(--line);background:var(--surface);border-radius:.5rem;font:1.05rem var(--f-read)}
+.letters button[aria-pressed="true"]{background:var(--accent);color:var(--accent-fg);border-color:var(--accent);font-weight:700}
+/* detail */
+.sheet{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.sheet .in{width:100%;max-width:46rem;margin:0 auto;display:flex;flex-direction:column;min-height:0;flex:1}
+.sheet .tb{display:flex;gap:.45rem;align-items:center;padding:.6rem 0;border-bottom:1px solid var(--line)}
+.sheet .tb .sp{flex:1;font-size:.8rem;color:var(--muted);text-align:center}
+.sheet .body{flex:1;overflow-y:auto;padding:1rem 0 2rem;font-family:var(--f-read);font-size:calc(var(--fs)*1px);line-height:1.55;-webkit-overflow-scrolling:touch}
+.sheet h2{font:700 1.5em/1.2 var(--f-read);margin:0 0 .3rem;text-wrap:balance}
+.sheet .meta{font:.78rem var(--f-ui);color:var(--muted);margin-bottom:1rem}
+.sheet .meta b{color:var(--fg)}
+.sheet .txt{margin:0}
+.trad{display:block;font-style:italic;margin:.2em 0 .5em}
+.sheet .nav{display:flex;gap:.5rem;padding:.6rem 0 calc(.6rem + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+.sheet .nav button{flex:1;height:2.8rem;border:1px solid var(--line);background:var(--surface);border-radius:.7rem;font-weight:600}
+.sheet .nav button:disabled{opacity:.4}
+.fav[aria-pressed="true"]{color:#c9840a}
+.help{position:fixed;inset:0;z-index:30;background:color-mix(in srgb,var(--bg) 70%,transparent);display:grid;place-items:end center;backdrop-filter:blur(3px)}
+.help .p{width:100%;max-width:46rem;max-height:86%;overflow-y:auto;background:var(--surface);border:1px solid var(--line);border-radius:1rem 1rem 0 0;padding:1.1rem 1.1rem calc(1.4rem + env(safe-area-inset-bottom,0px));font-size:.93rem}
+.help h3{font:700 1.05rem var(--f-read);margin:.2rem 0 .5rem}
+.help dl{display:grid;grid-template-columns:auto 1fr;gap:.25rem .8rem;margin:.4rem 0 1rem}
+.help dt{font:600 1rem var(--f-read)}
+.help dd{margin:0;color:var(--muted)}
+.help p{margin:.3rem 0 .7rem}
+.help .x{float:right;height:2.4rem}
+.toast{position:fixed;left:50%;bottom:calc(1.2rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:.55rem 1rem;border-radius:2rem;font-size:.85rem;z-index:40}
+@media (prefers-reduced-motion:no-preference){.card,.ib,.keys button{transition:background .15s,border-color .15s}}
+</style>
 
-  <main>
-    <section class="langues" aria-label="Choix des langues">
-      <div class="champ">
-        <label for="langue-source">Je parle</label>
-        <select id="langue-source"></select>
+<div class="wrap">
+  <header class="top">
+    <div class="bar">
+      <h1>Dictionnaire Moundang<small id="count">Chargement…</small></h1>
+      <div class="sizer" role="group" aria-label="Taille du texte">
+        <button class="ib" id="smaller" aria-label="Réduire le texte" style="font-size:.85rem">A−</button>
+        <output id="fsv">18</output>
+        <button class="ib" id="bigger" aria-label="Agrandir le texte" style="font-size:1.15rem">A+</button>
       </div>
-
-      <button id="inverser" class="inverser" type="button" aria-label="Inverser les langues">⇄</button>
-
-      <div class="champ">
-        <label for="langue-cible">Je veux dire en</label>
-        <select id="langue-cible"></select>
-      </div>
-    </section>
-
-    <div class="taille" aria-label="Taille du texte">
-      <button id="plus-petit" type="button" aria-label="Réduire le texte">A−</button>
-      <button id="plus-grand" type="button" aria-label="Agrandir le texte">A+</button>
+      <button class="ib" id="theme" aria-label="Changer le thème" style="font-size:.7rem">Auto</button>
+      <button class="ib" id="helpbtn" aria-label="Aide et abréviations">?</button>
     </div>
-
-    <section class="recherche">
-      <input id="recherche" type="search" placeholder="Rechercher une phrase…" aria-label="Rechercher une phrase">
-    </section>
-
-    <section id="contenu" aria-live="polite"></section>
+    <div class="search">
+      <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false"
+        placeholder="Chercher en moundang ou en français" aria-label="Rechercher">
+      <button class="clr" id="clr" aria-label="Effacer" hidden>×</button>
+    </div>
+    <div class="keys" id="keys" aria-label="Caractères spéciaux"></div>
+    <div class="tabs" role="tablist" id="tabs">
+      <button role="tab" data-t="search" aria-selected="true">Recherche</button>
+      <button role="tab" data-t="browse" aria-selected="false">Parcourir</button>
+      <button role="tab" data-t="favs" aria-selected="false">Favoris</button>
+    </div>
+    <div class="seg" id="scope" role="group" aria-label="Chercher dans">
+      <button data-s="all" aria-pressed="true">Tout</button>
+      <button data-s="mu" aria-pressed="false">Moundang</button>
+      <button data-s="fr" aria-pressed="false">Français</button>
+    </div>
+  </header>
+  <main>
+    <div id="letters" class="letters" hidden></div>
+    <div class="status" id="status" aria-live="polite"></div>
+    <div class="list" id="list"></div>
+    <button class="more" id="more" hidden>Afficher la suite</button>
   </main>
+</div>
 
-  <footer class="pied">
-    <p>Projet en cours · langue de départ : moundang</p>
-  </footer>
+<div class="sheet" id="sheet" hidden>
+  <div class="in">
+    <div class="tb">
+      <button class="ib" id="back" aria-label="Retour">←</button>
+      <div class="sp" id="pos"></div>
+      <button class="ib fav" id="fav" aria-label="Ajouter aux favoris" aria-pressed="false">★</button>
+      <button class="ib" id="copy" aria-label="Copier la fiche">⧉</button>
+    </div>
+    <div class="body" id="dbody"></div>
+    <div class="nav"><button id="prev">← Précédent</button><button id="next">Suivant →</button></div>
+  </div>
+</div>
 
-  <script src="app.js"></script>
-</body>
-</html>
+<div class="help" id="help" hidden>
+  <div class="p" role="dialog" aria-label="Aide">
+    <button class="ib x" id="hx" aria-label="Fermer">×</button>
+    <h3>Écrire en moundang</h3>
+    <p>Sans clavier spécial, tapez <b>ng</b> pour ŋ, <b>b</b> pour ɓ, <b>d</b> pour ɗ, <b>e</b> pour ə. Les accents, les tildes (ã, ẽ) et les apostrophes sont ignorés. Les boutons sous la barre de recherche insèrent les vrais caractères.</p>
+    <h3>Abréviations</h3>
+    <dl id="legend"></dl>
+    <h3>À propos</h3>
+    <p>Texte tiré du « Dictionnaire Moundang » (Association Chrétienne pour la Littérature Moundang, © 2009, 657 pages). Les entrées ont été extraites automatiquement du PDF : quelques erreurs sont possibles. En cas de doute, la page du dictionnaire est indiquée sur chaque fiche.</p>
+    <p>Tous droits de reproduction, de traduction et d’adaptation réservés selon la mention du dictionnaire. Les données restent sur votre appareil.</p>
+  </div>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var LEG={"ɗ.":"Nom","jf.":"Verbe","ɓmsɓ.":"Adverbe","ɓmcd.f.":"Adjectif","ɓmckd.f.":"Adjectif qualificatif","ɓmccd.f.":"Préposition","zzk.":"Langue étrangère","zmmf.":"Expression, dicton"};
+var store={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+var E=[],ready=false;
+var st={tab:"search",scope:"all",shown:60,letter:null,cur:-1,list:[]};
+var favs=new Set();try{JSON.parse(store.get("mdg-favs")||"[]").forEach(function(i){favs.add(i)})}catch(e){}
+
+/* ---------- normalisation ---------- */
+var MAP={"ɓ":"b","ɗ":"d","ŋ":"n","ə":"e","ɛ":"e","ɔ":"o","ʼ":"","’":"","'":"","ʻ":""};
+function nz(s){return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[ɓɗŋəɛɔʼ’'ʻ]/g,function(m){return MAP[m]})}
+function nmap(s){var out="",map=[];for(var i=0;i<s.length;i++){var b=s[i].normalize("NFD")[0];if(/[\u0300-\u036f]/.test(s[i]))continue;b=b.toLowerCase();if(MAP.hasOwnProperty(b))b=MAP[b];for(var j=0;j<b.length;j++){out+=b[j];map.push(i)}}return{n:out,map:map}}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function hl(text,toks){
+  if(!toks||!toks.length)return esc(text);
+  var m=nmap(text),r=[];
+  toks.forEach(function(t){if(!t)return;var p=0,i;while((i=m.n.indexOf(t,p))>=0){r.push([m.map[i],m.map[i+t.length-1]+1]);p=i+t.length}});
+  if(!r.length)return esc(text);
+  r.sort(function(a,b){return a[0]-b[0]});
+  var out="",pos=0;
+  r.forEach(function(x){var a=Math.max(x[0],pos),b=x[1];while(b<text.length&&/[\u0300-\u036f]/.test(text[b]))b++;if(b<=a)return;out+=esc(text.slice(pos,a))+"<mark>"+esc(text.slice(a,b))+"</mark>";pos=b});
+  return out+esc(text.slice(pos));
+}
+function plain(t){return t.replace(/[\u0001-\u0004]/g,"")}
+function rich(t){return esc(t).replace(/\u0001(\s*\d+\.)/g,"<br><br>\u0001$1").replace(/\u0001/g,"<b>").replace(/\u0002/g,"</b>").replace(/\u0003/g,'<span class="trad">').replace(/\u0004/g,"</span>")}
+
+/* ---------- données ---------- */
+function prep(raw){
+  E=raw.map(function(r,i){
+    var t=r[4],fr=[],m,re=/\u0003([^\u0004]*)\u0004/g;
+    while((m=re.exec(t)))fr.push(m[1].trim());
+    var f=fr.join(" "),b=t.replace(/\u0003[^\u0004]*\u0004/g," ");
+    var hs=r[1].length?r[1]:[r[0]];
+    return {i:i,h:r[0],w:r[1],c:r[2],p:r[3],t:t,f:f,nh:hs.map(nz),nf:nz(f),nb:nz(plain(b)),L:letterOf(r[0])};
+  });
+}
+function letterOf(h){var s=h.replace(/^[\d.\s(]+/,"");var c=s.normalize("NFC")[0]||"?";return c.toUpperCase()}
+
+/* ---------- recherche ---------- */
+function variants(q){var n=nz(q).trim().replace(/\s+/g," ");var a=[n];var v=n.replace(/ng/g,"n");if(v!==n)a.push(v);return a}
+function has(h,toks){for(var i=0;i<toks.length;i++)if(h.indexOf(toks[i])<0)return false;return true}
+function search(q,scope){
+  var vs=variants(q),res=[];
+  for(var k=0;k<E.length;k++){
+    var e=E[k],best=9,v,j;
+    for(v=0;v<vs.length&&best>0;v++){
+      var qq=vs[v];
+      if(scope!=="fr"){
+        for(j=0;j<e.nh.length;j++){var h=e.nh[j];
+          if(h===qq){best=0;break}
+          if(best>1&&h.indexOf(qq)===0)best=1;
+          else if(best>2&&h.indexOf(qq)>0)best=2}
+      }
+      if(best>2){
+        var tk=qq.split(" ");
+        if(scope!=="mu"&&has(e.nf,tk))best=Math.min(best,3);
+        else if(scope!=="fr"&&best>4&&has(e.nb,tk))best=4;
+      }
+    }
+    if(best<9)res.push({e:e,t:best,l:e.nh[0].length});
+  }
+  res.sort(function(a,b){return a.t-b.t||a.l-b.l||a.e.i-b.e.i});
+  return {vs:vs,res:res};
+}
+
+/* ---------- affichage ---------- */
+var listEl=$("list"),statusEl=$("status"),moreEl=$("more");
+function cardHTML(e,toks,tier){
+  var hw=toks?hl(e.h,toks):esc(e.h);
+  var h='<button class="card" data-i="'+e.i+'"><span class="hw">'+hw+'</span>'+(e.c?'<span class="cat">'+esc(e.c)+'</span>':'');
+  if(e.f)h+='<span class="fr">'+(toks?hl(e.f,toks):esc(e.f))+'</span>';
+  if(tier===4&&toks){
+    var txt=plain(e.t.replace(/\u0003[^\u0004]*\u0004/g," ")).replace(/^[^:]*:\s*/,"");
+    var m=nmap(txt),ix=-1;for(var k=0;k<toks.length&&ix<0;k++)ix=m.n.indexOf(toks[k]);
+    var a=ix>=0?Math.max(0,m.map[ix]-40):0;
+    var sn=txt.slice(a,a+150);
+    h+='<span class="sn">'+(a>0?"…":"")+hl(sn,toks)+"…</span>";
+  }
+  if(tier===3)h+='<span class="tag">dans la traduction</span>';
+  if(tier===4)h+='<span class="tag">dans le texte</span>';
+  return h+"</button>";
+}
+function render(items,toks,append,start){
+  var html="";
+  for(var k=start;k<Math.min(items.length,st.shown);k++){var it=items[k];html+=cardHTML(it.e||it,toks,it.t)}
+  if(append)listEl.insertAdjacentHTML("beforeend",html);else listEl.innerHTML=html;
+  moreEl.hidden=items.length<=st.shown;
+}
+function hintHTML(){
+  return '<div class="hint"><p>Tapez un mot moundang ou français. Exemples à essayer :</p><div class="ex">'+
+   ["baŋgorai","chimpanzé","ɓe","eau","mundaŋ"].map(function(w){return '<button data-ex="'+w+'">'+w+"</button>"}).join("")+"</div></div>";
+}
+function update(append){
+  if(!ready)return;
+  var q=$("q").value.trim();
+  $("clr").hidden=!q;
+  $("scope").hidden=st.tab!=="search";
+  $("letters").hidden=st.tab!=="browse";
+  if(st.tab==="search"){
+    if(!q){st.list=[];listEl.innerHTML=hintHTML();statusEl.textContent="";moreEl.hidden=true;return}
+    var r=search(q,st.scope);
+    var prev=st.list.length&&append?Math.min(st.list.length,st.shown-60):0;
+    st.list=r.res;st.toks=r.vs;
+    statusEl.textContent=r.res.length?r.res.length+(r.res.length>1?" résultats":" résultat"):"Aucun résultat. Essayez moins de lettres, ou l’autre langue.";
+    render(st.list,st.toks,append,append?prev:0);
+  }else if(st.tab==="browse"){
+    var Ls=[],seen={};E.forEach(function(e){if(!seen[e.L]){seen[e.L]=0;Ls.push(e.L)}seen[e.L]++});
+    if(!st.letter)st.letter=Ls[0];
+    $("letters").innerHTML=Ls.map(function(l){return '<button data-l="'+esc(l)+'" aria-pressed="'+(l===st.letter)+'">'+esc(l)+"</button>"}).join("");
+    st.list=E.filter(function(e){return e.L===st.letter});
+    statusEl.textContent="Lettre "+st.letter+" : "+st.list.length+" entrées";
+    render(st.list,null,append,append?st.shown-60:0);
+  }else{
+    st.list=E.filter(function(e){return favs.has(e.i)});
+    statusEl.textContent=st.list.length?st.list.length+" favori"+(st.list.length>1?"s":""):"";
+    if(!st.list.length){listEl.innerHTML='<div class="hint"><p>Aucun favori. Ouvrez une entrée et touchez ★ pour la garder ici.</p></div>';moreEl.hidden=true}
+    else render(st.list,null,append,append?st.shown-60:0);
+  }
+}
+var timer;
+function resetAndUpdate(){st.shown=60;update(false)}
+$("q").addEventListener("input",function(){clearTimeout(timer);timer=setTimeout(resetAndUpdate,90)});
+$("clr").addEventListener("click",function(){$("q").value="";resetAndUpdate();$("q").focus()});
+moreEl.addEventListener("click",function(){st.shown+=60;update(true)});
+listEl.addEventListener("click",function(ev){
+  var c=ev.target.closest("[data-i]");if(c){openEntry(+c.dataset.i,true);return}
+  var x=ev.target.closest("[data-ex]");if(x){$("q").value=x.dataset.ex;resetAndUpdate()}
+});
+$("tabs").addEventListener("click",function(ev){var b=ev.target.closest("[data-t]");if(!b)return;
+  st.tab=b.dataset.t;[].forEach.call($("tabs").children,function(x){x.setAttribute("aria-selected",x===b)});resetAndUpdate();window.scrollTo(0,0)});
+$("scope").addEventListener("click",function(ev){var b=ev.target.closest("[data-s]");if(!b)return;
+  st.scope=b.dataset.s;[].forEach.call($("scope").children,function(x){x.setAttribute("aria-pressed",x===b)});resetAndUpdate()});
+$("letters").addEventListener("click",function(ev){var b=ev.target.closest("[data-l]");if(!b)return;st.letter=b.dataset.l;resetAndUpdate();window.scrollTo(0,0)});
+/* caractères spéciaux */
+"ɓ ɗ ŋ ə ɛ ɔ ʼ ã ẽ ĩ õ ũ Ɓ Ɗ".split(" ").forEach(function(c){var b=document.createElement("button");b.textContent=c;b.setAttribute("aria-label","Insérer "+c);
+  b.addEventListener("mousedown",function(e){e.preventDefault()});
+  b.addEventListener("click",function(){var i=$("q"),s=i.selectionStart==null?i.value.length:i.selectionStart,e=i.selectionEnd==null?s:i.selectionEnd;
+    i.value=i.value.slice(0,s)+c+i.value.slice(e);i.focus();i.setSelectionRange(s+c.length,s+c.length);resetAndUpdate()});
+  $("keys").appendChild(b)});
+
+/* ---------- fiche ---------- */
+function openEntry(i,push){
+  var e=E[i];if(!e)return;st.cur=i;
+  var cats=e.c.split(/\s+/).map(function(t){return LEG[t]}).filter(Boolean).join(" · ");
+  $("dbody").innerHTML='<h2>'+esc(e.h)+'</h2><div class="meta">'+(e.c?'<b>'+esc(e.c)+'</b>'+(cats?" — "+esc(cats):"")+" · ":"")+'page '+e.p+' du dictionnaire</div><p class="txt">'+rich(e.t)+'</p>';
+  $("dbody").scrollTop=0;
+  var inList=st.list.map(function(x){return (x.e||x).i}),k=inList.indexOf(i);
+  st.nav=k>=0?inList:null;st.k=k;
+  $("prev").disabled=k<=0&&i<=0;$("next").disabled=k>=0?k>=inList.length-1&&i>=E.length-1:i>=E.length-1;
+  $("pos").textContent=k>=0?(k+1)+" / "+inList.length:"entrée "+(i+1);
+  setFav();
+  $("sheet").hidden=false;document.body.style.overflow="hidden";
+  if(push&&location.hash!=="#e"+i){try{location.hash="e"+i}catch(x){}}
+}
+function closeEntry(){$("sheet").hidden=true;document.body.style.overflow=""}
+function step(d){
+  var i=st.cur,n;
+  if(st.nav&&st.k>=0){var k=st.k+d;if(k<0||k>=st.nav.length)return;n=st.nav[k]}else n=i+d;
+  if(n<0||n>=E.length)return;
+  try{location.hash="e"+n}catch(x){openEntry(n,false)}
+}
+function setFav(){var f=favs.has(st.cur);$("fav").setAttribute("aria-pressed",f)}
+$("prev").addEventListener("click",function(){step(-1)});
+$("next").addEventListener("click",function(){step(1)});
+$("back").addEventListener("click",function(){if(/^#e\d+$/.test(location.hash)){history.back()}else closeEntry()});
+$("fav").addEventListener("click",function(){var i=st.cur;if(favs.has(i))favs.delete(i);else favs.add(i);store.set("mdg-favs",JSON.stringify([].slice.call(favs)));setFav();toast(favs.has(i)?"Ajouté aux favoris":"Retiré des favoris");if(st.tab==="favs")update(false)});
+$("copy").addEventListener("click",function(){var e=E[st.cur],t=e.h+(e.c?" ("+e.c+")":"")+"\n"+plain(e.t).replace(/^[^:]*:\s*/,"");
+  try{navigator.clipboard.writeText(t).then(function(){toast("Fiche copiée")},function(){toast("Copie refusée")})}catch(x){toast("Copie impossible")}});
+function route(){var m=/^#e(\d+)$/.exec(location.hash);if(m&&ready)openEntry(+m[1],false);else closeEntry()}
+window.addEventListener("hashchange",route);
+document.addEventListener("keydown",function(ev){if(ev.key==="Escape"){if(!$("help").hidden)$("help").hidden=true;else if(!$("sheet").hidden)$("back").click()}
+  if(!$("sheet").hidden){if(ev.key==="ArrowLeft")step(-1);if(ev.key==="ArrowRight")step(1)}});
+function toast(m){var t=$("toast");t.textContent=m;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(function(){t.hidden=true},1400)}
+
+/* ---------- réglages ---------- */
+function setFs(n,save){n=Math.max(14,Math.min(34,n));document.documentElement.style.setProperty("--fs",n);$("fsv").textContent=n;if(save)store.set("mdg-fs",String(n));return n}
+var fs=setFs(parseInt(store.get("mdg-fs"),10)||18,false);
+$("smaller").addEventListener("click",function(){fs=setFs(fs-2,true)});
+$("bigger").addEventListener("click",function(){fs=setFs(fs+2,true)});
+var themes=["auto","light","dark"],th=store.get("mdg-theme")||"auto";
+function applyTheme(){var r=document.documentElement;if(th==="auto")r.removeAttribute("data-theme");else r.setAttribute("data-theme",th);
+  $("theme").textContent=th==="auto"?"Auto":th==="light"?"Clair":"Nuit";$("theme").setAttribute("aria-label","Thème : "+(th==="auto"?"automatique":th==="light"?"clair":"sombre"))}
+applyTheme();
+$("theme").addEventListener("click",function(){th=themes[(themes.indexOf(th)+1)%3];store.set("mdg-theme",th);applyTheme()});
+$("legend").innerHTML=Object.keys(LEG).map(function(k){return "<dt>"+esc(k)+"</dt><dd>"+esc(LEG[k])+"</dd>"}).join("");
+$("helpbtn").addEventListener("click",function(){$("help").hidden=false});
+$("hx").addEventListener("click",function(){$("help").hidden=true});
+$("help").addEventListener("click",function(ev){if(ev.target===$("help"))$("help").hidden=true});
+
+/* ---------- chargement ---------- */
+fetch("data.json").then(function(r){return r.json()}).then(function(d){
+  prep(d);ready=true;
+  $("count").textContent=E.length.toLocaleString("fr-FR")+" entrées";
+  update(false);route();
+}).catch(function(){statusEl.textContent="Impossible de charger data.json. Ouvrez l’application depuis le site publié, pas directement depuis le fichier."});
+try{if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register("sw.js").catch(function(){})}catch(e){}
+})();
+</script>
