@@ -4,6 +4,7 @@
   "fr": "Comment te sens-tu ?",
   "en": "How do you feel?",
   "de": "Wie fühlst du dich?",
+  "es": "¿Cómo te sientes?",
   "moundang": "Mo laa zahsuu ɓo ga ɗəne?"
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Je me sens bien.",
   "en": "I feel well.",
   "de": "Ich fühle mich gut.",
+  "es": "Me siento bien.",
   "moundang": "Me laa suu ɓe ga pəswah no."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Je suis malade.",
   "en": "I am sick.",
   "de": "Ich bin krank.",
+  "es": "Estoy enfermo.",
   "moundang": "Me ne syemme."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "J'ai de la fièvre.",
   "en": "I have a fever.",
   "de": "Ich habe Fieber.",
+  "es": "Tengo fiebre.",
   "moundang": "Suu a haŋ me."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "J'ai mal à la tête.",
   "en": "I have a headache.",
   "de": "Ich habe Kopfschmerzen.",
+  "es": "Me duele la cabeza.",
   "moundang": "Tətəl tə 'wah me."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "J'ai mal au ventre.",
   "en": "I have a stomachache.",
   "de": "Ich habe Bauchschmerzen.",
+  "es": "Me duele el estómago.",
   "moundang": "Ɓər tə syen me."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "J'ai mal au dos.",
   "en": "I have back pain.",
   "de": "Ich habe Rückenschmerzen.",
+  "es": "Me duele la espalda.",
   "moundang": "Cel tə syen me."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Je tousse beaucoup.",
   "en": "I am coughing a lot.",
   "de": "Ich huste viel.",
+  "es": "Toso mucho.",
   "moundang": "Me yel pəli."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "J'ai un rhume.",
   "en": "I have a cold.",
   "de": "Ich habe eine Erkältung.",
+  "es": "Estoy resfriado.",
   "moundang": "Me nə məŋjwaa."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Je suis fatigué.",
   "en": "I am tired.",
   "de": "Ich bin müde.",
+  "es": "Estoy cansado.",
   "moundang": "Me gaɓ ɓo."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Je dors mal.",
   "en": "I sleep badly.",
   "de": "Ich schlafe schlecht.",
+  "es": "Duermo mal.",
   "moundang": "Me ka nənəm pəsãh ya."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "J'ai besoin de repos.",
   "en": "I need some rest.",
   "de": "Ich brauche Ruhe.",
+  "es": "Necesito descansar.",
   "moundang": "Me tə 'yah ka 'yak suu."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Bois beaucoup d'eau.",
   "en": "Drink plenty of water.",
   "de": "Trink viel Wasser.",
+  "es": "Bebe mucha agua.",
   "moundang": "Mo zwə bii pəli."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Mange des aliments sains.",
   "en": "Eat healthy food.",
   "de": "Iss gesunde Lebensmittel.",
+  "es": "Come alimentos sanos.",
   "moundang": "Mo re farel ma bai 'namme."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Fais un peu d'exercice.",
   "en": "Get some exercise.",
   "de": "Beweg dich ein wenig.",
+  "es": "Haz un poco de ejercicio.",
   "moundang": "Mo laŋsuu njee njee."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Prends soin de toi.",
   "en": "Take care of yourself.",
   "de": "Pass auf dich auf.",
+  "es": "Cuídate.",
   "moundang": "Mo gbə suu ɓo pəsãhe."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Je vais bientôt mieux.",
   "en": "I am getting better soon.",
   "de": "Mir geht es bald besser.",
+  "es": "Pronto estaré mejor.",
   "moundang": "Me laa suu ɓe ga pəram no."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Je suis complètement guéri.",
   "en": "I am completely healed.",
   "de": "Ich bin völlig genesen.",
+  "es": "Estoy completamente curado.",
   "moundang": "Me laɓ ɓe."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Merci pour tes conseils.",
   "en": "Thank you for your advice.",
   "de": "Danke für deine Ratschläge.",
+  "es": "Gracias por tus consejos.",
   "moundang": "Soko mor gbahjol ɓo."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Que Dieu te guérisse.",
   "en": "May God heal you.",
   "de": "Gott möge dich heilen.",
+  "es": "Que Dios te sane.",
   "moundang": "Masəŋ mo laɓ mo."
  }
 ]

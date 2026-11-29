@@ -4,6 +4,7 @@
   "fr": "Je vais au champ.",
   "en": "I am going to the farm.",
   "de": "Ich gehe aufs Feld.",
+  "es": "Voy al campo.",
   "moundang": "Me ga 'wahe"
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Nous cultivons le maïs.",
   "en": "We grow maize.",
   "de": "Wir bauen Mais an.",
+  "es": "Cultivamos maíz.",
   "moundang": "Aru pəə sor zuhuŋni."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Nous cultivons le mil.",
   "en": "We grow millet.",
   "de": "Wir bauen Hirse an.",
+  "es": "Cultivamos mijo.",
   "moundang": "Ru pəə sorre."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Nous cultivons le sorgho.",
   "en": "We grow sorghum.",
   "de": "Wir bauen Sorghum an.",
+  "es": "Cultivamos sorgo.",
   "moundang": "Ru pəə sor kalle."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Il faut préparer le champ.",
   "en": "We must prepare the field.",
   "de": "Wir müssen das Feld vorbereiten.",
+  "es": "Hay que preparar el campo.",
   "moundang": "A fii ka zyeɓ 'wahe."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "La terre est fertile.",
   "en": "The soil is fertile.",
   "de": "Der Boden ist fruchtbar.",
+  "es": "La tierra es fértil.",
   "moundang": "Sər ah pə swahe."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Il commence à pleuvoir.",
   "en": "It is starting to rain.",
   "de": "Es fängt an zu regnen.",
+  "es": "Empieza a llover.",
   "moundang": "Bam təŋ tan ɓe."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Nous semons aujourd'hui.",
   "en": "We are sowing today.",
   "de": "Wir säen heute.",
+  "es": "Hoy sembramos.",
   "moundang": "Ru tə ruu fan tə'nah ko."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Les plantes poussent bien.",
   "en": "The plants are growing well.",
   "de": "Die Pflanzen wachsen gut.",
+  "es": "Las plantas crecen bien.",
   "moundang": "Fan ruu tə ciŋ pəsãh no."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Il faut enlever les mauvaises herbes.",
   "en": "We must remove the weeds.",
   "de": "Wir müssen das Unkraut entfernen.",
+  "es": "Hay que quitar la maleza.",
   "moundang": "A fii ka lwəə fãa ga lalle."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "La récolte sera bonne.",
   "en": "The harvest will be good.",
   "de": "Die Ernte wird gut.",
+  "es": "La cosecha será buena.",
   "moundang": "Fan gwahl ga yea pəsãhe."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Nous récoltons le maïs.",
   "en": "We are harvesting maize.",
   "de": "Wir ernten den Mais.",
+  "es": "Cosechamos el maíz.",
   "moundang": "Ru tə hah sor zuhuŋni."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Les sacs sont pleins.",
   "en": "The sacks are full.",
   "de": "Die Säcke sind voll.",
+  "es": "Los sacos están llenos.",
   "moundang": "Dahra baa ɓe."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Transportons la récolte.",
   "en": "Let's transport the harvest.",
   "de": "Lasst uns die Ernte transportieren.",
+  "es": "Transportemos la cosecha.",
   "moundang": "Na woo fan kpãhpəə ga yaŋ."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Le travail est terminé.",
   "en": "The work is finished.",
   "de": "Die Arbeit ist beendet.",
+  "es": "El trabajo ha terminado.",
   "moundang": "Yeɓ vərɓe."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Merci pour votre aide.",
   "en": "Thank you for your help.",
   "de": "Danke für Ihre Hilfe.",
+  "es": "Gracias por su ayuda.",
   "moundang": "Soko mor gbahjol ɓiiri."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "L'agriculture nourrit la famille.",
   "en": "Farming feeds the family.",
   "de": "Die Landwirtschaft ernährt die Familie.",
+  "es": "La agricultura alimenta a la familia.",
   "moundang": "Fankpahəə a wol piicelle."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Il faut protéger les cultures.",
   "en": "We must protect the crops.",
   "de": "Wir müssen die Pflanzen schützen.",
+  "es": "Hay que proteger los cultivos.",
   "moundang": "A fii ka byak fan kpahpəə."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Un bon agriculteur est patient.",
   "en": "A good farmer is patient.",
   "de": "Ein guter Landwirt ist geduldig.",
+  "es": "Un buen agricultor es paciente.",
   "moundang": "Dəɓ pəpəə ma nə tətəl a yea pə moyen."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Que Dieu bénisse nos récoltes.",
   "en": "May God bless our harvests.",
   "de": "Möge Gott unsere Ernten segnen.",
+  "es": "Que Dios bendiga nuestras cosechas.",
   "moundang": "Masəŋ mo kãn ko ẽe ah tə fan gwahl mana."
  }
 ]

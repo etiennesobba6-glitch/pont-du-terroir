@@ -4,6 +4,7 @@
   "fr": "Bonjour, madame.",
   "en": "Good morning, madam.",
   "de": "Guten Tag, Madame.",
+  "es": "Buenos días, señora.",
   "moundang": "Me haozah mo ɓe madam"
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Combien cela coûte-t-il ?",
   "en": "How much does it cost?",
   "de": "Wie viel kostet das?",
+  "es": "¿Cuánto cuesta?",
   "moundang": "A lee kəɗəne?"
  },
  {
@@ -18,6 +20,7 @@
   "fr": "C'est trop cher.",
   "en": "It is too expensive.",
   "de": "Das ist zu teuer.",
+  "es": "Es demasiado caro.",
   "moundang": "Lee ah ne wii."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Pouvez-vous réduire le prix ?",
   "en": "Can you lower the price?",
   "de": "Können Sie den Preis senken?",
+  "es": "¿Puede bajar el precio?",
   "moundang": "Mo gak nəə soo ah ga lal no ne?"
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Je voudrais acheter ceci.",
   "en": "I would like to buy this.",
   "de": "Ich möchte das hier kaufen.",
+  "es": "Quisiera comprar esto.",
   "moundang": "Me 'yah ka lee maino."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Avez-vous des tomates ?",
   "en": "Do you have tomatoes?",
   "de": "Haben Sie Tomaten?",
+  "es": "¿Tiene tomates?",
   "moundang": "Mo no ne tomate ne?"
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Donnez-moi un kilo.",
   "en": "Give me one kilogram.",
   "de": "Geben Sie mir ein Kilo.",
+  "es": "Deme un kilo.",
   "moundang": "Mo nyii nyii me kilo vaŋno."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Je prends celui-ci.",
   "en": "I'll take this one.",
   "de": "Ich nehme diesen hier.",
+  "es": "Me llevo este.",
   "moundang": "Me ga ɓaŋ ma nyeeno."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Je n'ai pas assez d'argent.",
   "en": "I don't have enough money.",
   "de": "Ich habe nicht genug Geld.",
+  "es": "No tengo suficiente dinero.",
   "moundang": "Me ka ne lak pəlli ya."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Voici votre monnaie.",
   "en": "Here is your change.",
   "de": "Hier ist Ihr Wechselgeld.",
+  "es": "Aquí tiene su cambio.",
   "moundang": "Təcoŋ lak ɓo nyeeno"
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Merci pour votre achat.",
   "en": "Thank you for your purchase.",
   "de": "Danke für Ihren Einkauf.",
+  "es": "Gracias por su compra.",
   "moundang": "Soko mor mo lee fan jol ɓe."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Revenez bientôt.",
   "en": "Come back soon.",
   "de": "Kommen Sie bald wieder.",
+  "es": "Vuelva pronto.",
   "moundang": "Ga pel njee ɓe ka mo jin ge ɗə."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Le marché est très animé aujourd'hui.",
   "en": "The market is very busy today.",
   "de": "Der Markt ist heute sehr belebt.",
+  "es": "El mercado está muy animado hoy.",
   "moundang": "Luma baa ɓo tə'nahko."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Les légumes sont frais.",
   "en": "The vegetables are fresh.",
   "de": "Das Gemüse ist frisch.",
+  "es": "Las verduras están frescas.",
   "moundang": "Goo nãa a pə pəə̃"
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Je cherche du savon.",
   "en": "I am looking for soap.",
   "de": "Ich suche Seife.",
+  "es": "Busco jabón.",
   "moundang": "Me tə kyeɓ təm vãh fanne."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Où se trouve la boucherie ?",
   "en": "Where is the butcher's shop?",
   "de": "Wo ist die Metzgerei?",
+  "es": "¿Dónde está la carnicería?",
   "moundang": "Luma nəə a kẽne?"
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Avez-vous un sac ?",
   "en": "Do you have a bag?",
   "de": "Haben Sie eine Tasche?",
+  "es": "¿Tiene una bolsa?",
   "moundang": "Mo ne dah no ne?"
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Je paie en espèces.",
   "en": "I am paying in cash.",
   "de": "Ich zahle bar.",
+  "es": "Pago en efectivo.",
   "moundang": "Me ga lee ne lakre."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Merci, au revoir.",
   "en": "Thank you, goodbye.",
   "de": "Danke, auf Wiedersehen.",
+  "es": "Gracias, adiós.",
   "moundang": "Soko, sai pelle."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "À la prochaine !",
   "en": "See you next time!",
   "de": "Bis zum nächsten Mal!",
+  "es": "¡Hasta la próxima!",
   "moundang": "Sai comki ba."
  }
 ]

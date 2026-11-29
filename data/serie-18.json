@@ -4,6 +4,7 @@
   "fr": "Je sais lire.",
   "en": "I can read.",
   "de": "Ich kann lesen.",
+  "es": "Sé leer.",
   "moundang": "Ame tə kee ɗerewol ɓe."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Je sais écrire.",
   "en": "I can write.",
   "de": "Ich kann schreiben.",
+  "es": "Sé escribir.",
   "moundang": "Me tə wŋəə̃ fan ɓe."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Lis cette phrase.",
   "en": "Read this sentence.",
   "de": "Lies diesen Satz.",
+  "es": "Lee esta frase.",
   "moundang": "Mo kee fan wŋəə̃ mai ɗao."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Écris ton nom.",
   "en": "Write your name.",
   "de": "Schreib deinen Namen.",
+  "es": "Escribe tu nombre.",
   "moundang": "Mo wŋəə̃ təɗii ɓo"
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Écris avec un stylo.",
   "en": "Write with a pen.",
   "de": "Schreib mit einem Stift.",
+  "es": "Escribe con bolígrafo.",
   "moundang": "Mo wŋəə̃ ne byak."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Utilise un crayon.",
   "en": "Use a pencil.",
   "de": "Benutze einen Bleistift.",
+  "es": "Usa un lápiz.",
   "moundang": "Mo wŋəə̃ ne karyoŋ."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Écris proprement.",
   "en": "Write neatly.",
   "de": "Schreib ordentlich.",
+  "es": "Escribe con letra clara.",
   "moundang": "Mo wŋəə̃ bai 'namme."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Lis lentement.",
   "en": "Read slowly.",
   "de": "Lies langsam.",
+  "es": "Lee despacio.",
   "moundang": "Mo kee suu sak."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Lis plus fort.",
   "en": "Read louder.",
   "de": "Lies lauter.",
+  "es": "Lee más fuerte.",
   "moundang": "Mo kee ge səŋ ne swahe."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Épelez ce mot.",
   "en": "Spell this word.",
   "de": "Buchstabiert dieses Wort.",
+  "es": "Deletreen esta palabra.",
   "moundang": "Mo cuu syel masyin ãh vaŋno vaŋno"
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Ce mot est facile.",
   "en": "This word is easy.",
   "de": "Dieses Wort ist leicht.",
+  "es": "Esta palabra es fácil.",
   "moundang": "Fan mai ka wŋəə̃ ne gaɓ ya."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Ce texte est difficile.",
   "en": "This text is difficult.",
   "de": "Dieser Text ist schwierig.",
+  "es": "Este texto es difícil.",
   "moundang": "Laa mor fan wŋəə̃ mai a pəgaɓɓe."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Copie cette phrase.",
   "en": "Copy this sentence.",
   "de": "Schreib diesen Satz ab.",
+  "es": "Copia esta frase.",
   "moundang": "Mo wŋəə̃ ɗal fan ma nyẽeno."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Corrige cette faute.",
   "en": "Correct this mistake.",
   "de": "Verbessere diesen Fehler.",
+  "es": "Corrige este error.",
   "moundang": "Mo zyeɓ fan mai mo zyak ɓo nyẽeno."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Tourne la page.",
   "en": "Turn the page.",
   "de": "Blättere um.",
+  "es": "Pasa la página.",
   "moundang": "Mo gbər paze ma pelle."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "J'aime lire des livres.",
   "en": "I like reading books.",
   "de": "Ich lese gern Bücher.",
+  "es": "Me gusta leer libros.",
   "moundang": "Me 'yah kee liivər."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "J'écris une lettre.",
   "en": "I am writing a letter.",
   "de": "Ich schreibe einen Brief.",
+  "es": "Estoy escribiendo una carta.",
   "moundang": "Me tə wŋəə̃ leetər."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Que signifie ce mot ?",
   "en": "What does this word mean?",
   "de": "Was bedeutet dieses Wort?",
+  "es": "¿Qué significa esta palabra?",
   "moundang": "Moo mai 'yah faa ɗəne?"
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Lis jusqu'à la fin.",
   "en": "Read to the end.",
   "de": "Lies bis zum Ende.",
+  "es": "Lee hasta el final.",
   "moundang": "Mo kee dai in zah ahe."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Continue à apprendre.",
   "en": "Keep learning.",
   "de": "Lerne weiter.",
+  "es": "Sigue aprendiendo.",
   "moundang": "Mo ge pel ne fee fanne."
  }
 ]

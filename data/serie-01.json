@@ -4,6 +4,7 @@
   "fr": "Bonjour !",
   "en": "Hello!",
   "de": "Guten Tag!",
+  "es": "¡Buenos días!",
   "moundang": "Mo cee ɓe ne?"
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Bonsoir !",
   "en": "Good evening!",
   "de": "Guten Abend!",
+  "es": "¡Buenas noches!",
   "moundang": "Mo kaa lil ɗəne?"
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Bonne nuit !",
   "en": "Good night!",
   "de": "Gute Nacht!",
+  "es": "¡Buenas noches!",
   "moundang": "Mo swə swuŋ jam o."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Salut !",
   "en": "Hi!",
   "de": "Hallo!",
+  "es": "¡Hola!",
   "moundang": "Me haozah wol ɓo ɓe."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Bienvenue !",
   "en": "Welcome!",
   "de": "Willkommen!",
+  "es": "¡Bienvenido!",
   "moundang": "Mo dai jam o."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Comment vas-tu ?",
   "en": "How are you?",
   "de": "Wie geht's?",
+  "es": "¿Cómo estás?",
   "moundang": "Mo ga ɗəne?"
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Je vais bien, merci.",
   "en": "I am fine, thank you.",
   "de": "Mir geht es gut, danke.",
+  "es": "Estoy bien, gracias.",
   "moundang": "Me no jam, soko."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Et toi ?",
   "en": "And you?",
   "de": "Und dir?",
+  "es": "¿Y tú?",
   "moundang": "Ma ɓo mo ga ɗəne?"
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Très bien, merci.",
   "en": "Very well, thank you.",
   "de": "Sehr gut, danke.",
+  "es": "Muy bien, gracias.",
   "moundang": "Pəswah pəlii."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Comment t'appelles-tu ?",
   "en": "What is your name?",
   "de": "Wie heißt du?",
+  "es": "¿Cómo te llamas?",
   "moundang": "A ɗiira mo ɗene?"
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Je m'appelle Étienne.",
   "en": "My name is Etienne.",
   "de": "Ich heiße Etienne.",
+  "es": "Me llamo Étienne.",
   "moundang": "A ɗiira me ne Etienne."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Enchanté de faire ta connaissance.",
   "en": "Nice to meet you.",
   "de": "Freut mich, dich kennenzulernen.",
+  "es": "Encantado de conocerte.",
   "moundang": "Me laa pə'nyãh ne tan mo ɓe?"
  },
  {
@@ -88,6 +100,7 @@
   "fr": "D'où viens-tu ?",
   "en": "Where are you from?",
   "de": "Woher kommst du?",
+  "es": "¿De dónde eres?",
   "moundang": "Yaŋ ɓo a kẽne?"
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Je viens du Cameroun.",
   "en": "I am from Cameroon.",
   "de": "Ich komme aus Kamerun.",
+  "es": "Soy de Camerún.",
   "moundang": "Me ur Kamerun."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Où habites-tu ?",
   "en": "Where do you live?",
   "de": "Wo wohnst du?",
+  "es": "¿Dónde vives?",
   "moundang": "Mo kaa ɓo kẽne?"
  },
  {
@@ -109,6 +124,7 @@
   "fr": "J'habite à Guider.",
   "en": "I live in Guider.",
   "de": "Ich wohne in Guider.",
+  "es": "Vivo en Guider.",
   "moundang": "Ame Guider."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Quel âge as-tu ?",
   "en": "How old are you?",
   "de": "Wie alt bist du?",
+  "es": "¿Cuántos años tienes?",
   "moundang": "Mo ne syii kəɗəne?"
  },
  {
@@ -123,6 +140,7 @@
   "fr": "J'ai trente ans.",
   "en": "I am thirty years old.",
   "de": "Ich bin dreißig Jahre alt.",
+  "es": "Tengo treinta años.",
   "moundang": "Me nə syii jama sai."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Au revoir !",
   "en": "Goodbye!",
   "de": "Auf Wiedersehen!",
+  "es": "¡Adiós!",
   "moundang": "Mo ge jam o."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "À bientôt !",
   "en": "See you soon!",
   "de": "Bis bald!",
+  "es": "¡Hasta pronto!",
   "moundang": "Sai pel o."
  }
 ]

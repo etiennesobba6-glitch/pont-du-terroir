@@ -4,6 +4,7 @@
   "fr": "Allô !",
   "en": "Hello!",
   "de": "Hallo!",
+  "es": "¡Hola!",
   "moundang": "Alo!"
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Qui est à l'appareil ?",
   "en": "Who is calling?",
   "de": "Wer ist am Apparat?",
+  "es": "¿Quién llama?",
   "moundang": "Azu ye zah apparey ne?"
  },
  {
@@ -18,6 +20,7 @@
   "fr": "C'est moi.",
   "en": "It's me.",
   "de": "Ich bin's.",
+  "es": "Soy yo.",
   "moundang": "Ame yo."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Comment vas-tu ?",
   "en": "How are you?",
   "de": "Wie geht's?",
+  "es": "¿Cómo estás?",
   "moundang": "Mo ga ɗəne?"
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Je t'appelle plus tard.",
   "en": "I will call you later.",
   "de": "Ich rufe dich später an.",
+  "es": "Te llamo más tarde.",
   "moundang": "Me ɗii mo ga pel njee baa."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Peux-tu m'entendre ?",
   "en": "Can you hear me?",
   "de": "Kannst du mich hören?",
+  "es": "¿Me oyes?",
   "moundang": "Mo gak laa me no ne?"
  },
  {
@@ -46,6 +52,7 @@
   "fr": "La communication est mauvaise.",
   "en": "The connection is poor.",
   "de": "Die Verbindung ist schlecht.",
+  "es": "Se oye mal.",
   "moundang": "Rezo ka pəsãh ya."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Je n'ai plus de crédit.",
   "en": "I have no more airtime.",
   "de": "Ich habe kein Guthaben mehr.",
+  "es": "Me he quedado sin saldo.",
   "moundang": "Me ka ne credi yao."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Envoie-moi un message.",
   "en": "Send me a message.",
   "de": "Schick mir eine Nachricht.",
+  "es": "Envíame un mensaje.",
   "moundang": "Mo pee mesazyə ge me o."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "J'ai reçu ton message.",
   "en": "I received your message.",
   "de": "Ich habe deine Nachricht erhalten.",
+  "es": "Recibí tu mensaje.",
   "moundang": "Me lwaa mesazyə ɓo ɓe."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Merci pour ton appel.",
   "en": "Thank you for your call.",
   "de": "Danke für deinen Anruf.",
+  "es": "Gracias por tu llamada.",
   "moundang": "Soko mor ɗii ɓo mo ɗii me."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Mon téléphone est déchargé.",
   "en": "My phone battery is dead.",
   "de": "Mein Handy-Akku ist leer.",
+  "es": "Mi teléfono se ha quedado sin batería.",
   "moundang": "Bateri ɓe ɗər ɓo."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Je recharge mon téléphone.",
   "en": "I am charging my phone.",
   "de": "Ich lade mein Handy auf.",
+  "es": "Estoy cargando mi teléfono.",
   "moundang": "Me mãa telefon ɓo zah wii."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Quel est ton numéro ?",
   "en": "What is your phone number?",
   "de": "Wie ist deine Nummer?",
+  "es": "¿Cuál es tu número?",
   "moundang": "Lamba ɓo ɗəne?"
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Voici mon numéro.",
   "en": "Here is my phone number.",
   "de": "Hier ist meine Nummer.",
+  "es": "Aquí está mi número.",
   "moundang": "Lamba ɓe nyẽeno."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Je t'enverrai les informations.",
   "en": "I will send you the information.",
   "de": "Ich schicke dir die Informationen.",
+  "es": "Te enviaré la información.",
   "moundang": "Me pee ɓə ah ga nyii mo baa."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Nous pouvons parler maintenant.",
   "en": "We can talk now.",
   "de": "Wir können jetzt sprechen.",
+  "es": "Ya podemos hablar.",
   "moundang": "Təzəə̃ na gak faɓəə no."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Bonne journée !",
   "en": "Have a nice day!",
   "de": "Einen schönen Tag noch!",
+  "es": "¡Que tengas un buen día!",
   "moundang": "Mo kaa com jam."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "À bientôt au téléphone.",
   "en": "Talk to you soon.",
   "de": "Bis bald am Telefon.",
+  "es": "Hasta pronto por teléfono.",
   "moundang": "Na lwaa kii pə telefon baa."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Au revoir !",
   "en": "Goodbye!",
   "de": "Auf Wiedersehen!",
+  "es": "¡Adiós!",
   "moundang": "Sai pel o."
  }
 ]

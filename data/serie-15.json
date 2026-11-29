@@ -4,6 +4,7 @@
   "fr": "Quel temps fait-il aujourd'hui ?",
   "en": "What's the weather like today?",
   "de": "Wie ist das Wetter heute?",
+  "es": "¿Qué tiempo hace hoy?",
   "moundang": "Cok a tə'nah ɗəne?"
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Il fait beau.",
   "en": "The weather is nice.",
   "de": "Das Wetter ist schön.",
+  "es": "Hace buen tiempo.",
   "moundang": "Cok a pə'nyãhre."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Il fait chaud.",
   "en": "It is hot.",
   "de": "Es ist heiß.",
+  "es": "Hace calor.",
   "moundang": "Cok ləə ɓo."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Il fait froid.",
   "en": "It is cold.",
   "de": "Es ist kalt.",
+  "es": "Hace frío.",
   "moundang": "Cok pə wokki."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Il pleut.",
   "en": "It is raining.",
   "de": "Es regnet.",
+  "es": "Está lloviendo.",
   "moundang": "Bam tə tani."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Il va pleuvoir.",
   "en": "It is going to rain.",
   "de": "Es wird regnen.",
+  "es": "Va a llover.",
   "moundang": "Bam tə ga tə."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Le soleil brille.",
   "en": "The sun is shining.",
   "de": "Die Sonne scheint.",
+  "es": "El sol brilla.",
   "moundang": "Com tə cooni."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Le ciel est couvert.",
   "en": "The sky is cloudy.",
   "de": "Der Himmel ist bewölkt.",
+  "es": "El cielo está nublado.",
   "moundang": "Cok jiŋ ɓo."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Il y a du vent.",
   "en": "It is windy.",
   "de": "Es ist windig.",
+  "es": "Hay viento.",
   "moundang": "Zyak tə kuuni."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Il y a de l'orage.",
   "en": "There is a thunderstorm.",
   "de": "Es gibt ein Gewitter.",
+  "es": "Hay tormenta.",
   "moundang": "Bam masyaksuu tə tanni."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "La pluie est forte.",
   "en": "The rain is heavy.",
   "de": "Der Regen ist stark.",
+  "es": "La lluvia es fuerte.",
   "moundang": "Bam tə tan pəllii."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Il fait frais ce matin.",
   "en": "It is cool this morning.",
   "de": "Es ist heute Morgen kühl.",
+  "es": "Esta mañana hace fresco.",
   "moundang": "Cok pə wok ne zah'nan nyẽeko."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "La chaleur est intense aujourd'hui.",
   "en": "It is very hot today.",
   "de": "Es ist heute sehr heiß.",
+  "es": "Hoy hace un calor intenso.",
   "moundang": "Tə'nah cok ləə kal te suu ɓo."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "La saison des pluies a commencé.",
   "en": "The rainy season has begun.",
   "de": "Die Regenzeit hat begonnen.",
+  "es": "Ha comenzado la estación de lluvias.",
   "moundang": "Zah bam cee ɓe."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "La saison sèche est arrivée.",
   "en": "The dry season has arrived.",
   "de": "Die Trockenzeit ist da.",
+  "es": "Ha llegado la estación seca.",
   "moundang": "Kal dai ɓe."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Prenez un parapluie.",
   "en": "Take an umbrella.",
   "de": "Nehmt einen Regenschirm mit.",
+  "es": "Lleven un paraguas.",
   "moundang": "Mo ɓaŋ fan rii bamme."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Porte un pull, il fait froid.",
   "en": "Wear a sweater; it is cold.",
   "de": "Zieh einen Pullover an, es ist kalt.",
+  "es": "Ponte un suéter, hace frío.",
   "moundang": "Mo ɓoo yeri celle, cok pə wokki."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Restons à l'abri de la pluie.",
   "en": "Let's stay out of the rain.",
   "de": "Bleiben wir vor dem Regen im Trockenen.",
+  "es": "Quedémonos a cubierto de la lluvia.",
   "moundang": "Na kyeɓ cok kaa bamme."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Quel beau temps !",
   "en": "What beautiful weather!",
   "de": "Was für ein schönes Wetter!",
+  "es": "¡Qué buen tiempo!",
   "moundang": "Cok joŋ ɓo pə'nãh ɗəne?"
  },
  {
@@ -137,6 +156,7 @@
   "fr": "J'aime ce temps.",
   "en": "I like this weather.",
   "de": "Ich mag dieses Wetter.",
+  "es": "Me gusta este tiempo.",
   "moundang": "Me 'yah cok mo yea nai ko."
  }
 ]

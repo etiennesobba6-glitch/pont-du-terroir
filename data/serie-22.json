@@ -4,6 +4,7 @@
   "fr": "Je dois voir un médecin.",
   "en": "I need to see a doctor.",
   "de": "Ich muss zum Arzt gehen.",
+  "es": "Tengo que ver a un médico.",
   "moundang": "Me tə 'yah lwaa dəɓtər malii."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Où est l'hôpital ?",
   "en": "Where is the hospital?",
   "de": "Wo ist das Krankenhaus?",
+  "es": "¿Dónde está el hospital?",
   "moundang": "Yaŋ syiŋ a kẽne?"
  },
  {
@@ -18,6 +20,7 @@
   "fr": "J'ai besoin d'aide.",
   "en": "I need help.",
   "de": "Ich brauche Hilfe.",
+  "es": "Necesito ayuda.",
   "moundang": "Me tə 'yah gbahjolle."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Le médecin va vous examiner.",
   "en": "The doctor will examine you.",
   "de": "Der Arzt wird Sie untersuchen.",
+  "es": "El médico le va a examinar.",
   "moundang": "Dəɓtər ma lii ga ẽe mo."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Ouvrez la bouche.",
   "en": "Open your mouth.",
   "de": "Öffnen Sie den Mund.",
+  "es": "Abra la boca.",
   "moundang": "Mo gbər zahe."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Respirez profondément.",
   "en": "Breathe deeply.",
   "de": "Atmen Sie tief ein.",
+  "es": "Respire profundamente.",
   "moundang": "Mo i tə'yak pə sãhe."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Avez-vous de la douleur ?",
   "en": "Are you in pain?",
   "de": "Haben Sie Schmerzen?",
+  "es": "¿Tiene dolor?",
   "moundang": "Mo laa fasyen ne?"
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Depuis quand êtes-vous malade ?",
   "en": "How long have you been sick?",
   "de": "Seit wann sind Sie krank?",
+  "es": "¿Desde cuándo está enfermo?",
   "moundang": "Syem ah təŋ mo nə kẽne?"
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Avez-vous de la fièvre ?",
   "en": "Do you have a fever?",
   "de": "Haben Sie Fieber?",
+  "es": "¿Tiene fiebre?",
   "moundang": "Suu a haŋ mo ne?"
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Votre tension est normale.",
   "en": "Your blood pressure is normal.",
   "de": "Ihr Blutdruck ist normal.",
+  "es": "Su tensión es normal.",
   "moundang": "Təŋsyioŋ ɓo pəsãh no."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Vous devez faire une prise de sang.",
   "en": "You need a blood test.",
   "de": "Sie müssen Blut abnehmen lassen.",
+  "es": "Tiene que hacerse un análisis de sangre.",
   "moundang": "A fii ka ɓaŋ syim ɓo."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Vous pouvez rentrer chez vous.",
   "en": "You may go home.",
   "de": "Sie können nach Hause gehen.",
+  "es": "Puede volver a casa.",
   "moundang": "Mo gak jin ga yaŋ no."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Revenez dans une semaine.",
   "en": "Come back in one week.",
   "de": "Kommen Sie in einer Woche wieder.",
+  "es": "Vuelva dentro de una semana.",
   "moundang": "Mo jin ge fahfal luma vaŋno."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Suivez les conseils du médecin.",
   "en": "Follow the doctor's advice.",
   "de": "Befolgen Sie den Rat des Arztes.",
+  "es": "Siga los consejos del médico.",
   "moundang": "Mo syee mor ɓə lai dəɓtər malii mo nyii mo."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "L'infirmier va vous aider.",
   "en": "The nurse will help you.",
   "de": "Der Pfleger wird Ihnen helfen.",
+  "es": "El enfermero le ayudará.",
   "moundang": "Dəɓtər ga gbahjol ɓo."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Où est la salle d'attente ?",
   "en": "Where is the waiting room?",
   "de": "Wo ist das Wartezimmer?",
+  "es": "¿Dónde está la sala de espera?",
   "moundang": "Yaŋ za ma kyaŋ a kẽne?"
  },
  {
@@ -116,6 +132,7 @@
   "fr": "L'urgence est de ce côté.",
   "en": "The emergency room is this way.",
   "de": "Die Notaufnahme ist in dieser Richtung.",
+  "es": "Urgencias está por aquí.",
   "moundang": "Cok syem gaɓra a nə kə nyẽeno."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Merci, docteur.",
   "en": "Thank you, doctor.",
   "de": "Danke, Herr Doktor.",
+  "es": "Gracias, doctor.",
   "moundang": "Soko, dəɓtər."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Je me sens déjà mieux.",
   "en": "I already feel better.",
   "de": "Ich fühle mich schon besser.",
+  "es": "Ya me siento mejor.",
   "moundang": "Me laa suu ɓe pəram o."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Bonne guérison !",
   "en": "Get well soon!",
   "de": "Gute Besserung!",
+  "es": "¡Que se mejore pronto!",
   "moundang": "Me cwaa mo lwaa jam."
  }
 ]

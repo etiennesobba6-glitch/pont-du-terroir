@@ -4,6 +4,7 @@
   "fr": "Bonjour, mon ami.",
   "en": "Hello, my friend.",
   "de": "Guten Tag, mein Freund.",
+  "es": "Hola, amigo mío.",
   "moundang": "Me haozah mo ɓe paryaŋ ɓe."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Comment va ta famille ?",
   "en": "How is your family?",
   "de": "Wie geht es deiner Familie?",
+  "es": "¿Cómo está tu familia?",
   "moundang": "Piicel ɓo ga ɗəne?"
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Merci de ta visite.",
   "en": "Thank you for your visit.",
   "de": "Danke für deinen Besuch.",
+  "es": "Gracias por tu visita.",
   "moundang": "Soko mor mo ge ẽe me."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Tu es toujours le bienvenu.",
   "en": "You are always welcome.",
   "de": "Du bist immer willkommen.",
+  "es": "Siempre eres bienvenido.",
   "moundang": "Me nyii mo nə laa pə'nyãh cẽecẽe."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "J'apprécie ton amitié.",
   "en": "I appreciate your friendship.",
   "de": "Ich schätze deine Freundschaft.",
+  "es": "Aprecio tu amistad.",
   "moundang": "Me sãa mo paryaŋ ɓe."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Aidons-nous les uns les autres.",
   "en": "Let us help one another.",
   "de": "Helfen wir einander.",
+  "es": "Ayudémonos unos a otros.",
   "moundang": "Na gbahjol kii."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Le respect est important.",
   "en": "Respect is important.",
   "de": "Respekt ist wichtig.",
+  "es": "El respeto es importante.",
   "moundang": "Kee suu a pə yəkki."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Il faut dire la vérité.",
   "en": "We should tell the truth.",
   "de": "Man sollte die Wahrheit sagen.",
+  "es": "Hay que decir la verdad.",
   "moundang": "Mo faa goŋnga"
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Pardonne-moi, s'il te plaît.",
   "en": "Please forgive me.",
   "de": "Verzeih mir bitte.",
+  "es": "Perdóname, por favor.",
   "moundang": "Mo rõm me, me pəə so."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Je te pardonne.",
   "en": "I forgive you.",
   "de": "Ich verzeihe dir.",
+  "es": "Te perdono.",
   "moundang": "Me rõm mo ɓe."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Vivons en paix.",
   "en": "Let us live in peace.",
   "de": "Leben wir in Frieden.",
+  "es": "Vivamos en paz.",
   "moundang": "Na kaa wo ki nə jam."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Écoutons les autres avec attention.",
   "en": "Let us listen to others carefully.",
   "de": "Hören wir anderen aufmerksam zu.",
+  "es": "Escuchemos a los demás con atención.",
   "moundang": "Na syii sok ka laa ɓəfaa kii pəsãhe."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Chacun mérite le respect.",
   "en": "Everyone deserves respect.",
   "de": "Jeder verdient Respekt.",
+  "es": "Todos merecen respeto.",
   "moundang": "Zune daŋ 'yah za mo kee zye."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Les bons voisins s'entraident.",
   "en": "Good neighbors help each other.",
   "de": "Gute Nachbarn helfen einander.",
+  "es": "Los buenos vecinos se ayudan.",
   "moundang": "Za jək ma sãh ah a gbahra jol ki."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Merci pour ton soutien.",
   "en": "Thank you for your support.",
   "de": "Danke für deine Unterstützung.",
+  "es": "Gracias por tu apoyo.",
   "moundang": "Soko mor gbahjol ɓo."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Je suis heureux de te voir.",
   "en": "I am happy to see you.",
   "de": "Ich freue mich, dich zu sehen.",
+  "es": "Me alegra verte.",
   "moundang": "Me laapə'nyãh nə kwan mo."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "À bientôt, mon ami.",
   "en": "See you soon, my friend.",
   "de": "Bis bald, mein Freund.",
+  "es": "Hasta pronto, amigo mío.",
   "moundang": "Sai pel o paryaŋ ɓe."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Passe le bonjour à ta famille.",
   "en": "Give my greetings to your family.",
   "de": "Grüß deine Familie von mir.",
+  "es": "Saluda a tu familia de mi parte.",
   "moundang": "Mo haozah piicel ɓo gŋ."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Prenons soin les uns des autres.",
   "en": "Let us take care of one another.",
   "de": "Kümmern wir uns umeinander.",
+  "es": "Cuidémonos unos a otros.",
   "moundang": "Na gbə ki pəsãh kəsyil kii."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "L'amitié est un trésor.",
   "en": "Friendship is a treasure.",
   "de": "Freundschaft ist ein Schatz.",
+  "es": "La amistad es un tesoro.",
   "moundang": "Gban paryaŋ sye joŋ yo."
  }
 ]

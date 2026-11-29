@@ -4,6 +4,7 @@
   "fr": "J'ai faim.",
   "en": "I am hungry.",
   "de": "Ich habe Hunger.",
+  "es": "Tengo hambre.",
   "moundang": "Koŋ i me ɓo."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "J'ai soif.",
   "en": "I am thirsty.",
   "de": "Ich habe Durst.",
+  "es": "Tengo sed.",
   "moundang": "Koŋ bii i me ɓo."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Le repas est prêt.",
   "en": "The meal is ready.",
   "de": "Das Essen ist fertig.",
+  "es": "La comida está lista.",
   "moundang": "Farel joŋ ɓe."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Venez manger.",
   "en": "Come and eat.",
   "de": "Kommt essen.",
+  "es": "Vengan a comer.",
   "moundang": "We ge re farelle."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Asseyez-vous, s'il vous plaît.",
   "en": "Please, have a seat.",
   "de": "Setzen Sie sich bitte.",
+  "es": "Siéntese, por favor.",
   "moundang": "We kaa ge səŋ o, we 'yah ɓe."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Bon appétit !",
   "en": "Enjoy your meal!",
   "de": "Guten Appetit!",
+  "es": "¡Buen provecho!",
   "moundang": "Farel ah mo 'nyãh zah ɓo."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Le repas est délicieux.",
   "en": "The meal is delicious.",
   "de": "Das Essen ist köstlich.",
+  "es": "La comida está deliciosa.",
   "moundang": "Farel ah pə'nyãhre."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "J'aime ce plat.",
   "en": "I like this dish.",
   "de": "Ich mag dieses Gericht.",
+  "es": "Me gusta este plato.",
   "moundang": "Me 'yah farel mai ko."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Je n'aime pas ce plat.",
   "en": "I don't like this dish.",
   "de": "Ich mag dieses Gericht nicht.",
+  "es": "No me gusta este plato.",
   "moundang": "Me 'yah farel mai ya."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Donne-moi un peu de riz.",
   "en": "Give me some rice.",
   "de": "Gib mir etwas Reis.",
+  "es": "Dame un poco de arroz.",
   "moundang": "Mo nyii sorfãa me njee ɗao."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Passe-moi le sel, s'il te plaît.",
   "en": "Pass me the salt, please.",
   "de": "Reich mir bitte das Salz.",
+  "es": "Pásame la sal, por favor.",
   "moundang": "Mo nyen ɓeekãh ge me sa, mo 'yah ɓe."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Veux-tu encore à manger ?",
   "en": "Do you want some more food?",
   "de": "Möchtest du noch etwas essen?",
+  "es": "¿Quieres más comida?",
   "moundang": "Mo 'yah farel no kpə ne?"
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Oui, un peu, merci.",
   "en": "Yes, a little, thank you.",
   "de": "Ja, ein bisschen, danke.",
+  "es": "Sí, un poco, gracias.",
   "moundang": "Awo, njee to, soko."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Non, merci, je suis rassasié.",
   "en": "No, thank you. I am full.",
   "de": "Nein danke, ich bin satt.",
+  "es": "No, gracias, estoy lleno.",
   "moundang": "Kay, soko, me sahɓ ɓe."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Bois un peu d'eau.",
   "en": "Drink some water.",
   "de": "Trink etwas Wasser.",
+  "es": "Bebe un poco de agua.",
   "moundang": "Mo zwə bii njee ɗao."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Le repas est chaud.",
   "en": "The meal is hot.",
   "de": "Das Essen ist heiß.",
+  "es": "La comida está caliente.",
   "moundang": "Farel ah nə wii."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Le repas est froid.",
   "en": "The meal is cold.",
   "de": "Das Essen ist kalt.",
+  "es": "La comida está fría.",
   "moundang": "Farel ah pewokki."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Qui a préparé ce repas ?",
   "en": "Who prepared this meal?",
   "de": "Wer hat dieses Essen gekocht?",
+  "es": "¿Quién preparó esta comida?",
   "moundang": "Azu ye joŋ farel mai ne?"
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Merci pour ce bon repas.",
   "en": "Thank you for this good meal.",
   "de": "Danke für das gute Essen.",
+  "es": "Gracias por esta buena comida.",
   "moundang": "Soro mor farel ma 'nyãh maino."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "À table !",
   "en": "Dinner is ready! / Come to the table!",
   "de": "Zu Tisch!",
+  "es": "¡A la mesa!",
   "moundang": "We ge zah farelle."
  }
 ]

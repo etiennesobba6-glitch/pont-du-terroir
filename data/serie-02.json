@@ -4,6 +4,7 @@
   "fr": "Merci.",
   "en": "Thank you.",
   "de": "Danke.",
+  "es": "Gracias.",
   "moundang": "Soko."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Merci beaucoup.",
   "en": "Thank you very much.",
   "de": "Vielen Dank.",
+  "es": "Muchas gracias.",
   "moundang": "Soko pəlli."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Je t'en prie.",
   "en": "You're welcome.",
   "de": "Gern geschehen.",
+  "es": "De nada.",
   "moundang": "Soko fẽne."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "S'il te plaît.",
   "en": "Please.",
   "de": "Bitte.",
+  "es": "Por favor.",
   "moundang": "Mo 'yah ɓe."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Excuse-moi.",
   "en": "Excuse me.",
   "de": "Entschuldige.",
+  "es": "Perdóname.",
   "moundang": "Mo rõm me."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Je suis désolé.",
   "en": "I am sorry.",
   "de": "Es tut mir leid.",
+  "es": "Lo siento.",
   "moundang": "Me ka ne dabərai ki yao."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Ce n'est pas grave.",
   "en": "It's okay.",
   "de": "Das ist nicht schlimm.",
+  "es": "No pasa nada.",
   "moundang": "Ka ne ɓəə ki gŋ ya."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Avec plaisir.",
   "en": "My pleasure.",
   "de": "Sehr gern.",
+  "es": "Con mucho gusto.",
   "moundang": "Ne 'yahe."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Félicitations !",
   "en": "Congratulations!",
   "de": "Herzlichen Glückwunsch!",
+  "es": "¡Felicidades!",
   "moundang": "Me yii mo."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Bonne chance !",
   "en": "Good luck!",
   "de": "Viel Glück!",
+  "es": "¡Buena suerte!",
   "moundang": "Mo yea ne pejii."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Bon courage !",
   "en": "Good luck! / Stay strong!",
   "de": "Nur Mut!",
+  "es": "¡Ánimo!",
   "moundang": "Mo uu pəyakke!"
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Merci pour ton aide.",
   "en": "Thank you for your help.",
   "de": "Danke für deine Hilfe.",
+  "es": "Gracias por tu ayuda.",
   "moundang": "Soko mor mo gbahjol ɓe."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Puis-je vous aider ?",
   "en": "May I help you?",
   "de": "Kann ich Ihnen helfen?",
+  "es": "¿Puedo ayudarle?",
   "moundang": "Me gbahjol ɓo ɗao ne?"
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Oui, merci.",
   "en": "Yes, thank you.",
   "de": "Ja, danke.",
+  "es": "Sí, gracias.",
   "moundang": "Ka nə ɓəə ya, soko."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Non, merci.",
   "en": "No, thank you.",
   "de": "Nein, danke.",
+  "es": "No, gracias.",
   "moundang": "Mo soɓ o, soko."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Après vous.",
   "en": "After you.",
   "de": "Nach Ihnen.",
+  "es": "Después de usted.",
   "moundang": "Fahfal ɓo sə."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Je vous remercie.",
   "en": "I thank you.",
   "de": "Ich danke Ihnen.",
+  "es": "Se lo agradezco.",
   "moundang": "Me joŋ soko nyii mo."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "C'est très gentil.",
   "en": "That's very kind.",
   "de": "Das ist sehr nett.",
+  "es": "Es muy amable.",
   "moundang": "Fan ãh joŋ ɓo ne hakkilo sãhe."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Passe une bonne journée.",
   "en": "Have a nice day.",
   "de": "Hab einen schönen Tag.",
+  "es": "Que tengas un buen día.",
   "moundang": "Mo kaa com jam o."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "À demain.",
   "en": "See you tomorrow.",
   "de": "Bis morgen.",
+  "es": "Hasta mañana.",
   "moundang": "Sai tə'nan o."
  }
 ]

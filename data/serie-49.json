@@ -4,6 +4,7 @@
   "fr": "Comment t'appelles-tu ?",
   "en": "What is your name?",
   "de": "Wie heißt du?",
+  "es": "¿Cómo te llamas?",
   "moundang": ""
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Quel âge as-tu ?",
   "en": "How old are you?",
   "de": "Wie alt bist du?",
+  "es": "¿Cuántos años tienes?",
   "moundang": ""
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Où habites-tu ?",
   "en": "Where do you live?",
   "de": "Wo wohnst du?",
+  "es": "¿Dónde vives?",
   "moundang": ""
  },
  {
@@ -25,6 +28,7 @@
   "fr": "D'où viens-tu ?",
   "en": "Where are you from?",
   "de": "Woher kommst du?",
+  "es": "¿De dónde eres?",
   "moundang": ""
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Quelle est ta profession ?",
   "en": "What is your profession?",
   "de": "Was ist dein Beruf?",
+  "es": "¿A qué te dedicas?",
   "moundang": ""
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Quelle heure est-il ?",
   "en": "What time is it?",
   "de": "Wie spät ist es?",
+  "es": "¿Qué hora es?",
   "moundang": ""
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Quel jour sommes-nous ?",
   "en": "What day is it today?",
   "de": "Welcher Tag ist heute?",
+  "es": "¿Qué día es hoy?",
   "moundang": ""
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Quelle est la date d'aujourd'hui ?",
   "en": "What is today's date?",
   "de": "Welches Datum haben wir heute?",
+  "es": "¿Cuál es la fecha de hoy?",
   "moundang": ""
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Combien cela coûte-t-il ?",
   "en": "How much does it cost?",
   "de": "Wie viel kostet das?",
+  "es": "¿Cuánto cuesta?",
   "moundang": ""
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Puis-je vous aider ?",
   "en": "May I help you?",
   "de": "Kann ich Ihnen helfen?",
+  "es": "¿Puedo ayudarle?",
   "moundang": ""
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Où allez-vous ?",
   "en": "Where are you going?",
   "de": "Wohin gehen Sie?",
+  "es": "¿A dónde va?",
   "moundang": ""
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Que cherchez-vous ?",
   "en": "What are you looking for?",
   "de": "Was suchen Sie?",
+  "es": "¿Qué busca?",
   "moundang": ""
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Pouvez-vous répéter ?",
   "en": "Can you repeat, please?",
   "de": "Können Sie das bitte wiederholen?",
+  "es": "¿Puede repetir, por favor?",
   "moundang": ""
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Que signifie ce mot ?",
   "en": "What does this word mean?",
   "de": "Was bedeutet dieses Wort?",
+  "es": "¿Qué significa esta palabra?",
   "moundang": ""
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Comment dit-on cela en anglais ?",
   "en": "How do you say that in English?",
   "de": "Wie sagt man das auf Englisch?",
+  "es": "¿Cómo se dice eso en inglés?",
   "moundang": ""
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Comment dit-on cela en français ?",
   "en": "How do you say that in French?",
   "de": "Wie sagt man das auf Französisch?",
+  "es": "¿Cómo se dice eso en francés?",
   "moundang": ""
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Pouvez-vous parler plus lentement ?",
   "en": "Can you speak more slowly?",
   "de": "Können Sie bitte langsamer sprechen?",
+  "es": "¿Puede hablar más despacio?",
   "moundang": ""
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Avez-vous compris ?",
   "en": "Have you understood?",
   "de": "Haben Sie verstanden?",
+  "es": "¿Ha entendido?",
   "moundang": ""
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Oui, j'ai compris.",
   "en": "Yes, I have understood.",
   "de": "Ja, ich habe verstanden.",
+  "es": "Sí, he entendido.",
   "moundang": ""
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Non, je n'ai pas compris.",
   "en": "No, I have not understood.",
   "de": "Nein, ich habe nicht verstanden.",
+  "es": "No, no he entendido.",
   "moundang": ""
  }
 ]

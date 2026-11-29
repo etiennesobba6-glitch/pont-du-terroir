@@ -4,6 +4,7 @@
   "fr": "Où est la gare routière ?",
   "en": "Where is the bus station?",
   "de": "Wo ist der Busbahnhof?",
+  "es": "¿Dónde está la estación de autobuses?",
   "moundang": "Cok ɓaŋ dah kẽne?"
  },
  {
@@ -11,6 +12,7 @@
   "fr": "À quelle heure part le bus ?",
   "en": "What time does the bus leave?",
   "de": "Um wie viel Uhr fährt der Bus ab?",
+  "es": "¿A qué hora sale el autobús?",
   "moundang": "Busə ga kal ne vãm kəɗəne?"
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Le bus est arrivé.",
   "en": "The bus has arrived.",
   "de": "Der Bus ist angekommen.",
+  "es": "El autobús ha llegado.",
   "moundang": "Busə dai cok ɓe."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Le bus est en retard.",
   "en": "The bus is late.",
   "de": "Der Bus hat Verspätung.",
+  "es": "El autobús llega tarde.",
   "moundang": "Busə ka ge dai gwari ya."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "J'attends le taxi.",
   "en": "I am waiting for the taxi.",
   "de": "Ich warte auf das Taxi.",
+  "es": "Espero el taxi.",
   "moundang": "Me tə byak muŋtəə dan zyil yaŋ."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Je vais en moto.",
   "en": "I am going by motorcycle.",
   "de": "Ich fahre mit dem Motorrad.",
+  "es": "Voy en moto.",
   "moundang": "Me ga ne moto"
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Nous voyageons en voiture.",
   "en": "We are travelling by car.",
   "de": "Wir reisen mit dem Auto.",
+  "es": "Viajamos en coche.",
   "moundang": "Ru tə ga joŋ gwəə nə muŋtəə."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Combien coûte le transport ?",
   "en": "How much is the fare?",
   "de": "Wie viel kostet die Fahrt?",
+  "es": "¿Cuánto cuesta el transporte?",
   "moundang": "Lak muŋtəə ah a soo kəɗəne?"
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Voici votre ticket.",
   "en": "Here is your ticket.",
   "de": "Hier ist Ihr Ticket.",
+  "es": "Aquí tiene su billete.",
   "moundang": "Tike ɓo nyẽeno."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Gardez bien votre ticket.",
   "en": "Keep your ticket safe.",
   "de": "Bewahren Sie Ihr Ticket gut auf.",
+  "es": "Guarde bien su billete.",
   "moundang": "Mo kan tike ɓo pəsãhe."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Où allez-vous ?",
   "en": "Where are you going?",
   "de": "Wohin fahren Sie?",
+  "es": "¿A dónde va?",
   "moundang": "We ga kẽne?"
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Je vais à Maroua.",
   "en": "I am going to Maroua.",
   "de": "Ich fahre nach Maroua.",
+  "es": "Voy a Maroua.",
   "moundang": "Me ga Maroua."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Descendez ici, s'il vous plaît.",
   "en": "Please let me get off here.",
   "de": "Lassen Sie mich bitte hier aussteigen.",
+  "es": "Bájeme aquí, por favor.",
   "moundang": "We ɗii nyẽeko, we zyii no ɓe."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Ce siège est libre.",
   "en": "This seat is free.",
   "de": "Dieser Platz ist frei.",
+  "es": "Este asiento está libre.",
   "moundang": "Cok kal mai ka ne dəɓ ya."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Attachez votre ceinture.",
   "en": "Fasten your seat belt.",
   "de": "Legen Sie Ihren Sicherheitsgurt an.",
+  "es": "Abróchese el cinturón.",
   "moundang": "We baŋ ganda ɓiiri."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Le voyage dure deux heures.",
   "en": "The trip takes two hours.",
   "de": "Die Fahrt dauert zwei Stunden.",
+  "es": "El viaje dura dos horas.",
   "moundang": "Fahlii gwəə ah ga ɓaŋ vãm gwaa."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Le chauffeur conduit prudemment.",
   "en": "The driver is driving carefully.",
   "de": "Der Fahrer fährt vorsichtig.",
+  "es": "El conductor conduce con prudencia.",
   "moundang": "Pa ɗaŋ muŋtəə ah a ɗaŋ ne yela."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Nous sommes arrivés à destination.",
   "en": "We have arrived at our destination.",
   "de": "Wir sind an unserem Ziel angekommen.",
+  "es": "Hemos llegado a nuestro destino.",
   "moundang": "Na dai cok ɓe."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Merci pour le trajet.",
   "en": "Thank you for the ride.",
   "de": "Danke für die Fahrt.",
+  "es": "Gracias por el viaje.",
   "moundang": "Soko mor ɓə syee fahlii ahe."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "À la prochaine !",
   "en": "See you next time!",
   "de": "Bis zum nächsten Mal!",
+  "es": "¡Hasta la próxima!",
   "moundang": "Sai pelle."
  }
 ]

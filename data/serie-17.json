@@ -4,6 +4,7 @@
   "fr": "Entrez dans la classe.",
   "en": "Come into the classroom.",
   "de": "Kommt ins Klassenzimmer.",
+  "es": "Entren en la clase.",
   "moundang": "We dan ge ɓər yaŋ fan fee o"
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Asseyez-vous.",
   "en": "Sit down.",
   "de": "Setzt euch.",
+  "es": "Siéntense.",
   "moundang": "We hai ge səŋ o."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Levez-vous.",
   "en": "Stand up.",
   "de": "Steht auf.",
+  "es": "Levántense.",
   "moundang": "We ur səŋ."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Écoutez attentivement.",
   "en": "Listen carefully.",
   "de": "Hört aufmerksam zu.",
+  "es": "Escuchen con atención.",
   "moundang": "We syii sok pəsãhe."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Regardez le tableau.",
   "en": "Look at the board.",
   "de": "Schaut an die Tafel.",
+  "es": "Miren la pizarra.",
   "moundang": "We ẽe cok ge wo tabəlo."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Ouvrez votre livre.",
   "en": "Open your book.",
   "de": "Schlagt euer Buch auf.",
+  "es": "Abran su libro.",
   "moundang": "We gbər liivər ɓiiri."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Fermez votre livre.",
   "en": "Close your book.",
   "de": "Schließt euer Buch.",
+  "es": "Cierren su libro.",
   "moundang": "We coo liivər ɓiiri."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Prenez votre cahier.",
   "en": "Take your notebook.",
   "de": "Nehmt euer Heft.",
+  "es": "Tomen su cuaderno.",
   "moundang": "We ɓaŋ kayie ɓiiri."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Écrivez la date.",
   "en": "Write the date.",
   "de": "Schreibt das Datum auf.",
+  "es": "Escriban la fecha.",
   "moundang": "We wŋəə̃ zah'nan tə'nahko."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Lisez à haute voix.",
   "en": "Read aloud.",
   "de": "Lest laut vor.",
+  "es": "Lean en voz alta.",
   "moundang": "We kee fan ne kyaŋ ge səŋ."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Répétez après moi.",
   "en": "Repeat after me.",
   "de": "Sprecht mir nach.",
+  "es": "Repitan después de mí.",
   "moundang": "We faa fahfal ɓe."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Qui connaît la réponse ?",
   "en": "Who knows the answer?",
   "de": "Wer kennt die Antwort?",
+  "es": "¿Quién sabe la respuesta?",
   "moundang": "Azu tə zyii ah ɓe ne?"
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Levez la main avant de parler.",
   "en": "Raise your hand before speaking.",
   "de": "Hebt die Hand, bevor ihr sprecht.",
+  "es": "Levanten la mano antes de hablar.",
   "moundang": "We ɓaŋ jol daŋ ɗə ka we faa ɓə baa."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Travaillez en groupe.",
   "en": "Work in groups.",
   "de": "Arbeitet in Gruppen.",
+  "es": "Trabajen en grupo.",
   "moundang": "We jon yeɓ təki"
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Effacez le tableau.",
   "en": "Erase the board.",
   "de": "Wischt die Tafel ab.",
+  "es": "Borren la pizarra.",
   "moundang": "We tah tabəlo."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Rangez vos affaires.",
   "en": "Put your things away.",
   "de": "Räumt eure Sachen auf.",
+  "es": "Guarden sus cosas.",
   "moundang": "We tai fan ɓii ge dahe."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Le cours est terminé.",
   "en": "The lesson is over.",
   "de": "Der Unterricht ist zu Ende.",
+  "es": "La clase ha terminado.",
   "moundang": "Fan fee vər ɓe."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Avez-vous des questions ?",
   "en": "Do you have any questions?",
   "de": "Habt ihr Fragen?",
+  "es": "¿Tienen preguntas?",
   "moundang": "We ne fii no ne?"
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Merci pour votre attention.",
   "en": "Thank you for your attention.",
   "de": "Danke für eure Aufmerksamkeit.",
+  "es": "Gracias por su atención.",
   "moundang": "Soko mor we syii sok pəsãhe"
  },
  {
@@ -137,6 +156,7 @@
   "fr": "À demain, les enfants !",
   "en": "See you tomorrow, children!",
   "de": "Bis morgen, Kinder!",
+  "es": "¡Hasta mañana, niños!",
   "moundang": "Sai tə'nan o weere"
  }
 ]

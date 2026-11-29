@@ -4,6 +4,7 @@
   "fr": "Quel est ton métier ?",
   "en": "What is your job?",
   "de": "Was ist dein Beruf?",
+  "es": "¿A qué te dedicas?",
   "moundang": "Amo joŋ yeɓ fẽene?"
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Je suis enseignant.",
   "en": "I am a teacher.",
   "de": "Ich bin Lehrer.",
+  "es": "Soy maestro.",
   "moundang": "Me cuu fanne."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Il est agriculteur.",
   "en": "He is a farmer.",
   "de": "Er ist Landwirt.",
+  "es": "Él es agricultor.",
   "moundang": "Ako ye dəɓ pəpəə."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Elle est infirmière.",
   "en": "She is a nurse.",
   "de": "Sie ist Krankenschwester.",
+  "es": "Ella es enfermera.",
   "moundang": "Ako ye dəɓtər ma lanni"
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Mon frère est mécanicien.",
   "en": "My brother is a mechanic.",
   "de": "Mein Bruder ist Mechaniker.",
+  "es": "Mi hermano es mecánico.",
   "moundang": "Na maɓe ma wor makanisyãh yo."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Ma sœur est couturière.",
   "en": "My sister is a tailor.",
   "de": "Meine Schwester ist Schneiderin.",
+  "es": "Mi hermana es costurera.",
   "moundang": "Na maɓe ma win ma sãa fan o."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Je vais au travail.",
   "en": "I am going to work.",
   "de": "Ich gehe zur Arbeit.",
+  "es": "Voy al trabajo.",
   "moundang": "Me tə ga yeɓɓe."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Le travail commence à huit heures.",
   "en": "Work starts at eight o'clock.",
   "de": "Die Arbeit beginnt um acht Uhr.",
+  "es": "El trabajo empieza a las ocho.",
   "moundang": "Yeɓ a təŋ ne vãm nama."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "J'aime mon travail.",
   "en": "I like my job.",
   "de": "Ich mag meine Arbeit.",
+  "es": "Me gusta mi trabajo.",
   "moundang": "Me 'yah yeɓ ɓe no."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Aujourd'hui, je travaille beaucoup.",
   "en": "Today I am working hard.",
   "de": "Heute arbeite ich viel.",
+  "es": "Hoy trabajo mucho.",
   "moundang": "Tə'naãh me tə joŋ yeɓ pəli."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Nous travaillons en équipe.",
   "en": "We work as a team.",
   "de": "Wir arbeiten im Team.",
+  "es": "Trabajamos en equipo.",
   "moundang": "Ru joŋ yeɓ nə kwəlii."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Le travail est terminé.",
   "en": "The work is finished.",
   "de": "Die Arbeit ist beendet.",
+  "es": "El trabajo ha terminado.",
   "moundang": "Yeɓ vər ɓe."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Bon travail !",
   "en": "Good job!",
   "de": "Gute Arbeit!",
+  "es": "¡Buen trabajo!",
   "moundang": "Mo joŋ yeɓ ne jam!"
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Cherche du travail.",
   "en": "Look for a job.",
   "de": "Such dir Arbeit.",
+  "es": "Busca trabajo.",
   "moundang": "Mo kyeɓ yeɓɓe."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Il aime aider les autres.",
   "en": "He likes helping others.",
   "de": "Er hilft gern anderen.",
+  "es": "Le gusta ayudar a los demás.",
   "moundang": "A 'yah ko gbahjol za ki."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Chaque métier est important.",
   "en": "Every job is important.",
   "de": "Jeder Beruf ist wichtig.",
+  "es": "Cada oficio es importante.",
   "moundang": "Yeɓ daŋ nə yəkki."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Sois honnête dans ton travail.",
   "en": "Be honest in your work.",
   "de": "Sei ehrlich bei deiner Arbeit.",
+  "es": "Sé honesto en tu trabajo.",
   "moundang": "Mo joŋ yeɓ ɓo ne goŋga."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Le travail demande de la patience.",
   "en": "Work requires patience.",
   "de": "Arbeit erfordert Geduld.",
+  "es": "El trabajo requiere paciencia.",
   "moundang": "Yeɓ ka fii mo yea ne tə'yak həə yaa."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Repose-toi après le travail.",
   "en": "Rest after work.",
   "de": "Ruh dich nach der Arbeit aus.",
+  "es": "Descansa después del trabajo.",
   "moundang": "Mo ur yeɓ ɓe mo 'yak suu."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Le travail bien fait apporte de la joie.",
   "en": "Well-done work brings joy.",
   "de": "Gut gemachte Arbeit bringt Freude.",
+  "es": "El trabajo bien hecho trae alegría.",
   "moundang": "Yeɓ sãh a ge ne laa pə'yãhre."
  }
 ]

@@ -4,6 +4,7 @@
   "fr": "Bonjour, puis-je vous aider ?",
   "en": "Hello, may I help you?",
   "de": "Guten Tag, kann ich Ihnen helfen?",
+  "es": "Buenos días, ¿puedo ayudarle?",
   "moundang": "Soko. Me gbahjol ɓo ɗao ne?"
  },
  {
@@ -11,6 +12,7 @@
   "fr": "J'ai un rendez-vous.",
   "en": "I have an appointment.",
   "de": "Ich habe einen Termin.",
+  "es": "Tengo una cita.",
   "moundang": "Cok com mai mo ɗiira me ɓo ne ko joŋ ɓe."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Veuillez patienter un instant.",
   "en": "Please wait a moment.",
   "de": "Bitte warten Sie einen Moment.",
+  "es": "Espere un momento, por favor.",
   "moundang": "Mo byak njee ɗao."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Entrez, s'il vous plaît.",
   "en": "Please come in.",
   "de": "Bitte treten Sie ein.",
+  "es": "Pase, por favor.",
   "moundang": "Mo dan ge o."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Asseyez-vous, je vous prie.",
   "en": "Please have a seat.",
   "de": "Bitte nehmen Sie Platz.",
+  "es": "Siéntese, por favor.",
   "moundang": "Mo ɓaŋ cok kal o."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Quel est votre nom ?",
   "en": "What is your name?",
   "de": "Wie heißen Sie?",
+  "es": "¿Cuál es su nombre?",
   "moundang": "A ɗiira mo ɗəne?"
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Remplissez ce formulaire.",
   "en": "Fill out this form.",
   "de": "Füllen Sie dieses Formular aus.",
+  "es": "Rellene este formulario.",
   "moundang": "Mo wŋəə zyiizah fiira camcam pə ɗerewol mai no."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Signez ici, s'il vous plaît.",
   "en": "Sign here, please.",
   "de": "Bitte unterschreiben Sie hier.",
+  "es": "Firme aquí, por favor.",
   "moundang": "Mo kan jol nyeeno."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Montrez-moi votre pièce d'identité.",
   "en": "Show me your identity card.",
   "de": "Zeigen Sie mir Ihren Ausweis.",
+  "es": "Muéstreme su documento de identidad.",
   "moundang": "Mo cuu kardaŋte ɓo nyii me ɗao."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Votre dossier est complet.",
   "en": "Your file is complete.",
   "de": "Ihre Unterlagen sind vollständig.",
+  "es": "Su expediente está completo.",
   "moundang": "Dosye ɓo baa daŋ ɓe."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Il manque un document.",
   "en": "One document is missing.",
   "de": "Ein Dokument fehlt.",
+  "es": "Falta un documento.",
   "moundang": "Coŋ ɗerewol ɓo vaŋno."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Revenez demain.",
   "en": "Come back tomorrow.",
   "de": "Kommen Sie morgen wieder.",
+  "es": "Vuelva mañana.",
   "moundang": "Mo jin ge tə'nani."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Votre demande est acceptée.",
   "en": "Your request has been approved.",
   "de": "Ihr Antrag wurde genehmigt.",
+  "es": "Su solicitud ha sido aprobada.",
   "moundang": "Nyiira demaŋnde ɓo ɓe."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Votre demande est en cours de traitement.",
   "en": "Your request is being processed.",
   "de": "Ihr Antrag wird bearbeitet.",
+  "es": "Su solicitud está en trámite.",
   "moundang": "Tə ẽera demaŋnde ɓo."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Merci de votre patience.",
   "en": "Thank you for your patience.",
   "de": "Danke für Ihre Geduld.",
+  "es": "Gracias por su paciencia.",
   "moundang": "Soko mor ɓə moyen ɓo."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Le bureau est fermé.",
   "en": "The office is closed.",
   "de": "Das Büro ist geschlossen.",
+  "es": "La oficina está cerrada.",
   "moundang": "Biiro coo ɓe."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Le bureau ouvre à huit heures.",
   "en": "The office opens at eight o'clock.",
   "de": "Das Büro öffnet um acht Uhr.",
+  "es": "La oficina abre a las ocho.",
   "moundang": "Biiro a gbər ne vãm nama."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Voici votre document.",
   "en": "Here is your document.",
   "de": "Hier ist Ihr Dokument.",
+  "es": "Aquí tiene su documento.",
   "moundang": "Derewal ɓo nyẽeno."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Bonne journée !",
   "en": "Have a nice day!",
   "de": "Einen schönen Tag noch!",
+  "es": "¡Que tenga un buen día!",
   "moundang": "Mo zok com jam o."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Au plaisir de vous revoir.",
   "en": "We look forward to seeing you again.",
   "de": "Wir freuen uns auf ein Wiedersehen.",
+  "es": "Esperamos volver a verle.",
   "moundang": "A yea pə'nyãh ka na so zyaŋ comki."
  }
 ]

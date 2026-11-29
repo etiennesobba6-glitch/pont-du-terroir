@@ -4,6 +4,7 @@
   "fr": "J'habite dans un village.",
   "en": "I live in a village.",
   "de": "Ich wohne in einem Dorf.",
+  "es": "Vivo en un pueblo.",
   "moundang": "Me kaa ɓo yaŋ laŋni."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Mon frère habite en ville.",
   "en": "My brother lives in town.",
   "de": "Mein Bruder wohnt in der Stadt.",
+  "es": "Mi hermano vive en la ciudad.",
   "moundang": "Naa maɓe ma wor kaa ɓo yaŋ lii."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Le village est calme.",
   "en": "The village is peaceful.",
   "de": "Das Dorf ist ruhig.",
+  "es": "El pueblo es tranquilo.",
   "moundang": "Yaŋ laŋ a yea 'waa"
  },
  {
@@ -25,6 +28,7 @@
   "fr": "La ville est très animée.",
   "en": "The town is very lively.",
   "de": "Die Stadt ist sehr lebhaft.",
+  "es": "La ciudad es muy animada.",
   "moundang": "Yaŋ lii a yea mgbiŋmgbiŋ."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Les voisins sont accueillants.",
   "en": "The neighbors are welcoming.",
   "de": "Die Nachbarn sind gastfreundlich.",
+  "es": "Los vecinos son acogedores.",
   "moundang": "Za jak a nyiira gwəəre."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Nous nous aidons les uns les autres.",
   "en": "We help one another.",
   "de": "Wir helfen einander.",
+  "es": "Nos ayudamos unos a otros.",
   "moundang": "Ru gbahjol kii.."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Le marché est ouvert aujourd'hui.",
   "en": "The market is open today.",
   "de": "Der Markt ist heute geöffnet.",
+  "es": "El mercado está abierto hoy.",
   "moundang": "Tə'nah luma gbər ɓo."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "L'école est près de chez moi.",
   "en": "The school is near my home.",
   "de": "Die Schule ist in der Nähe meines Hauses.",
+  "es": "La escuela está cerca de mi casa.",
   "moundang": "Lekol a kah yaŋ ɓe."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Il y a un centre de santé dans le village.",
   "en": "There is a health center in the village.",
   "de": "Es gibt ein Gesundheitszentrum im Dorf.",
+  "es": "Hay un centro de salud en el pueblo.",
   "moundang": "Yaŋ syiŋ a no yaŋ ɓuuru."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "La route est en bon état.",
   "en": "The road is in good condition.",
   "de": "Die Straße ist in gutem Zustand.",
+  "es": "La carretera está en buen estado.",
   "moundang": "Fahlii pəsãhe."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Les enfants jouent dehors.",
   "en": "The children are playing outside.",
   "de": "Die Kinder spielen draußen.",
+  "es": "Los niños juegan fuera.",
   "moundang": "Wee tə joŋra kyẽm lalle."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Nous saluons toujours nos voisins.",
   "en": "We always greet our neighbors.",
   "de": "Wir grüßen unsere Nachbarn immer.",
+  "es": "Siempre saludamos a nuestros vecinos.",
   "moundang": "Ru haozah nyii za jak ɓuu cẽecẽe."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Les habitants vivent en paix.",
   "en": "The people live in peace.",
   "de": "Die Bewohner leben in Frieden.",
+  "es": "Los habitantes viven en paz.",
   "moundang": "Za yaŋ laŋ a haira wo ki nə jam."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Chacun participe au développement de la communauté.",
   "en": "Everyone contributes to the community's development.",
   "de": "Jeder trägt zur Entwicklung der Gemeinschaft bei.",
+  "es": "Cada uno participa en el desarrollo de la comunidad.",
   "moundang": "Za daŋ a joŋra yeɓ mor ga pel yaŋ."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "La ville offre de nombreuses possibilités.",
   "en": "The town offers many opportunities.",
   "de": "Die Stadt bietet viele Möglichkeiten.",
+  "es": "La ciudad ofrece muchas posibilidades.",
   "moundang": "Fan ma gbahjol camcam a yea yaŋ lii."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Le village conserve de belles traditions.",
   "en": "The village preserves beautiful traditions.",
   "de": "Das Dorf bewahrt schöne Traditionen.",
+  "es": "El pueblo conserva hermosas tradiciones.",
   "moundang": "Zahsyĩŋra ma sãh camcam a yea yaŋ laŋni."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Respectons les biens publics.",
   "en": "Let's respect public property.",
   "de": "Respektieren wir das öffentliche Eigentum.",
+  "es": "Respetemos los bienes públicos.",
   "moundang": "Na kee fan za pãare."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Vivons ensemble dans le respect.",
   "en": "Let us live together with respect.",
   "de": "Leben wir respektvoll zusammen.",
+  "es": "Vivamos juntos con respeto.",
   "moundang": "Na hai wo ki nə kee ki."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "L'union fait la force.",
   "en": "Unity is strength.",
   "de": "Einigkeit macht stark.",
+  "es": "La unión hace la fuerza.",
   "moundang": "Gbanzah wo ki a nyii swahe."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Notre communauté est notre richesse.",
   "en": "Our community is our wealth.",
   "de": "Unsere Gemeinschaft ist unser Reichtum.",
+  "es": "Nuestra comunidad es nuestra riqueza.",
   "moundang": "Dəfuu man ye joŋ mana."
  }
 ]

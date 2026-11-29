@@ -4,6 +4,7 @@
   "fr": "Prenez ce médicament.",
   "en": "Take this medicine.",
   "de": "Nehmen Sie dieses Medikament.",
+  "es": "Tome este medicamento.",
   "moundang": "Mo ɓaŋ syiŋ maino."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Prenez un comprimé par jour.",
   "en": "Take one tablet a day.",
   "de": "Nehmen Sie eine Tablette pro Tag.",
+  "es": "Tome una pastilla al día.",
   "moundang": "Mo səə̃ kənẽ vaŋno zah'nan daŋ."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Prenez ce sirop.",
   "en": "Take this syrup.",
   "de": "Nehmen Sie diesen Sirup.",
+  "es": "Tome este jarabe.",
   "moundang": "Mo zwə syiiro maino."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Avalez le comprimé avec de l'eau.",
   "en": "Swallow the tablet with water.",
   "de": "Schlucken Sie die Tablette mit Wasser.",
+  "es": "Tráguese la pastilla con agua.",
   "moundang": "Mo səə̃ kənẽe ne bii."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Lisez la notice.",
   "en": "Read the instructions.",
   "de": "Lesen Sie den Beipackzettel.",
+  "es": "Lea el prospecto.",
   "moundang": "Mo kee ɗerewol mbgai mor ɓə syĩŋrĩ."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Respectez la dose prescrite.",
   "en": "Follow the prescribed dose.",
   "de": "Halten Sie die verordnete Dosis ein.",
+  "es": "Respete la dosis recetada.",
   "moundang": "Mo ɓaŋ ne mai ɓə ah mo cuu ɓo."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Ne dépassez pas la dose.",
   "en": "Do not exceed the dose.",
   "de": "Überschreiten Sie die Dosis nicht.",
+  "es": "No exceda la dosis.",
   "moundang": "Mo ɓaŋ kal tə mai mo cuura nyii mo ka."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Prenez le médicament après le repas.",
   "en": "Take the medicine after meals.",
   "de": "Nehmen Sie das Medikament nach dem Essen.",
+  "es": "Tome el medicamento después de las comidas.",
   "moundang": "Mo ɓaŋ syĩŋ fahfal farelle."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Gardez les médicaments hors de portée des enfants.",
   "en": "Keep medicines out of the reach of children.",
   "de": "Bewahren Sie Medikamente außerhalb der Reichweite von Kindern auf.",
+  "es": "Mantenga los medicamentos fuera del alcance de los niños.",
   "moundang": "Mo rak syĩŋ pəcok mai wee mo ka juu ya."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Ce médicament est efficace.",
   "en": "This medicine is effective.",
   "de": "Dieses Medikament ist wirksam.",
+  "es": "Este medicamento es eficaz.",
   "moundang": "Syĩŋ mai pə yakki."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Je vais à la pharmacie.",
   "en": "I am going to the pharmacy.",
   "de": "Ich gehe in die Apotheke.",
+  "es": "Voy a la farmacia.",
   "moundang": "Me ga cok lee syĩŋrĩŋ."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Avez-vous ce médicament ?",
   "en": "Do you have this medicine?",
   "de": "Haben Sie dieses Medikament?",
+  "es": "¿Tiene este medicamento?",
   "moundang": "Mo ne syĩŋ mai no ne?"
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Le pharmacien va vous conseiller.",
   "en": "The pharmacist will advise you.",
   "de": "Der Apotheker wird Sie beraten.",
+  "es": "El farmacéutico le aconsejará.",
   "moundang": "Dəɓ joŋ lee syĩŋ ga cuu ɓə lai ah nyĩŋ mo."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Cette ordonnance est valable.",
   "en": "This prescription is valid.",
   "de": "Dieses Rezept ist gültig.",
+  "es": "Esta receta es válida.",
   "moundang": "Ordonaŋse mai a ga no."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Je me sens mieux après le traitement.",
   "en": "I feel better after the treatment.",
   "de": "Nach der Behandlung geht es mir besser.",
+  "es": "Me siento mejor después del tratamiento.",
   "moundang": "Fahfal ɓaŋ syĩŋ nyẽe me laa suu ɓe pəram."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Ce médicament provoque du sommeil.",
   "en": "This medicine causes drowsiness.",
   "de": "Dieses Medikament macht müde.",
+  "es": "Este medicamento produce sueño.",
   "moundang": "Syĩŋ mai a joŋ za waa nəmi."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "J'ai oublié de prendre mon médicament.",
   "en": "I forgot to take my medicine.",
   "de": "Ich habe vergessen, mein Medikament zu nehmen.",
+  "es": "Olvidé tomar mi medicamento.",
   "moundang": "Me yaŋtəl ɓaŋ syĩŋ ɓe ɓo."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Il faut terminer le traitement.",
   "en": "You must complete the treatment.",
   "de": "Man muss die Behandlung zu Ende führen.",
+  "es": "Hay que terminar el tratamiento.",
   "moundang": "Mo ɓaŋ syĩŋ hãa in zah ahe."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Merci pour vos soins.",
   "en": "Thank you for your care.",
   "de": "Danke für Ihre Betreuung.",
+  "es": "Gracias por sus cuidados.",
   "moundang": "Soko mor syĩŋ mo nyiŋ me."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Je suis en bonne santé maintenant.",
   "en": "I am in good health now.",
   "de": "Ich bin jetzt gesund.",
+  "es": "Ahora estoy sano.",
   "moundang": "Təzəə̃ me pəswah o."
  }
 ]

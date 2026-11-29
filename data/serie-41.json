@@ -4,6 +4,7 @@
   "fr": "Je suis heureux.",
   "en": "I am happy.",
   "de": "Ich bin glücklich.",
+  "es": "Estoy feliz.",
   "moundang": ""
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Je suis triste.",
   "en": "I am sad.",
   "de": "Ich bin traurig.",
+  "es": "Estoy triste.",
   "moundang": ""
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Je suis inquiet.",
   "en": "I am worried.",
   "de": "Ich mache mir Sorgen.",
+  "es": "Estoy preocupado.",
   "moundang": ""
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Je suis calme.",
   "en": "I am calm.",
   "de": "Ich bin ruhig.",
+  "es": "Estoy tranquilo.",
   "moundang": ""
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Je suis en colère.",
   "en": "I am angry.",
   "de": "Ich bin wütend.",
+  "es": "Estoy enfadado.",
   "moundang": ""
  },
  {
@@ -39,6 +44,7 @@
   "fr": "J'ai peur.",
   "en": "I am afraid.",
   "de": "Ich habe Angst.",
+  "es": "Tengo miedo.",
   "moundang": ""
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Je suis surpris.",
   "en": "I am surprised.",
   "de": "Ich bin überrascht.",
+  "es": "Estoy sorprendido.",
   "moundang": ""
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Je suis fier de toi.",
   "en": "I am proud of you.",
   "de": "Ich bin stolz auf dich.",
+  "es": "Estoy orgulloso de ti.",
   "moundang": ""
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Je t'aime.",
   "en": "I love you.",
   "de": "Ich liebe dich.",
+  "es": "Te quiero.",
   "moundang": ""
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Merci pour ton affection.",
   "en": "Thank you for your affection.",
   "de": "Danke für deine Zuneigung.",
+  "es": "Gracias por tu cariño.",
   "moundang": ""
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Garde espoir.",
   "en": "Keep hope alive.",
   "de": "Verlier die Hoffnung nicht.",
+  "es": "Mantén la esperanza.",
   "moundang": ""
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Ne te décourage pas.",
   "en": "Do not lose heart.",
   "de": "Lass den Mut nicht sinken.",
+  "es": "No te desanimes.",
   "moundang": ""
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Tout ira bien.",
   "en": "Everything will be fine.",
   "de": "Alles wird gut.",
+  "es": "Todo irá bien.",
   "moundang": ""
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Fais confiance à Dieu.",
   "en": "Trust in God.",
   "de": "Vertrau auf Gott.",
+  "es": "Confía en Dios.",
   "moundang": ""
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Courage !",
   "en": "Be brave!",
   "de": "Mut!",
+  "es": "¡Ánimo!",
   "moundang": ""
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Je partage ta joie.",
   "en": "I share your joy.",
   "de": "Ich teile deine Freude.",
+  "es": "Comparto tu alegría.",
   "moundang": ""
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Je comprends ta peine.",
   "en": "I understand your sorrow.",
   "de": "Ich verstehe deinen Kummer.",
+  "es": "Comprendo tu pena.",
   "moundang": ""
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Souris, la vie est belle.",
   "en": "Smile, life is beautiful.",
   "de": "Lächle, das Leben ist schön.",
+  "es": "Sonríe, la vida es bella.",
   "moundang": ""
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Merci pour ton encouragement.",
   "en": "Thank you for your encouragement.",
   "de": "Danke für deine Ermutigung.",
+  "es": "Gracias por tu aliento.",
   "moundang": ""
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Que la paix soit avec toi.",
   "en": "May peace be with you.",
   "de": "Friede sei mit dir.",
+  "es": "Que la paz sea contigo.",
   "moundang": ""
  }
 ]

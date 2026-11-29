@@ -4,6 +4,7 @@
   "fr": "J'aime la musique.",
   "en": "I like music.",
   "de": "Ich mag Musik.",
+  "es": "Me gusta la música.",
   "moundang": ""
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Chante avec nous.",
   "en": "Sing with us.",
   "de": "Sing mit uns.",
+  "es": "Canta con nosotros.",
   "moundang": ""
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Elle chante très bien.",
   "en": "She sings very well.",
   "de": "Sie singt sehr gut.",
+  "es": "Ella canta muy bien.",
   "moundang": ""
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Il joue de la guitare.",
   "en": "He plays the guitar.",
   "de": "Er spielt Gitarre.",
+  "es": "Él toca la guitarra.",
   "moundang": ""
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Joue du tambour.",
   "en": "Play the drum.",
   "de": "Spiel die Trommel.",
+  "es": "Toca el tambor.",
   "moundang": ""
  },
  {
@@ -39,6 +44,7 @@
   "fr": "La musique est belle.",
   "en": "The music is beautiful.",
   "de": "Die Musik ist schön.",
+  "es": "La música es hermosa.",
   "moundang": ""
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Cette chanson est connue.",
   "en": "This song is well known.",
   "de": "Dieses Lied ist bekannt.",
+  "es": "Esta canción es conocida.",
   "moundang": ""
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Dansons ensemble.",
   "en": "Let us dance together.",
   "de": "Lasst uns zusammen tanzen.",
+  "es": "Bailemos juntos.",
   "moundang": ""
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Tout le monde applaudit.",
   "en": "Everyone is clapping.",
   "de": "Alle klatschen.",
+  "es": "Todos aplauden.",
   "moundang": ""
  },
  {
@@ -67,6 +76,7 @@
   "fr": "La chorale chante.",
   "en": "The choir is singing.",
   "de": "Der Chor singt.",
+  "es": "El coro canta.",
   "moundang": ""
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Écoutons cette chanson.",
   "en": "Let's listen to this song.",
   "de": "Lasst uns dieses Lied anhören.",
+  "es": "Escuchemos esta canción.",
   "moundang": ""
  },
  {
@@ -81,6 +92,7 @@
   "fr": "La danse commence.",
   "en": "The dance is beginning.",
   "de": "Der Tanz beginnt.",
+  "es": "Empieza el baile.",
   "moundang": ""
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Les enfants dansent avec joie.",
   "en": "The children are dancing joyfully.",
   "de": "Die Kinder tanzen voller Freude.",
+  "es": "Los niños bailan con alegría.",
   "moundang": ""
  },
  {
@@ -95,6 +108,7 @@
   "fr": "La musique rassemble les gens.",
   "en": "Music brings people together.",
   "de": "Musik bringt Menschen zusammen.",
+  "es": "La música reúne a la gente.",
   "moundang": ""
  },
  {
@@ -102,6 +116,7 @@
   "fr": "J'apprends une nouvelle chanson.",
   "en": "I am learning a new song.",
   "de": "Ich lerne ein neues Lied.",
+  "es": "Estoy aprendiendo una canción nueva.",
   "moundang": ""
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Quel est ton instrument préféré ?",
   "en": "What is your favorite musical instrument?",
   "de": "Was ist dein Lieblingsinstrument?",
+  "es": "¿Cuál es tu instrumento favorito?",
   "moundang": ""
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Le rythme est entraînant.",
   "en": "The rhythm is lively.",
   "de": "Der Rhythmus ist mitreißend.",
+  "es": "El ritmo es contagioso.",
   "moundang": ""
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Bravo aux musiciens !",
   "en": "Well done to the musicians!",
   "de": "Bravo an die Musiker!",
+  "es": "¡Bravo a los músicos!",
   "moundang": ""
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Merci pour ce beau spectacle.",
   "en": "Thank you for this wonderful performance.",
   "de": "Danke für diese schöne Vorstellung.",
+  "es": "Gracias por este bonito espectáculo.",
   "moundang": ""
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Vive la musique !",
   "en": "Long live music!",
   "de": "Es lebe die Musik!",
+  "es": "¡Viva la música!",
   "moundang": ""
  }
 ]

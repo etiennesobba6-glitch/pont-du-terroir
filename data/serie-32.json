@@ -4,6 +4,7 @@
   "fr": "Nous élevons des vaches.",
   "en": "We raise cattle.",
   "de": "Wir halten Kühe.",
+  "es": "Criamos vacas.",
   "moundang": "Ru wal dəə."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Nous avons des moutons.",
   "en": "We have sheep.",
   "de": "Wir haben Schafe.",
+  "es": "Tenemos ovejas.",
   "moundang": "Ru nə pəsəə̃ rĩ."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Nous avons des chèvres.",
   "en": "We have goats.",
   "de": "Wir haben Ziegen.",
+  "es": "Tenemos cabras.",
   "moundang": "Ru nə səgwiiri."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Nous élevons des poules.",
   "en": "We raise chickens.",
   "de": "Wir halten Hühner.",
+  "es": "Criamos gallinas.",
   "moundang": "Ru wal kãhe"
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Les animaux ont faim.",
   "en": "The animals are hungry.",
   "de": "Die Tiere haben Hunger.",
+  "es": "Los animales tienen hambre.",
   "moundang": "Koŋ i faɓalra ɓo."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Donne-leur de l'eau.",
   "en": "Give them water.",
   "de": "Gib ihnen Wasser.",
+  "es": "Dales agua.",
   "moundang": "Mo nyii bii nyi ra."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Le troupeau est dans le pâturage.",
   "en": "The herd is in the pasture.",
   "de": "Die Herde ist auf der Weide.",
+  "es": "El rebaño está en el pasto.",
   "moundang": "Ngab faɓalra a tə wummi."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Le berger surveille les animaux.",
   "en": "The shepherd watches the animals.",
   "de": "Der Hirte beaufsichtigt die Tiere.",
+  "es": "El pastor vigila a los animales.",
   "moundang": "Pakəpii tə byak faɓalle."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Une chèvre a mis bas.",
   "en": "A goat has given birth.",
   "de": "Eine Ziege hat Junge bekommen.",
+  "es": "Una cabra ha parido.",
   "moundang": "Gwii rək wee ɓo."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Le veau est en bonne santé.",
   "en": "The calf is healthy.",
   "de": "Das Kalb ist gesund.",
+  "es": "El ternero está sano.",
   "moundang": "We dəə a pəswahe."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Il faut nettoyer l'étable.",
   "en": "The stable must be cleaned.",
   "de": "Der Stall muss gereinigt werden.",
+  "es": "Hay que limpiar el establo.",
   "moundang": "A fii ka gbəə jol dəə."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Les animaux sont vaccinés.",
   "en": "The animals are vaccinated.",
   "de": "Die Tiere sind geimpft.",
+  "es": "Los animales están vacunados.",
   "moundang": "Faɓal lwaara guu ɓe."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Le vétérinaire est arrivé.",
   "en": "The veterinarian has arrived.",
   "de": "Der Tierarzt ist angekommen.",
+  "es": "Ha llegado el veterinario.",
   "moundang": "Ɗəɓtər dəə ge dai ɓe."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Cette vache donne beaucoup de lait.",
   "en": "This cow gives a lot of milk.",
   "de": "Diese Kuh gibt viel Milch.",
+  "es": "Esta vaca da mucha leche.",
   "moundang": "Madəə mai a nə wun pəlii."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Les œufs sont frais.",
   "en": "The eggs are fresh.",
   "de": "Die Eier sind frisch.",
+  "es": "Los huevos están frescos.",
   "moundang": "Pãa mai ma ɓoo təzəə̃ yo."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Les animaux doivent être bien nourris.",
   "en": "The animals must be well fed.",
   "de": "Die Tiere müssen gut gefüttert werden.",
+  "es": "Hay que alimentar bien a los animales.",
   "moundang": "Faɓal a 'yahra lwaa farel nə fahlii ahe"
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Un bon éleveur prend soin de ses animaux.",
   "en": "A good farmer takes care of his animals.",
   "de": "Ein guter Viehzüchter kümmert sich um seine Tiere.",
+  "es": "Un buen ganadero cuida de sus animales.",
   "moundang": "Pakəpii sãh a gban jol mor fan ɓal ahe."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Les animaux sont rentrés à l'enclos.",
   "en": "The animals are back in the pen.",
   "de": "Die Tiere sind in den Pferch zurückgekehrt.",
+  "es": "Los animales han vuelto al corral.",
   "moundang": "Fan ɓal dəəra pə jol ɓe."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "L'élevage est une activité importante.",
   "en": "Livestock farming is an important activity.",
   "de": "Die Viehzucht ist eine wichtige Tätigkeit.",
+  "es": "La ganadería es una actividad importante.",
   "moundang": "Wal fan ɓal sye yeɓ ma nə yək yo."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Que Dieu protège notre troupeau.",
   "en": "May God protect our herd.",
   "de": "Möge Gott unsere Herde beschützen.",
+  "es": "Que Dios proteja nuestro rebaño.",
   "moundang": "Masəŋ mo byak ko ngaɓ fan ɓal mana."
  }
 ]

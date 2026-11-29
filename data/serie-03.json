@@ -4,6 +4,7 @@
   "fr": "Voici ma famille.",
   "en": "This is my family.",
   "de": "Das ist meine Familie.",
+  "es": "Esta es mi familia.",
   "moundang": "Za piicel ɓe nyẽeno."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "C'est mon père.",
   "en": "This is my father.",
   "de": "Das ist mein Vater.",
+  "es": "Este es mi padre.",
   "moundang": "Pa ɓe yo."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "C'est ma mère.",
   "en": "This is my mother.",
   "de": "Das ist meine Mutter.",
+  "es": "Esta es mi madre.",
   "moundang": "Ma ɓe yo."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "C'est mon frère.",
   "en": "This is my brother.",
   "de": "Das ist mein Bruder.",
+  "es": "Este es mi hermano.",
   "moundang": "Na maɓe ma wor yo."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "C'est ma sœur.",
   "en": "This is my sister.",
   "de": "Das ist meine Schwester.",
+  "es": "Esta es mi hermana.",
   "moundang": "Na ma ɓe ma win yo."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "C'est mon oncle.",
   "en": "This is my uncle.",
   "de": "Das ist mein Onkel.",
+  "es": "Este es mi tío.",
   "moundang": "Dəlaŋ ɓe yo."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "C'est ma tante.",
   "en": "This is my aunt.",
   "de": "Das ist meine Tante.",
+  "es": "Esta es mi tía.",
   "moundang": "Maɓe laŋ yo."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "C'est mon grand-père.",
   "en": "This is my grandfather.",
   "de": "Das ist mein Großvater.",
+  "es": "Este es mi abuelo.",
   "moundang": "Pa ɓe lii yo."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "C'est ma grand-mère.",
   "en": "This is my grandmother.",
   "de": "Das ist meine Großmutter.",
+  "es": "Esta es mi abuela.",
   "moundang": "Ma ɓe lii yo."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "J'ai deux enfants.",
   "en": "I have two children.",
   "de": "Ich habe zwei Kinder.",
+  "es": "Tengo dos hijos.",
   "moundang": "Ame ne wee gwa."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Je suis marié.",
   "en": "I am married.",
   "de": "Ich bin verheiratet.",
+  "es": "Estoy casado.",
   "moundang": "Me ne mawini."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Je suis célibataire.",
   "en": "I am single.",
   "de": "Ich bin ledig.",
+  "es": "Estoy soltero.",
   "moundang": "Ame ye məŋngoro."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Nous sommes voisins.",
   "en": "We are neighbors.",
   "de": "Wir sind Nachbarn.",
+  "es": "Somos vecinos.",
   "moundang": "Aru ye jakki."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Tu es mon ami.",
   "en": "You are my friend.",
   "de": "Du bist mein Freund.",
+  "es": "Eres mi amigo.",
   "moundang": "Amo ye paryaŋ ɓe."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Elle est mon amie.",
   "en": "She is my friend.",
   "de": "Sie ist meine Freundin.",
+  "es": "Ella es mi amiga.",
   "moundang": "Ako ye bai ɓe."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Nous nous connaissons.",
   "en": "We know each other.",
   "de": "Wir kennen uns.",
+  "es": "Nos conocemos.",
   "moundang": "Aru tə ki ɓo."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "J'aime ma famille.",
   "en": "I love my family.",
   "de": "Ich liebe meine Familie.",
+  "es": "Quiero a mi familia.",
   "moundang": "Ame 'yah za piicel ɓe."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Ma famille est nombreuse.",
   "en": "My family is big.",
   "de": "Meine Familie ist groß.",
+  "es": "Mi familia es numerosa.",
   "moundang": "Za piicel ɓe pəpãare."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Nous vivons ensemble.",
   "en": "We live together.",
   "de": "Wir leben zusammen.",
+  "es": "Vivimos juntos.",
   "moundang": "Ana hai ɓo wo ki."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Dieu bénisse ma famille.",
   "en": "God bless my family.",
   "de": "Gott segne meine Familie.",
+  "es": "Que Dios bendiga a mi familia.",
   "moundang": "Masəŋ mo ẽe dəfuu piicel ɓe ra."
  }
 ]

@@ -4,6 +4,7 @@
   "fr": "J'aime les bananes.",
   "en": "I like bananas.",
   "de": "Ich mag Bananen.",
+  "es": "Me gustan los plátanos.",
   "moundang": "Me 'yah koŋndoŋ pəli."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Cette mangue est mûre.",
   "en": "This mango is ripe.",
   "de": "Diese Mango ist reif.",
+  "es": "Este mango está maduro.",
   "moundang": "Mango mai ruŋ ɓe."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "L'orange est sucrée.",
   "en": "The orange is sweet.",
   "de": "Die Orange ist süß.",
+  "es": "La naranja es dulce.",
   "moundang": "Oraŋze a pə jẽere."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "L'ananas est délicieux.",
   "en": "The pineapple is delicious.",
   "de": "Die Ananas ist köstlich.",
+  "es": "La piña es deliciosa.",
   "moundang": "Ananas a pə ləri."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "La papaye est riche en vitamines.",
   "en": "Papaya is rich in vitamins.",
   "de": "Papaya ist reich an Vitaminen.",
+  "es": "La papaya es rica en vitaminas.",
   "moundang": "Mahuu rəmai a ne vitamin pəlii."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Nous mangeons des tomates.",
   "en": "We eat tomatoes.",
   "de": "Wir essen Tomaten.",
+  "es": "Comemos tomates.",
   "moundang": "Ru ren tomatə."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Les oignons donnent du goût aux repas.",
   "en": "Onions add flavor to meals.",
   "de": "Zwiebeln geben den Mahlzeiten Geschmack.",
+  "es": "Las cebollas dan sabor a las comidas.",
   "moundang": "Kwəl a joŋ farel yea pə'nyãhre."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Les carottes sont bonnes pour la santé.",
   "en": "Carrots are good for your health.",
   "de": "Karotten sind gut für die Gesundheit.",
+  "es": "Las zanahorias son buenas para la salud.",
   "moundang": "Karotə a gbahjol mor jam suu."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Les pommes de terre sont bien cuites.",
   "en": "The potatoes are well cooked.",
   "de": "Die Kartoffeln sind gut gekocht.",
+  "es": "Las papas están bien cocidas.",
   "moundang": "Pomme de terre zye wii ɓe."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Le gombo est très apprécié.",
   "en": "Okra is very popular.",
   "de": "Okra ist sehr beliebt.",
+  "es": "El quingombó es muy apreciado.",
   "moundang": "A 'yahra luu pəlii."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Le piment est très fort.",
   "en": "The pepper is very hot.",
   "de": "Die Chilischote ist sehr scharf.",
+  "es": "El chile es muy picante.",
   "moundang": "Ɓeekãh a pə gbãh pəlii."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Le citron est acide.",
   "en": "The lemon is sour.",
   "de": "Die Zitrone ist sauer.",
+  "es": "El limón es ácido.",
   "moundang": "Leemuŋ a pə mbəə̃ re."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Lavons les fruits avant de les manger.",
   "en": "Let's wash the fruits before eating them.",
   "de": "Waschen wir das Obst, bevor wir es essen.",
+  "es": "Lavemos las frutas antes de comerlas.",
   "moundang": "Na vãh lee kpuu daŋ ɗə ka na re ba."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Les légumes sont frais aujourd'hui.",
   "en": "The vegetables are fresh today.",
   "de": "Das Gemüse ist heute frisch.",
+  "es": "Las verduras están frescas hoy.",
   "moundang": "Tə'nah goo naa a pə pəə̃ biɓ."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Mangez des fruits tous les jours.",
   "en": "Eat fruit every day.",
   "de": "Esst jeden Tag Obst.",
+  "es": "Coman fruta todos los días.",
   "moundang": "We re lee kpuu zah'nan daŋ."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Les légumes sont bons pour la santé.",
   "en": "Vegetables are good for your health.",
   "de": "Gemüse ist gut für die Gesundheit.",
+  "es": "Las verduras son buenas para la salud.",
   "moundang": "Goo nãa a pəsãh mor nyii jam suu."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Ce panier est rempli de fruits.",
   "en": "This basket is full of fruit.",
   "de": "Dieser Korb ist voller Obst.",
+  "es": "Esta cesta está llena de fruta.",
   "moundang": "Kee mai baa ɓo ne lee kpuu"
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Nous vendons des légumes au marché.",
   "en": "We sell vegetables at the market.",
   "de": "Wir verkaufen Gemüse auf dem Markt.",
+  "es": "Vendemos verduras en el mercado.",
   "moundang": "Ru leefan ne goo nãa pə luma."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "La récolte des mangues est abondante.",
   "en": "The mango harvest is abundant.",
   "de": "Die Mangoernte ist reichlich.",
+  "es": "La cosecha de mangos es abundante.",
   "moundang": "Mango lee ɓo pəlii."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Une alimentation équilibrée favorise une bonne santé.",
   "en": "A balanced diet promotes good health.",
   "de": "Eine ausgewogene Ernährung fördert die Gesundheit.",
+  "es": "Una alimentación equilibrada favorece la buena salud.",
   "moundang": "Farel ma ren ne fahlii ah a gbahjol jam suu."
  }
 ]

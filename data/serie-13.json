@@ -4,6 +4,7 @@
   "fr": "Quelle heure est-il ?",
   "en": "What time is it?",
   "de": "Wie spät ist es?",
+  "es": "¿Qué hora es?",
   "moundang": "Cok com kəɗəne?"
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Il est une heure.",
   "en": "It is one o'clock.",
   "de": "Es ist ein Uhr.",
+  "es": "Es la una.",
   "moundang": "Cok com vaŋno yo."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Il est deux heures.",
   "en": "It is two o'clock.",
   "de": "Es ist zwei Uhr.",
+  "es": "Son las dos.",
   "moundang": "Cok com gwaa yo."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Il est midi.",
   "en": "It is noon.",
   "de": "Es ist zwölf Uhr mittags.",
+  "es": "Es mediodía.",
   "moundang": "Cok com kəsyiitətəl joŋ ɓe."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Il est minuit.",
   "en": "It is midnight.",
   "de": "Es ist Mitternacht.",
+  "es": "Es medianoche.",
   "moundang": "Kəsyiisuŋ joŋ ɓe."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Il est six heures et demie.",
   "en": "It is half past six.",
   "de": "Es ist halb sieben.",
+  "es": "Son las seis y media.",
   "moundang": "Vãm yea ne reeta yo."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Il est huit heures moins le quart.",
   "en": "It is a quarter to eight.",
   "de": "Es ist Viertel vor acht.",
+  "es": "Son las ocho menos cuarto.",
   "moundang": "Coŋ ɓo minutə jamma təl dappe ka ka vãm nama mo joŋ."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Il est neuf heures et quart.",
   "en": "It is a quarter past nine.",
   "de": "Es ist Viertel nach neun.",
+  "es": "Son las nueve y cuarto.",
   "moundang": "Vãm doraŋ ne minutə jamma təl dappe yo."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Je suis en avance.",
   "en": "I am early.",
   "de": "Ich bin früh dran.",
+  "es": "Llego temprano.",
   "moundang": "Me kal ɓo ge pelle."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Je suis en retard.",
   "en": "I am late.",
   "de": "Ich bin spät dran.",
+  "es": "Llego tarde.",
   "moundang": "Me zah falle."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Dépêche-toi !",
   "en": "Hurry up!",
   "de": "Beeil dich!",
+  "es": "¡Date prisa!",
   "moundang": "Mo həəre!"
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Attends un instant.",
   "en": "Wait a moment.",
   "de": "Warte einen Moment.",
+  "es": "Espera un momento.",
   "moundang": "Mo byak njee ɗao."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Prends ton temps.",
   "en": "Take your time.",
   "de": "Lass dir Zeit.",
+  "es": "Tómate tu tiempo.",
   "moundang": "Mo ge suu sak."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Nous partirons dans une heure.",
   "en": "We will leave in one hour.",
   "de": "Wir fahren in einer Stunde los.",
+  "es": "Saldremos dentro de una hora.",
   "moundang": "Coŋ ɓo vãm vaŋno ka na kalle."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Le cours commence à huit heures.",
   "en": "The class starts at eight o'clock.",
   "de": "Der Unterricht beginnt um acht Uhr.",
+  "es": "La clase empieza a las ocho.",
   "moundang": "Fan fee a təŋ ne vãm nama."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Le travail est terminé.",
   "en": "The work is finished.",
   "de": "Die Arbeit ist beendet.",
+  "es": "El trabajo ha terminado.",
   "moundang": "Yeɓ vər ɓe."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "C'est le bon moment.",
   "en": "It is the right time.",
   "de": "Es ist der richtige Zeitpunkt.",
+  "es": "Es el momento adecuado.",
   "moundang": "Cok ah ma sãh joŋ ɓe."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Il est déjà tard.",
   "en": "It is already late.",
   "de": "Es ist schon spät.",
+  "es": "Ya es tarde.",
   "moundang": "Cok pəə̃ ɓe."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "À quelle heure viendras-tu ?",
   "en": "What time will you come?",
   "de": "Um wie viel Uhr kommst du?",
+  "es": "¿A qué hora vendrás?",
   "moundang": "Mo ga ge ne vãm kəɗəne?"
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Je viendrai à dix heures.",
   "en": "I will come at ten o'clock.",
   "de": "Ich komme um zehn Uhr.",
+  "es": "Vendré a las diez.",
   "moundang": "Me ga ge ne vãm jamma."
  }
 ]

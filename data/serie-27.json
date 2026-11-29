@@ -4,6 +4,7 @@
   "fr": "J'aime voyager.",
   "en": "I like traveling.",
   "de": "Ich reise gern.",
+  "es": "Me gusta viajar.",
   "moundang": "Me 'yah ɓə joŋ gwəəre."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Où vas-tu ?",
   "en": "Where are you going?",
   "de": "Wohin gehst du?",
+  "es": "¿A dónde vas?",
   "moundang": "Mo ga kẽne?"
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Je vais à Yaoundé.",
   "en": "I am going to Yaoundé.",
   "de": "Ich fahre nach Yaoundé.",
+  "es": "Voy a Yaundé.",
   "moundang": "Me ga Yaoundé."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "C'est mon premier voyage.",
   "en": "This is my first trip.",
   "de": "Das ist meine erste Reise.",
+  "es": "Es mi primer viaje.",
   "moundang": "Fahlii gwəə ɓe ma kəpel yo."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Le voyage est long.",
   "en": "The journey is long.",
   "de": "Die Reise ist lang.",
+  "es": "El viaje es largo.",
   "moundang": "Fahlii gwəə ah pəwahe."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Le voyage est agréable.",
   "en": "The journey is pleasant.",
   "de": "Die Reise ist angenehm.",
+  "es": "El viaje es agradable.",
   "moundang": "Fahlii gwəə ah pə'nyãhre."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "J'ai préparé mes bagages.",
   "en": "I have packed my luggage.",
   "de": "Ich habe mein Gepäck gepackt.",
+  "es": "He preparado mi equipaje.",
   "moundang": "Ame dahɓ faswaa ɓe ɓe"
  },
  {
@@ -53,6 +60,7 @@
   "fr": "N'oublie pas ton passeport.",
   "en": "Don't forget your passport.",
   "de": "Vergiss deinen Reisepass nicht.",
+  "es": "No olvides tu pasaporte.",
   "moundang": "Mo yaŋtəl pasəpor ɓo ka"
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Vérifie tes documents.",
   "en": "Check your documents.",
   "de": "Überprüfe deine Dokumente.",
+  "es": "Revisa tus documentos.",
   "moundang": "Mo jin ẽe ɗerewol ɓo ra pəsãhe."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Nous partons demain matin.",
   "en": "We are leaving tomorrow morning.",
   "de": "Wir fahren morgen früh ab.",
+  "es": "Salimos mañana por la mañana.",
   "moundang": "Na ga kal tə'nan nə zah'nanne."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Le train est à l'heure.",
   "en": "The train is on time.",
   "de": "Der Zug ist pünktlich.",
+  "es": "El tren llega a su hora.",
   "moundang": "Təraiŋ ge dai nə cok ah ɓe."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "L'avion vient d'atterrir.",
   "en": "The plane has just landed.",
   "de": "Das Flugzeug ist gerade gelandet.",
+  "es": "El avión acaba de aterrizar.",
   "moundang": "Avioŋ ge dai ɓo təzəə̃ ko."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Le vol est retardé.",
   "en": "The flight is delayed.",
   "de": "Der Flug hat Verspätung.",
+  "es": "El vuelo se ha retrasado.",
   "moundang": "Avioŋ ka ha ur gwaari ya."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Je voyage avec ma famille.",
   "en": "I am traveling with my family.",
   "de": "Ich reise mit meiner Familie.",
+  "es": "Viajo con mi familia.",
   "moundang": "Me ga joŋ gwəə ne dəfuu piicel ɓe daŋ."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Le paysage est magnifique.",
   "en": "The scenery is beautiful.",
   "de": "Die Landschaft ist wunderschön.",
+  "es": "El paisaje es magnífico.",
   "moundang": "Cok ah a kwan pəsãhe."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Prenons une photo.",
   "en": "Let's take a photo.",
   "de": "Machen wir ein Foto.",
+  "es": "Hagamos una foto.",
   "moundang": "Na gbə fato."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "J'ai passé un bon voyage.",
   "en": "I had a good trip.",
   "de": "Ich hatte eine gute Reise.",
+  "es": "Tuve un buen viaje.",
   "moundang": "Fahlii gwəə ah syee pəsãh ɓe."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Je reviendrai bientôt.",
   "en": "I will come back soon.",
   "de": "Ich komme bald wieder.",
+  "es": "Volveré pronto.",
   "moundang": "Ga pel njee ɓe me soo jin ge baa."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Merci pour votre accueil.",
   "en": "Thank you for your welcome.",
   "de": "Danke für Ihren freundlichen Empfang.",
+  "es": "Gracias por su acogida.",
   "moundang": "Soko mor mo nyiŋ gwəə ɓe."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "À bientôt !",
   "en": "See you soon!",
   "de": "Bis bald!",
+  "es": "¡Hasta pronto!",
   "moundang": "Sai pel o."
  }
 ]

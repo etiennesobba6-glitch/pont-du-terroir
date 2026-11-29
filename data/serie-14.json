@@ -4,6 +4,7 @@
   "fr": "Aujourd'hui, c'est lundi.",
   "en": "Today is Monday.",
   "de": "Heute ist Montag.",
+  "es": "Hoy es lunes.",
   "moundang": "Tə'nãh com laaɗii yo."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Demain, ce sera mardi.",
   "en": "Tomorrow will be Tuesday.",
   "de": "Morgen ist Dienstag.",
+  "es": "Mañana será martes.",
   "moundang": "Tə'nan comzyiiɗii yo."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Hier, c'était dimanche.",
   "en": "Yesterday was Sunday.",
   "de": "Gestern war Sonntag.",
+  "es": "Ayer fue domingo.",
   "moundang": "Təsoo com'yak ye yeani"
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Nous sommes en janvier.",
   "en": "We are in January.",
   "de": "Wir haben Januar.",
+  "es": "Estamos en enero.",
   "moundang": "Ana pə fĩ huru."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Mon anniversaire est en mars.",
   "en": "My birthday is in March.",
   "de": "Mein Geburtstag ist im März.",
+  "es": "Mi cumpleaños es en marzo.",
   "moundang": "Me byaŋ pə fĩ cok cok laŋni."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "L'année commence en janvier.",
   "en": "The year begins in January.",
   "de": "Das Jahr beginnt im Januar.",
+  "es": "El año empieza en enero.",
   "moundang": "Syii a təŋ ne fĩ huru."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Une semaine compte sept jours.",
   "en": "A week has seven days.",
   "de": "Eine Woche hat sieben Tage.",
+  "es": "Una semana tiene siete días.",
   "moundang": "Luma vaŋno a ne zah'nan rəŋ."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Un mois compte environ trente jours.",
   "en": "A month has about thirty days.",
   "de": "Ein Monat hat etwa dreißig Tage.",
+  "es": "Un mes tiene unos treinta días.",
   "moundang": "Fĩ vaŋno a ɓaŋ zah'nan dei dei jamma sai."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Une année compte douze mois.",
   "en": "A year has twelve months.",
   "de": "Ein Jahr hat zwölf Monate.",
+  "es": "Un año tiene doce meses.",
   "moundang": "Syii vaŋno a ne fĩ jamma tətəl gwa."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Nous sommes en saison des pluies.",
   "en": "We are in the rainy season.",
   "de": "Wir haben Regenzeit.",
+  "es": "Estamos en la estación de lluvias.",
   "moundang": "Ana pəzyil zalle."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Nous sommes en saison sèche.",
   "en": "We are in the dry season.",
   "de": "Wir haben Trockenzeit.",
+  "es": "Estamos en la estación seca.",
   "moundang": "Ana pəzyil kalle."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Aujourd'hui est un jour férié.",
   "en": "Today is a public holiday.",
   "de": "Heute ist ein Feiertag.",
+  "es": "Hoy es día festivo.",
   "moundang": "Tə'nah com fĩ yo."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Nous avons rendez-vous demain.",
   "en": "We have an appointment tomorrow.",
   "de": "Wir haben morgen einen Termin.",
+  "es": "Tenemos una cita mañana.",
   "moundang": "Zah'nan zyaŋki man a tə'nane."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Je suis né au mois d'août.",
   "en": "I was born in August.",
   "de": "Ich bin im August geboren.",
+  "es": "Nací en agosto.",
   "moundang": "Me byaŋ pə fĩ madəmbii."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Quel jour sommes-nous ?",
   "en": "What day is it today?",
   "de": "Welcher Tag ist heute?",
+  "es": "¿Qué día es hoy?",
   "moundang": "Ana com fẽne?"
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Quelle est la date d'aujourd'hui ?",
   "en": "What is today's date?",
   "de": "Welches Datum haben wir heute?",
+  "es": "¿Cuál es la fecha de hoy?",
   "moundang": "Tə'nah zah'nan kəɗii ye ne?"
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Ce mois passe vite.",
   "en": "This month is passing quickly.",
   "de": "Dieser Monat vergeht schnell.",
+  "es": "Este mes pasa rápido.",
   "moundang": "Fĩ mai tə ɗuuni."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "L'année touche à sa fin.",
   "en": "The year is coming to an end.",
   "de": "Das Jahr geht zu Ende.",
+  "es": "El año está llegando a su fin.",
   "moundang": "Syii tə in zah o."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Bonne année !",
   "en": "Happy New Year!",
   "de": "Frohes neues Jahr!",
+  "es": "¡Feliz año nuevo!",
   "moundang": "Syii mo yea ne jam."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Passe un bon week-end !",
   "en": "Have a nice weekend!",
   "de": "Schönes Wochenende!",
+  "es": "¡Que pases un buen fin de semana!",
   "moundang": "Mo kaa weekend ne jam."
  }
 ]

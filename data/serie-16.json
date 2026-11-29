@@ -4,6 +4,7 @@
   "fr": "Je vais à l'école.",
   "en": "I am going to school.",
   "de": "Ich gehe zur Schule.",
+  "es": "Voy a la escuela.",
   "moundang": "Me ga lekol."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "L'école est ouverte.",
   "en": "The school is open.",
   "de": "Die Schule ist geöffnet.",
+  "es": "La escuela está abierta.",
   "moundang": "Lekol gbər ɓe."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Les élèves arrivent.",
   "en": "The pupils are arriving.",
   "de": "Die Schüler kommen an.",
+  "es": "Los alumnos están llegando.",
   "moundang": "Wee lekol tə daira o."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Le maître est en classe.",
   "en": "The teacher is in the classroom.",
   "de": "Der Lehrer ist im Klassenzimmer.",
+  "es": "El maestro está en la clase.",
   "moundang": "Pa cuu fan a ɓər yaŋ fee fanne."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "La maîtresse explique la leçon.",
   "en": "The teacher is explaining the lesson.",
   "de": "Die Lehrerin erklärt die Lektion.",
+  "es": "La maestra explica la lección.",
   "moundang": "Ma cuu fan tə gbai mor ɓə fan cuuni."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "J'aime apprendre.",
   "en": "I like learning.",
   "de": "Ich lerne gern.",
+  "es": "Me gusta aprender.",
   "moundang": "Me 'yah fee fanne."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Nous étudions aujourd'hui.",
   "en": "We are studying today.",
   "de": "Wir lernen heute.",
+  "es": "Hoy estudiamos.",
   "moundang": "Ru ga fee fan tə'nah ko."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "L'école commence à huit heures.",
   "en": "School starts at eight o'clock.",
   "de": "Die Schule beginnt um acht Uhr.",
+  "es": "La escuela empieza a las ocho.",
   "moundang": "Fan fee a təŋ ne vãm nama'"
  },
  {
@@ -60,6 +68,7 @@
   "fr": "La récréation est terminée.",
   "en": "Break time is over.",
   "de": "Die Pause ist vorbei.",
+  "es": "El recreo ha terminado.",
   "moundang": "Cok 'yak izah ɓe."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Les élèves sont attentifs.",
   "en": "The pupils are attentive.",
   "de": "Die Schüler sind aufmerksam.",
+  "es": "Los alumnos están atentos.",
   "moundang": "Wee syiira sok ɓo"
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Fais bien tes devoirs.",
   "en": "Do your homework well.",
   "de": "Mach deine Hausaufgaben gründlich.",
+  "es": "Haz bien tus deberes.",
   "moundang": "Mo joŋ yeɓ mai pa cuu fan mo nyii ɓo nyi mo."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "J'ai réussi mon examen.",
   "en": "I passed my exam.",
   "de": "Ich habe meine Prüfung bestanden.",
+  "es": "Aprobé mi examen.",
   "moundang": "Me lwaa ekzamen ɓe."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Félicitations pour ta réussite !",
   "en": "Congratulations on your success!",
   "de": "Herzlichen Glückwunsch zu deinem Erfolg!",
+  "es": "¡Felicidades por tu éxito!",
   "moundang": "Me bər mo mor mo lwaa fan ɓe."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Il faut étudier chaque jour.",
   "en": "You must study every day.",
   "de": "Man muss jeden Tag lernen.",
+  "es": "Hay que estudiar todos los días.",
   "moundang": "Mo fee fan zah'nan daŋ."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "L'éducation est importante.",
   "en": "Education is important.",
   "de": "Bildung ist wichtig.",
+  "es": "La educación es importante.",
   "moundang": "Lai wee ɓə ah pə yəkki."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Je veux devenir enseignant.",
   "en": "I want to become a teacher.",
   "de": "Ich möchte Lehrer werden.",
+  "es": "Quiero ser maestro.",
   "moundang": "Me 'yah me cĩŋ pa cuu fanne."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Mon ami est un bon élève.",
   "en": "My friend is a good student.",
   "de": "Mein Freund ist ein guter Schüler.",
+  "es": "Mi amigo es un buen alumno.",
   "moundang": "Paryaŋ ɓe we lekol sãh yo."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Nous chantons avant le cours.",
   "en": "We sing before class.",
   "de": "Wir singen vor dem Unterricht.",
+  "es": "Cantamos antes de la clase.",
   "moundang": "Aru ɗəələŋ kəpel fan feere."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "À demain à l'école.",
   "en": "See you tomorrow at school.",
   "de": "Bis morgen in der Schule.",
+  "es": "Hasta mañana en la escuela.",
   "moundang": "Na lwaa ki tə'nan lekol baa."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Bonne rentrée scolaire !",
   "en": "Happy back-to-school!",
   "de": "Einen guten Schulstart!",
+  "es": "¡Feliz inicio del curso escolar!",
   "moundang": "Mo təŋ lekol ne jam."
  }
 ]

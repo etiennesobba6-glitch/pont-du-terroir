@@ -4,6 +4,7 @@
   "fr": "Combien dois-je payer ?",
   "en": "How much do I have to pay?",
   "de": "Wie viel muss ich bezahlen?",
+  "es": "¿Cuánto tengo que pagar?",
   "moundang": "Me soo kəɗəne?"
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Voici l'argent.",
   "en": "Here is the money.",
   "de": "Hier ist das Geld.",
+  "es": "Aquí está el dinero.",
   "moundang": "Lak ah nyẽeno."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Gardez la monnaie.",
   "en": "Keep the change.",
   "de": "Behalten Sie das Wechselgeld.",
+  "es": "Quédese con el cambio.",
   "moundang": "Mo soɓ təcon suŋgu ah o."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Je n'ai pas assez d'argent.",
   "en": "I don't have enough money.",
   "de": "Ich habe nicht genug Geld.",
+  "es": "No tengo suficiente dinero.",
   "moundang": "Me ka ne lak pəlli ya."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Je paierai demain.",
   "en": "I will pay tomorrow.",
   "de": "Ich bezahle morgen.",
+  "es": "Pagaré mañana.",
   "moundang": "Me soo tə'nan ba."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Acceptez-vous les cartes bancaires ?",
   "en": "Do you accept bank cards?",
   "de": "Akzeptieren Sie Bankkarten?",
+  "es": "¿Aceptan tarjetas bancarias?",
   "moundang": "Me gak soo ne kartə baŋk no ne?"
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Je paie en espèces.",
   "en": "I am paying in cash.",
   "de": "Ich zahle bar.",
+  "es": "Pago en efectivo.",
   "moundang": "Me ga soo ne solai."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Le prix est raisonnable.",
   "en": "The price is reasonable.",
   "de": "Der Preis ist angemessen.",
+  "es": "El precio es razonable.",
   "moundang": "Lee ah pəsãh no."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "C'est une bonne affaire.",
   "en": "It is a good deal.",
   "de": "Das ist ein gutes Geschäft.",
+  "es": "Es una buena oferta.",
   "moundang": "Luma ah syee ɓe."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Le prix est fixe.",
   "en": "The price is fixed.",
   "de": "Der Preis ist fest.",
+  "es": "El precio es fijo.",
   "moundang": "Lee ah ka kwən a."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Pouvez-vous faire une réduction ?",
   "en": "Can you give me a discount?",
   "de": "Können Sie mir einen Rabatt geben?",
+  "es": "¿Puede hacerme un descuento?",
   "moundang": "Mo gak nəə ga lal no ne?"
  },
  {
@@ -81,6 +92,7 @@
   "fr": "C'est trop cher pour moi.",
   "en": "It is too expensive for me.",
   "de": "Das ist zu teuer für mich.",
+  "es": "Es demasiado caro para mí.",
   "moundang": "Lee ah kal swah ɓe ɓe."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "J'ai seulement cette somme.",
   "en": "I only have this amount.",
   "de": "Ich habe nur diesen Betrag.",
+  "es": "Solo tengo esta cantidad.",
   "moundang": "Daŋ lak ɓe ye nyẽe ko."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Avez-vous de la monnaie ?",
   "en": "Do you have change?",
   "de": "Haben Sie Kleingeld?",
+  "es": "¿Tiene cambio?",
   "moundang": "Mo ne kwən suŋngu no ne?"
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Voici votre reçu.",
   "en": "Here is your receipt.",
   "de": "Hier ist Ihre Quittung.",
+  "es": "Aquí tiene su recibo.",
   "moundang": "Ɗerewol soo lak ɓo nyee sye."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Merci pour votre paiement.",
   "en": "Thank you for your payment.",
   "de": "Danke für Ihre Zahlung.",
+  "es": "Gracias por su pago.",
   "moundang": "Soko mor ɓə soo mai mo soo."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Le paiement est effectué.",
   "en": "The payment is completed.",
   "de": "Die Zahlung ist erfolgt.",
+  "es": "El pago está hecho.",
   "moundang": "Soo ah syee ɓe."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Je vais retirer de l'argent.",
   "en": "I am going to withdraw money.",
   "de": "Ich gehe Geld abheben.",
+  "es": "Voy a sacar dinero.",
   "moundang": "Me ga ɓaŋ lakre."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Mon portefeuille est vide.",
   "en": "My wallet is empty.",
   "de": "Mein Portemonnaie ist leer.",
+  "es": "Mi cartera está vacía.",
   "moundang": "Dah ɓe a təkolle."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "L'argent ne fait pas le bonheur.",
   "en": "Money does not buy happiness.",
   "de": "Geld macht nicht glücklich.",
+  "es": "El dinero no da la felicidad.",
   "moundang": "Lak ye ka nyii kal 'nãh ya."
  }
 ]

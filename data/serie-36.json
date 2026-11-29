@@ -4,6 +4,7 @@
   "fr": "J'ai très faim.",
   "en": "I am very hungry.",
   "de": "Ich habe großen Hunger.",
+  "es": "Tengo mucha hambre.",
   "moundang": "Koŋ i me ɓo no cam."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Le repas est prêt.",
   "en": "The meal is ready.",
   "de": "Das Essen ist fertig.",
+  "es": "La comida está lista.",
   "moundang": "Farel joŋ ɓe"
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Que veux-tu manger ?",
   "en": "What would you like to eat?",
   "de": "Was möchtest du essen?",
+  "es": "¿Qué quieres comer?",
   "moundang": "Mo 'yah ren fẽene?"
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Je voudrais du riz.",
   "en": "I would like some rice.",
   "de": "Ich möchte Reis.",
+  "es": "Quisiera arroz.",
   "moundang": "Me 'yah sor fãa."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Je préfère le couscous.",
   "en": "I prefer couscous.",
   "de": "Ich bevorzuge Couscous.",
+  "es": "Prefiero el cuscús.",
   "moundang": "Me 'yah walle."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Le poisson est bien cuit.",
   "en": "The fish is well cooked.",
   "de": "Der Fisch ist gut gegart.",
+  "es": "El pescado está bien cocido.",
   "moundang": "Syĩŋ zye wii ɓe."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "La viande est tendre.",
   "en": "The meat is tender.",
   "de": "Das Fleisch ist zart.",
+  "es": "La carne está tierna.",
   "moundang": "Nəə ah a pə cuuri."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "La soupe est chaude.",
   "en": "The soup is hot.",
   "de": "Die Suppe ist heiß.",
+  "es": "La sopa está caliente.",
   "moundang": "Nãa ah ne wii."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Ce plat est épicé.",
   "en": "This dish is spicy.",
   "de": "Dieses Gericht ist scharf gewürzt.",
+  "es": "Este plato es picante.",
   "moundang": "Farel mai a ne fanzyee nãa gŋ pəlii."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Ajoute un peu de sel.",
   "en": "Add a little salt.",
   "de": "Gib ein bisschen Salz dazu.",
+  "es": "Añade un poco de sal.",
   "moundang": "Mo ɓoo təm ge gŋ njee."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Ne mets pas trop de piment.",
   "en": "Don't add too much chili.",
   "de": "Tu nicht zu viel Chili hinein.",
+  "es": "No pongas demasiado chile.",
   "moundang": "Mo ɓoo ɓeekãh ge gŋ pəlii ka."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "J'aime cuisiner.",
   "en": "I like cooking.",
   "de": "Ich koche gern.",
+  "es": "Me gusta cocinar.",
   "moundang": "Me 'yah joŋ farel pəlii."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Qui prépare le repas aujourd'hui ?",
   "en": "Who is preparing the meal today?",
   "de": "Wer kocht heute?",
+  "es": "¿Quién prepara la comida hoy?",
   "moundang": "Azu ga joŋ farel tə'nah ne?"
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Le repas est délicieux.",
   "en": "The meal is delicious.",
   "de": "Das Essen ist köstlich.",
+  "es": "La comida está deliciosa.",
   "moundang": "Farel ah pə 'nãhre."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Nous mangeons ensemble.",
   "en": "We eat together.",
   "de": "Wir essen zusammen.",
+  "es": "Comemos juntos.",
   "moundang": "Na re farel təkii."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Merci pour ce bon repas.",
   "en": "Thank you for this good meal.",
   "de": "Danke für das gute Essen.",
+  "es": "Gracias por esta buena comida.",
   "moundang": "Soko mor nãa 'yãh mai ko."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Je n'ai plus faim.",
   "en": "I am no longer hungry.",
   "de": "Ich habe keinen Hunger mehr.",
+  "es": "Ya no tengo hambre.",
   "moundang": "Koŋ i me ya o."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Gardons les aliments au frais.",
   "en": "Let's keep food fresh.",
   "de": "Halten wir die Lebensmittel frisch.",
+  "es": "Mantengamos los alimentos frescos.",
   "moundang": "Na rək farel pə cok wokkii."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Il ne faut pas gaspiller la nourriture.",
   "en": "We should not waste food.",
   "de": "Wir sollten kein Essen verschwenden.",
+  "es": "No hay que desperdiciar la comida.",
   "moundang": "We ɓeɓ farel ka."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Une bonne alimentation nous garde en bonne santé.",
   "en": "Good nutrition keeps us healthy.",
   "de": "Gute Ernährung erhält uns gesund.",
+  "es": "Una buena alimentación nos mantiene sanos.",
   "moundang": "Farel sãh a nyii jam suu nyii na."
  }
 ]

@@ -4,6 +4,7 @@
   "fr": "Au secours !",
   "en": "Help!",
   "de": "Hilfe!",
+  "es": "¡Socorro!",
   "moundang": "We ɗuu saa!"
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Aidez-moi, s'il vous plaît !",
   "en": "Please help me!",
   "de": "Helfen Sie mir bitte!",
+  "es": "¡Ayúdenme, por favor!",
   "moundang": "Useni we gbahjol ɓe ɗao."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Appelez la police.",
   "en": "Call the police.",
   "de": "Rufen Sie die Polizei.",
+  "es": "Llamen a la policía.",
   "moundang": "We ɗii za polisə."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Appelez les secours.",
   "en": "Call the emergency services.",
   "de": "Rufen Sie den Rettungsdienst.",
+  "es": "Llamen a los servicios de emergencia.",
   "moundang": "We ɗii za ma gbahjolle."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Appelez une ambulance.",
   "en": "Call an ambulance.",
   "de": "Rufen Sie einen Krankenwagen.",
+  "es": "Llamen a una ambulancia.",
   "moundang": "We ɗii dah ɓaŋ syemme."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Il y a un incendie !",
   "en": "There is a fire!",
   "de": "Es brennt!",
+  "es": "¡Hay un incendio!",
   "moundang": "Wii nyii yaŋ ɓo."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Éloignez-vous du danger.",
   "en": "Move away from the danger.",
   "de": "Gehen Sie aus der Gefahrenzone.",
+  "es": "Aléjense del peligro.",
   "moundang": "We ɗuu ge lalle."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Restez calme.",
   "en": "Stay calm.",
   "de": "Bleiben Sie ruhig.",
+  "es": "Mantengan la calma.",
   "moundang": "We hai 'waa."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Ne paniquez pas.",
   "en": "Do not panic.",
   "de": "Keine Panik.",
+  "es": "No se asusten.",
   "moundang": "Gal mo re we ka."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Quelqu'un est blessé.",
   "en": "Someone is injured.",
   "de": "Jemand ist verletzt.",
+  "es": "Hay alguien herido.",
   "moundang": "Dəɓ vaŋno i suu ɓo."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "J'ai perdu mon téléphone.",
   "en": "I have lost my phone.",
   "de": "Ich habe mein Telefon verloren.",
+  "es": "He perdido mi teléfono.",
   "moundang": "Telefon ɓe muŋ ɓo."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "J'ai perdu mes clés.",
   "en": "I have lost my keys.",
   "de": "Ich habe meine Schlüssel verloren.",
+  "es": "He perdido mis llaves.",
   "moundang": "Lakəlee ɓe ra muŋ ɓo."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Mon sac a été volé.",
   "en": "My bag has been stolen.",
   "de": "Meine Tasche wurde gestohlen.",
+  "es": "Me han robado el bolso.",
   "moundang": "Kiŋra dah ɓe ɓo."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Je ne trouve pas mon enfant.",
   "en": "I can't find my child.",
   "de": "Ich finde mein Kind nicht.",
+  "es": "No encuentro a mi hijo.",
   "moundang": "Me ka tə lwaa wel ɓe ya."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Il faut agir rapidement.",
   "en": "We must act quickly.",
   "de": "Wir müssen schnell handeln.",
+  "es": "Hay que actuar rápido.",
   "moundang": "We joŋ gwaari."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "L'aide est en route.",
   "en": "Help is on the way.",
   "de": "Hilfe ist unterwegs.",
+  "es": "La ayuda está en camino.",
   "moundang": "Za gbahjol tə fahlii."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Merci pour votre aide.",
   "en": "Thank you for your help.",
   "de": "Danke für Ihre Hilfe.",
+  "es": "Gracias por su ayuda.",
   "moundang": "Soko mor gbahjol ɓiiri."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Tout est sous contrôle.",
   "en": "Everything is under control.",
   "de": "Alles ist unter Kontrolle.",
+  "es": "Todo está bajo control.",
   "moundang": "Fan daŋ a ne cok ahe."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Le danger est passé.",
   "en": "The danger is over.",
   "de": "Die Gefahr ist vorüber.",
+  "es": "El peligro ha pasado.",
   "moundang": "Ɓeɓ kəkao."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Rentrez chez vous en sécurité.",
   "en": "Go home safely.",
   "de": "Kommen Sie sicher nach Hause.",
+  "es": "Vuelvan a casa con seguridad.",
   "moundang": "We jin ge yaŋ ɓii ne jam."
  }
 ]

@@ -4,6 +4,7 @@
   "fr": "Voici ma maison.",
   "en": "This is my house.",
   "de": "Das ist mein Haus.",
+  "es": "Esta es mi casa.",
   "moundang": "Yaŋ ɓe hãano."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Ma maison est grande.",
   "en": "My house is big.",
   "de": "Mein Haus ist groß.",
+  "es": "Mi casa es grande.",
   "moundang": "Yaŋ ɓe a pə'mane."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Entre, s'il te plaît.",
   "en": "Come in, please.",
   "de": "Komm bitte herein.",
+  "es": "Pasa, por favor.",
   "moundang": "Mo dan ge o, mo 'yah ɓe."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Assieds-toi.",
   "en": "Sit down.",
   "de": "Setz dich.",
+  "es": "Siéntate.",
   "moundang": "Mo kaa səŋ o."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Ferme la porte.",
   "en": "Close the door.",
   "de": "Schließ die Tür.",
+  "es": "Cierra la puerta.",
   "moundang": "Mo coo zahfahe."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Ouvre la fenêtre.",
   "en": "Open the window.",
   "de": "Öffne das Fenster.",
+  "es": "Abre la ventana.",
   "moundang": "Mo gbər zahtəwoo."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "La chambre est propre.",
   "en": "The bedroom is clean.",
   "de": "Das Schlafzimmer ist sauber.",
+  "es": "La habitación está limpia.",
   "moundang": "Ɓər yaŋ ah ka ne 'nam ya."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "La cuisine est là-bas.",
   "en": "The kitchen is over there.",
   "de": "Die Küche ist dort drüben.",
+  "es": "La cocina está allí.",
   "moundang": "Yaŋ syea a hãa sye."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "La clé est sur la table.",
   "en": "The key is on the table.",
   "de": "Der Schlüssel liegt auf dem Tisch.",
+  "es": "La llave está sobre la mesa.",
   "moundang": "Lakəle a tə taabəl."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Allume la lumière.",
   "en": "Turn on the light.",
   "de": "Mach das Licht an.",
+  "es": "Enciende la luz.",
   "moundang": "Mo woĩn wii."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Éteins la lumière.",
   "en": "Turn off the light.",
   "de": "Mach das Licht aus.",
+  "es": "Apaga la luz.",
   "moundang": "Mo rum wii."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Le repas est prêt.",
   "en": "The meal is ready.",
   "de": "Das Essen ist fertig.",
+  "es": "La comida está lista.",
   "moundang": "Farel joŋ ɓe."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Viens manger.",
   "en": "Come and eat.",
   "de": "Komm essen.",
+  "es": "Ven a comer.",
   "moundang": "Mo ge re farelle."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Il y a de l'eau.",
   "en": "There is water.",
   "de": "Es gibt Wasser.",
+  "es": "Hay agua.",
   "moundang": "Bii a nyẽe no."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Fais attention.",
   "en": "Be careful.",
   "de": "Pass auf.",
+  "es": "Ten cuidado.",
   "moundang": "Mo joŋ ne yella."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "La maison est fermée.",
   "en": "The house is closed.",
   "de": "Das Haus ist abgeschlossen.",
+  "es": "La casa está cerrada.",
   "moundang": "Zahfah yaŋ coo ɓo."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Nous sommes à la maison.",
   "en": "We are at home.",
   "de": "Wir sind zu Hause.",
+  "es": "Estamos en casa.",
   "moundang": "Aru yaŋ."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Bienvenue chez nous.",
   "en": "Welcome to our home.",
   "de": "Willkommen bei uns.",
+  "es": "Bienvenido a nuestra casa.",
   "moundang": "Jaɓaama ne gin yaŋ ɓuuru."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Merci de votre visite.",
   "en": "Thank you for your visit.",
   "de": "Danke für Ihren Besuch.",
+  "es": "Gracias por su visita.",
   "moundang": "Soko mor gin ɓo mo ge yaŋ ɓuuru."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "À bientôt à la maison.",
   "en": "See you soon at home.",
   "de": "Bis bald bei uns zu Hause.",
+  "es": "Hasta pronto en casa.",
   "moundang": "Na ga lwaa ki yaŋ baa."
  }
 ]

@@ -4,6 +4,7 @@
   "fr": "Lave-toi les mains.",
   "en": "Wash your hands.",
   "de": "Wasch dir die Hände.",
+  "es": "Lávate las manos.",
   "moundang": "Mo vãh jol ɓo."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Lave ton visage.",
   "en": "Wash your face.",
   "de": "Wasch dir das Gesicht.",
+  "es": "Lávate la cara.",
   "moundang": "Mo õo nãhnəni."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Brosse-toi les dents.",
   "en": "Brush your teeth.",
   "de": "Putz dir die Zähne.",
+  "es": "Cepíllate los dientes.",
   "moundang": "Mo 'woŋ syelle."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Prends une douche.",
   "en": "Take a shower.",
   "de": "Nimm eine Dusche.",
+  "es": "Date una ducha.",
   "moundang": "Mo er bii."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Utilise du savon.",
   "en": "Use soap.",
   "de": "Benutze Seife.",
+  "es": "Usa jabón.",
   "moundang": "Mo joŋ təm vãhfanne."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Bois de l'eau propre.",
   "en": "Drink clean water.",
   "de": "Trink sauberes Wasser.",
+  "es": "Bebe agua limpia.",
   "moundang": "Mo zwə bii sãhe."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Garde tes vêtements propres.",
   "en": "Keep your clothes clean.",
   "de": "Halte deine Kleidung sauber.",
+  "es": "Mantén tu ropa limpia.",
   "moundang": "Mo gbə zyim ɓo ra bai 'namme."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Nettoie la maison.",
   "en": "Clean the house.",
   "de": "Putz das Haus.",
+  "es": "Limpia la casa.",
   "moundang": "Mo tah yaŋ."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Balaye la cour.",
   "en": "Sweep the yard.",
   "de": "Fege den Hof.",
+  "es": "Barre el patio.",
   "moundang": "Mo gbəə zahɓelle."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Jette les déchets dans une poubelle.",
   "en": "Throw the waste into a bin.",
   "de": "Wirf den Müll in einen Mülleimer.",
+  "es": "Tira la basura en un cubo.",
   "moundang": "Mo myãh zãa ge tə haale."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Garde les toilettes propres.",
   "en": "Keep the toilet clean.",
   "de": "Halte die Toilette sauber.",
+  "es": "Mantén limpios los servicios.",
   "moundang": "Mo gbə fahfal yaŋ ɓo bai 'namme."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Couvre bien les aliments.",
   "en": "Cover the food properly.",
   "de": "Deck die Lebensmittel gut ab.",
+  "es": "Cubre bien los alimentos.",
   "moundang": "Mo jiŋ fan tə farel pəsãhe."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "L'hygiène prévient les maladies.",
   "en": "Hygiene prevents diseases.",
   "de": "Hygiene beugt Krankheiten vor.",
+  "es": "La higiene previene las enfermedades.",
   "moundang": "Gban suu bai 'nahm a byak dəɓ kal syemme."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Le savon élimine les microbes.",
   "en": "Soap removes germs.",
   "de": "Seife entfernt Keime.",
+  "es": "El jabón elimina los microbios.",
   "moundang": "Təm vãhfan a ik reeree syemme."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "L'eau est essentielle à la vie.",
   "en": "Water is essential for life.",
   "de": "Wasser ist lebenswichtig.",
+  "es": "El agua es esencial para la vida.",
   "moundang": "Bii a gban cee."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Ne gaspille pas l'eau.",
   "en": "Do not waste water.",
   "de": "Verschwende kein Wasser.",
+  "es": "No desperdicies el agua.",
   "moundang": "Mo ɓeɓ bii ka."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Séchez-vous avec une serviette propre.",
   "en": "Dry yourself with a clean towel.",
   "de": "Trocknen Sie sich mit einem sauberen Handtuch ab.",
+  "es": "Séquense con una toalla limpia.",
   "moundang": "Zyim tah suu ɓii mo yea nə 'nahm ka."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Ouvre les fenêtres pour aérer la maison.",
   "en": "Open the windows to air out the house.",
   "de": "Öffne die Fenster, um das Haus zu lüften.",
+  "es": "Abre las ventanas para ventilar la casa.",
   "moundang": "Mo gbər zahtəwoora ka zyak mo danne."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Un environnement propre protège la santé.",
   "en": "A clean environment protects health.",
   "de": "Eine saubere Umgebung schützt die Gesundheit.",
+  "es": "Un entorno limpio protege la salud.",
   "moundang": "Cok ma bai 'nam a gbahjol mor jam suu."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "La propreté est une bonne habitude.",
   "en": "Cleanliness is a good habit.",
   "de": "Sauberkeit ist eine gute Gewohnheit.",
+  "es": "La limpieza es un buen hábito.",
   "moundang": "Bai 'yah 'nahm fan sãh yo."
  }
 ]

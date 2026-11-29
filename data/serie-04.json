@@ -4,6 +4,7 @@
   "fr": "Il est grand.",
   "en": "He is tall.",
   "de": "Er ist groß.",
+  "es": "Él es alto.",
   "moundang": "Ako pə lii."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Elle est grande.",
   "en": "She is tall.",
   "de": "Sie ist groß.",
+  "es": "Ella es alta.",
   "moundang": "Ako pə lii."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Il est petit.",
   "en": "He is short.",
   "de": "Er ist klein.",
+  "es": "Él es bajo.",
   "moundang": "Ako pə laŋni."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Elle est belle.",
   "en": "She is beautiful.",
   "de": "Sie ist schön.",
+  "es": "Ella es hermosa.",
   "moundang": "Ako ne coknən pəsãhe."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Il est beau.",
   "en": "He is handsome.",
   "de": "Er sieht gut aus.",
+  "es": "Él es guapo.",
   "moundang": "Ako nə coknən pəsãhe."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Elle est gentille.",
   "en": "She is kind.",
   "de": "Sie ist freundlich.",
+  "es": "Ella es amable.",
   "moundang": "Ako joŋ fan ne zahzyil faĩ."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Il est gentil.",
   "en": "He is kind.",
   "de": "Er ist freundlich.",
+  "es": "Él es amable.",
   "moundang": "Ako joŋ fan ne zahzyil faĩ."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Il est fort.",
   "en": "He is strong.",
   "de": "Er ist stark.",
+  "es": "Él es fuerte.",
   "moundang": "Ako pəswahe."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Elle est intelligente.",
   "en": "She is intelligent.",
   "de": "Sie ist intelligent.",
+  "es": "Ella es inteligente.",
   "moundang": "Ako ne fan tanne."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Il est courageux.",
   "en": "He is brave.",
   "de": "Er ist mutig.",
+  "es": "Él es valiente.",
   "moundang": "Ako ne zahzyil pəswahe."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Elle est polie.",
   "en": "She is polite.",
   "de": "Sie ist höflich.",
+  "es": "Ella es educada.",
   "moundang": "Ako ne tə'yak keesuu."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Il est travailleur.",
   "en": "He is hardworking.",
   "de": "Er ist fleißig.",
+  "es": "Él es trabajador.",
   "moundang": "Ako ne yeɓ pə jolle."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Elle est souriante.",
   "en": "She is cheerful.",
   "de": "Sie ist fröhlich.",
+  "es": "Ella es sonriente.",
   "moundang": "A 'yahko ree syak pəlli."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Il est calme.",
   "en": "He is calm.",
   "de": "Er ist ruhig.",
+  "es": "Él es tranquilo.",
   "moundang": "Ako ye dəɓ tə 'waa."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Elle est sérieuse.",
   "en": "She is serious.",
   "de": "Sie ist ernst.",
+  "es": "Ella es seria.",
   "moundang": "Ako ne ɓəəfoo sãhe."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Il parle bien.",
   "en": "He speaks well.",
   "de": "Er spricht gut.",
+  "es": "Él habla bien.",
   "moundang": "A faako ɓəə pesãhe."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Elle chante bien.",
   "en": "She sings well.",
   "de": "Sie singt gut.",
+  "es": "Ella canta bien.",
   "moundang": "A ɗəəko ləŋ pə'nyãhre."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Il court vite.",
   "en": "He runs fast.",
   "de": "Er rennt schnell.",
+  "es": "Él corre rápido.",
   "moundang": "A ɗuuko pəlii."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Elle est heureuse.",
   "en": "She is happy.",
   "de": "Sie ist glücklich.",
+  "es": "Ella está feliz.",
   "moundang": "A laako suu ah pə'nyãhre."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "C'est une bonne personne.",
   "en": "He/She is a good person.",
   "de": "Das ist ein guter Mensch.",
+  "es": "Es una buena persona.",
   "moundang": "Ako ye dəɓ sãhe."
  }
 ]

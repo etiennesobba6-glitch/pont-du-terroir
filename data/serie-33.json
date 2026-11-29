@@ -4,6 +4,7 @@
   "fr": "Le lion est un animal sauvage.",
   "en": "The lion is a wild animal.",
   "de": "Der Löwe ist ein wildes Tier.",
+  "es": "El león es un animal salvaje.",
   "moundang": "Ɓol sye fan cok yo."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "L'éléphant est très grand.",
   "en": "The elephant is very big.",
   "de": "Der Elefant ist sehr groß.",
+  "es": "El elefante es muy grande.",
   "moundang": "Bal a pə'mane."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "La girafe a un long cou.",
   "en": "The giraffe has a long neck.",
   "de": "Die Giraffe hat einen langen Hals.",
+  "es": "La jirafa tiene un cuello largo.",
   "moundang": "Manəəŋwəə̃ a ne sol pə wahe."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Le singe grimpe aux arbres.",
   "en": "The monkey climbs trees.",
   "de": "Der Affe klettert auf Bäume.",
+  "es": "El mono trepa a los árboles.",
   "moundang": "Kpĩŋ a yee tə kpuu."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "L'antilope court très vite.",
   "en": "The antelope runs very fast.",
   "de": "Die Antilope rennt sehr schnell.",
+  "es": "El antílope corre muy rápido.",
   "moundang": "Təsai a ɗuu pəlli."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Le crocodile vit dans l'eau.",
   "en": "The crocodile lives in the water.",
   "de": "Das Krokodil lebt im Wasser.",
+  "es": "El cocodrilo vive en el agua.",
   "moundang": "Syii a kaa pə bii."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "L'hippopotame est un animal puissant.",
   "en": "The hippopotamus is a powerful animal.",
   "de": "Das Nilpferd ist ein starkes Tier.",
+  "es": "El hipopótamo es un animal poderoso.",
   "moundang": "Zom a pə swahe."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Le serpent est long.",
   "en": "The snake is long.",
   "de": "Die Schlange ist lang.",
+  "es": "La serpiente es larga.",
   "moundang": "Soo a pə wahe."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "L'oiseau vole dans le ciel.",
   "en": "The bird flies in the sky.",
   "de": "Der Vogel fliegt am Himmel.",
+  "es": "El pájaro vuela en el cielo.",
   "moundang": "Juu a zoo səŋ."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Le poisson nage dans l'eau.",
   "en": "The fish swims in the water.",
   "de": "Der Fisch schwimmt im Wasser.",
+  "es": "El pez nada en el agua.",
   "moundang": "Syĩŋ a ee bii."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Le chien garde la maison.",
   "en": "The dog guards the house.",
   "de": "Der Hund bewacht das Haus.",
+  "es": "El perro cuida la casa.",
   "moundang": "Goo a byak yaŋ."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Le chat chasse les souris.",
   "en": "The cat hunts mice.",
   "de": "Die Katze jagt Mäuse.",
+  "es": "El gato caza ratones.",
   "moundang": "Min a nĩŋ gee."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Le cheval court rapidement.",
   "en": "The horse runs fast.",
   "de": "Das Pferd rennt schnell.",
+  "es": "El caballo corre rápido.",
   "moundang": "Pər a ɗuu nə swahe."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "L'âne transporte des charges.",
   "en": "The donkey carries loads.",
   "de": "Der Esel trägt Lasten.",
+  "es": "El burro lleva cargas.",
   "moundang": "Koro a ɓaŋ fanswaare."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Le lapin mange de l'herbe.",
   "en": "The rabbit eats grass.",
   "de": "Das Kaninchen frisst Gras.",
+  "es": "El conejo come hierba.",
   "moundang": "Coĩŋ a ren fãa."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Les abeilles produisent du miel.",
   "en": "Bees produce honey.",
   "de": "Bienen produzieren Honig.",
+  "es": "Las abejas producen miel.",
   "moundang": "Tənjwəə a kãn nəmi."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Les papillons sont magnifiques.",
   "en": "Butterflies are beautiful.",
   "de": "Schmetterlinge sind wunderschön.",
+  "es": "Las mariposas son magníficas.",
   "moundang": "Məəzuhuŋdahbəlo a kwan pəsãhe."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Les oiseaux chantent le matin.",
   "en": "Birds sing in the morning.",
   "de": "Vögel singen am Morgen.",
+  "es": "Los pájaros cantan por la mañana.",
   "moundang": "Juu a yeyee nə zah'nane'"
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Il faut protéger les animaux.",
   "en": "We must protect animals.",
   "de": "Wir müssen Tiere schützen.",
+  "es": "Hay que proteger a los animales.",
   "moundang": "A fii ka byak fanɓalle."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Chaque animal a son rôle dans la nature.",
   "en": "Every animal has its role in nature.",
   "de": "Jedes Tier hat seine Aufgabe in der Natur.",
+  "es": "Cada animal tiene su papel en la naturaleza.",
   "moundang": "Fanbal daŋ a nə yeɓ pə cok mai mo yea ko gŋ."
  }
 ]

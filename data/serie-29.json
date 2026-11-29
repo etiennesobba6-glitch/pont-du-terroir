@@ -4,6 +4,7 @@
   "fr": "Bonjour, une table pour deux, s'il vous plaît.",
   "en": "Hello, a table for two, please.",
   "de": "Guten Tag, einen Tisch für zwei, bitte.",
+  "es": "Buenas tardes, una mesa para dos, por favor.",
   "moundang": "Me haozah mo ɓe, farel mor zan gwaa, me lwaa no ɓe."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Voici le menu.",
   "en": "Here is the menu.",
   "de": "Hier ist die Speisekarte.",
+  "es": "Aquí tiene el menú.",
   "moundang": "Farel mai ru nə ako ra nyẽeno."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Que souhaitez-vous commander ?",
   "en": "What would you like to order?",
   "de": "Was möchten Sie bestellen?",
+  "es": "¿Qué desea pedir?",
   "moundang": "Mo 'yah fii fẽene?"
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Je voudrais du poulet grillé.",
   "en": "I would like grilled chicken.",
   "de": "Ich möchte gegrilltes Hähnchen.",
+  "es": "Quisiera pollo a la parrilla.",
   "moundang": "Me 'yah kãh ma cucwahe."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Je prendrai du poisson.",
   "en": "I will have fish.",
   "de": "Ich nehme Fisch.",
+  "es": "Tomaré pescado.",
   "moundang": "Me ga ɓaŋ syĩŋ."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Je voudrais un jus d'orange.",
   "en": "I would like an orange juice.",
   "de": "Ich möchte einen Orangensaft.",
+  "es": "Quisiera un jugo de naranja.",
   "moundang": "Me 'yah gbel oraŋze."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Sans sucre, s'il vous plaît.",
   "en": "Without sugar, please.",
   "de": "Ohne Zucker, bitte.",
+  "es": "Sin azúcar, por favor.",
   "moundang": "Mo yea ne təm jẽe ka, mo gak no ɓe."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Le repas est excellent.",
   "en": "The meal is excellent.",
   "de": "Das Essen ist ausgezeichnet.",
+  "es": "La comida es excelente.",
   "moundang": "Farel ah pə'nyãh pəlii."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Pouvez-vous apporter de l'eau ?",
   "en": "Can you bring some water?",
   "de": "Können Sie Wasser bringen?",
+  "es": "¿Puede traer agua?",
   "moundang": "Mo gak ge ne bii no ne?"
  },
  {
@@ -67,6 +76,7 @@
   "fr": "J'aimerais encore du pain.",
   "en": "I would like some more bread.",
   "de": "Ich hätte gern noch Brot.",
+  "es": "Quisiera un poco más de pan.",
   "moundang": "Me 'yah paiŋ faɗa."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "L'addition, s'il vous plaît.",
   "en": "The bill, please.",
   "de": "Die Rechnung, bitte.",
+  "es": "La cuenta, por favor.",
   "moundang": "Təɗee daŋ ah a joŋ suŋgu kəɗəne?"
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Puis-je payer par carte ?",
   "en": "May I pay by card?",
   "de": "Kann ich mit Karte bezahlen?",
+  "es": "¿Puedo pagar con tarjeta?",
   "moundang": "Me gak soo ne karte no ne?"
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Merci pour le service.",
   "en": "Thank you for the service.",
   "de": "Danke für den Service.",
+  "es": "Gracias por el servicio.",
   "moundang": "Soko mor yeɓ mai mo joŋ nyii me."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Le serveur est très aimable.",
   "en": "The waiter is very friendly.",
   "de": "Der Kellner ist sehr freundlich.",
+  "es": "El camarero es muy amable.",
   "moundang": "Pa wom farel a joŋ fan ne 'yahe."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Ce restaurant est propre.",
   "en": "This restaurant is clean.",
   "de": "Dieses Restaurant ist sauber.",
+  "es": "Este restaurante está limpio.",
   "moundang": "Cok re farel mai ka ne 'ɗam ya."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "La nourriture est fraîche.",
   "en": "The food is fresh.",
   "de": "Das Essen ist frisch.",
+  "es": "La comida está fresca.",
   "moundang": "Farel joŋ ɓo pə jol nyẽe ba."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Je reviendrai dans ce restaurant.",
   "en": "I will come back to this restaurant.",
   "de": "Ich werde wieder in dieses Restaurant kommen.",
+  "es": "Volveré a este restaurante.",
   "moundang": "Me jin ge pə cok re farel mai comki faɗa."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Bon appétit !",
   "en": "Enjoy your meal!",
   "de": "Guten Appetit!",
+  "es": "¡Buen provecho!",
   "moundang": "Mo 'yãh zah ɓo!"
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Passez une bonne soirée.",
   "en": "Have a nice evening.",
   "de": "Einen schönen Abend noch.",
+  "es": "Que pase una buena noche.",
   "moundang": "We kaa lil jam o."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Au revoir !",
   "en": "Goodbye!",
   "de": "Auf Wiedersehen!",
+  "es": "¡Adiós!",
   "moundang": "Me kal ɓe !"
  }
 ]

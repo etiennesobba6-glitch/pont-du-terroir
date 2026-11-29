@@ -4,6 +4,7 @@
   "fr": "J'ai soif.",
   "en": "I am thirsty.",
   "de": "Ich habe Durst.",
+  "es": "Tengo sed.",
   "moundang": "Koŋ bii i me ɓo."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Donne-moi de l'eau.",
   "en": "Give me some water.",
   "de": "Gib mir Wasser.",
+  "es": "Dame agua.",
   "moundang": "Mo nyii bii nyii me ɗao."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Bois lentement.",
   "en": "Drink slowly.",
   "de": "Trink langsam.",
+  "es": "Bebe despacio.",
   "moundang": "Mo zwə suu sak."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "L'eau est fraîche.",
   "en": "The water is cool.",
   "de": "Das Wasser ist kühl.",
+  "es": "El agua está fresca.",
   "moundang": "Bii ah pəwokki."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "L'eau est propre.",
   "en": "The water is clean.",
   "de": "Das Wasser ist sauber.",
+  "es": "El agua está limpia.",
   "moundang": "Bii zwan o."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Veux-tu du thé ?",
   "en": "Would you like some tea?",
   "de": "Möchtest du Tee?",
+  "es": "¿Quieres té?",
   "moundang": "Mo 'yah sai no ne?"
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Je préfère le café.",
   "en": "I prefer coffee.",
   "de": "Ich trinke lieber Kaffee.",
+  "es": "Prefiero el café.",
   "moundang": "Kay pəram kafe."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Bois tout ton verre.",
   "en": "Drink all your glass.",
   "de": "Trink dein ganzes Glas aus.",
+  "es": "Bébete todo el vaso.",
   "moundang": "Mo zwə ver ɓo təɗe'."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Ce jus est délicieux.",
   "en": "This juice is delicious.",
   "de": "Dieser Saft ist köstlich.",
+  "es": "Este jugo está delicioso.",
   "moundang": "Fan jẽe mai pə'nyãhre."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Le lait est bon.",
   "en": "The milk is good.",
   "de": "Die Milch ist gut.",
+  "es": "La leche está buena.",
   "moundang": "Wun pə'nyãhre."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Je ne bois pas d'alcool.",
   "en": "I do not drink alcohol.",
   "de": "Ich trinke keinen Alkohol.",
+  "es": "No bebo alcohol.",
   "moundang": "Me ka zwan yim ya."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Bois avec modération.",
   "en": "Drink in moderation.",
   "de": "Trink mit Maß.",
+  "es": "Bebe con moderación.",
   "moundang": "Mo zwə daidai ɓo to."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Cette eau est potable.",
   "en": "This water is safe to drink.",
   "de": "Dieses Wasser ist trinkbar.",
+  "es": "Esta agua es potable.",
   "moundang": "Bii mai bii zwan o."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Remplis la bouteille.",
   "en": "Fill the bottle.",
   "de": "Füll die Flasche.",
+  "es": "Llena la botella.",
   "moundang": "Mo baa gbel ahe."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "La tasse est vide.",
   "en": "The cup is empty.",
   "de": "Die Tasse ist leer.",
+  "es": "La taza está vacía.",
   "moundang": "Tasah ah a təkolle."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "La bouteille est pleine.",
   "en": "The bottle is full.",
   "de": "Die Flasche ist voll.",
+  "es": "La botella está llena.",
   "moundang": "Gbel ah baa ɓo caõ."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Verse-moi un peu d'eau.",
   "en": "Pour me some water.",
   "de": "Schenk mir etwas Wasser ein.",
+  "es": "Sírveme un poco de agua.",
   "moundang": "Mo rak bii nyii me njee ɗao."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Merci pour la boisson.",
   "en": "Thank you for the drink.",
   "de": "Danke für das Getränk.",
+  "es": "Gracias por la bebida.",
   "moundang": "Soko mo nyii fan zwan nyii me ɓe."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Santé !",
   "en": "Cheers!",
   "de": "Prost!",
+  "es": "¡Salud!",
   "moundang": "Jam suu."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Bois suffisamment d'eau chaque jour.",
   "en": "Drink enough water every day.",
   "de": "Trink jeden Tag genug Wasser.",
+  "es": "Bebe suficiente agua cada día.",
   "moundang": "Zah'nan daŋ mo zwə bii pəlli."
  }
 ]

@@ -4,6 +4,7 @@
   "fr": "Je vais en ville.",
   "en": "I am going to town.",
   "de": "Ich gehe in die Stadt.",
+  "es": "Voy a la ciudad.",
   "moundang": "Me ga kəsyil ɗao."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Je rentre à la maison.",
   "en": "I am going home.",
   "de": "Ich gehe nach Hause.",
+  "es": "Vuelvo a casa.",
   "moundang": "Me ga yaŋ o."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Viens avec moi.",
   "en": "Come with me.",
   "de": "Komm mit mir.",
+  "es": "Ven conmigo.",
   "moundang": "Mo ge nə me."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Allons ensemble.",
   "en": "Let's go together.",
   "de": "Gehen wir zusammen.",
+  "es": "Vamos juntos.",
   "moundang": "Na ge mor ki."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Marche doucement.",
   "en": "Walk slowly.",
   "de": "Geh langsam.",
+  "es": "Camina despacio.",
   "moundang": "Mo syee suu sak."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Marche plus vite.",
   "en": "Walk faster.",
   "de": "Geh schneller.",
+  "es": "Camina más rápido.",
   "moundang": "Mo ɓaŋ ɓalle."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Arrête-toi un instant.",
   "en": "Stop for a moment.",
   "de": "Bleib einen Moment stehen.",
+  "es": "Detente un momento.",
   "moundang": "Mo uu njee ɗao."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Attends-moi ici.",
   "en": "Wait for me here.",
   "de": "Warte hier auf mich.",
+  "es": "Espérame aquí.",
   "moundang": "Mo byak me nyẽe ko."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Je suis déjà arrivé.",
   "en": "I have already arrived.",
   "de": "Ich bin schon angekommen.",
+  "es": "Ya he llegado.",
   "moundang": "Me dai ɓe."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Nous sommes en route.",
   "en": "We are on our way.",
   "de": "Wir sind unterwegs.",
+  "es": "Estamos en camino.",
   "moundang": "Ru tə fahlii."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Le chemin est long.",
   "en": "The road is long.",
   "de": "Der Weg ist lang.",
+  "es": "El camino es largo.",
   "moundang": "Fahlii ah pə wahe."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Le chemin est court.",
   "en": "The road is short.",
   "de": "Der Weg ist kurz.",
+  "es": "El camino es corto.",
   "moundang": "Fahlii ah pə cõo."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Fais attention en traversant la route.",
   "en": "Be careful when crossing the road.",
   "de": "Pass beim Überqueren der Straße auf.",
+  "es": "Ten cuidado al cruzar la carretera.",
   "moundang": "Mo tə zəə fahli ɓe mo ẽe cok pəsãhe"
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Traverse au passage piéton.",
   "en": "Cross at the pedestrian crossing.",
   "de": "Überquere die Straße am Fußgängerüberweg.",
+  "es": "Cruza por el paso de peatones.",
   "moundang": "Mo zəə pə cok za ma zəə ne ɓalle."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Tourne à gauche.",
   "en": "Turn left.",
   "de": "Biege links ab.",
+  "es": "Gira a la izquierda.",
   "moundang": "Mo cak ne jolkələɓai."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Tourne à droite.",
   "en": "Turn right.",
   "de": "Biege rechts ab.",
+  "es": "Gira a la derecha.",
   "moundang": "Mo cak ne jokəlsãhe."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Continue tout droit.",
   "en": "Go straight ahead.",
   "de": "Geh geradeaus weiter.",
+  "es": "Sigue todo recto.",
   "moundang": "Mo ge jaŋjaŋ"
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Nous sommes presque arrivés.",
   "en": "We are almost there.",
   "de": "Wir sind fast da.",
+  "es": "Ya casi llegamos.",
   "moundang": "Ru tə dai cok o."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Le voyage s'est bien passé.",
   "en": "The journey went well.",
   "de": "Die Reise ist gut verlaufen.",
+  "es": "El viaje fue bien.",
   "moundang": "Fahlii gwəə syee pəsãh ɓe."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Bon voyage !",
   "en": "Have a good trip!",
   "de": "Gute Reise!",
+  "es": "¡Buen viaje!",
   "moundang": "Mo joŋ gwəə ne jam!"
  }
 ]

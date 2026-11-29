@@ -4,6 +4,7 @@
   "fr": "Cette fleur est rouge.",
   "en": "This flower is red.",
   "de": "Diese Blume ist rot.",
+  "es": "Esta flor es roja.",
   "moundang": "Faĩ fan mai a pə syẽ."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Le ciel est bleu.",
   "en": "The sky is blue.",
   "de": "Der Himmel ist blau.",
+  "es": "El cielo es azul.",
   "moundang": "Cok səŋ a pə kərãhmo."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "L'herbe est verte.",
   "en": "The grass is green.",
   "de": "Das Gras ist grün.",
+  "es": "La hierba es verde.",
   "moundang": "Fãa a pə bii goo əə."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Le lait est blanc.",
   "en": "The milk is white.",
   "de": "Die Milch ist weiß.",
+  "es": "La leche es blanca.",
   "moundang": "Wun a pə faĩ."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "La nuit est noire.",
   "en": "The night is black.",
   "de": "Die Nacht ist schwarz.",
+  "es": "La noche es negra.",
   "moundang": "Suŋ a pə fuu."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Cette banane est jaune.",
   "en": "This banana is yellow.",
   "de": "Diese Banane ist gelb.",
+  "es": "Este plátano es amarillo.",
   "moundang": "Kondoŋ mai a pə gbəə̃ maɗalle."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Cette orange est orange.",
   "en": "This orange is orange.",
   "de": "Diese Orange ist orange.",
+  "es": "Esta naranja es naranja.",
   "moundang": "Oraŋzyə mai a pə gbəə̃ ."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Le sac est marron.",
   "en": "The bag is brown.",
   "de": "Die Tasche ist braun.",
+  "es": "La bolsa es marrón.",
   "moundang": "Dah mai a pə bii gooro."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Le mur est gris.",
   "en": "The wall is grey.",
   "de": "Die Wand ist grau.",
+  "es": "La pared es gris.",
   "moundang": "Suu yaŋ a pə fuu it it."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Cette fleur est rose.",
   "en": "This flower is pink.",
   "de": "Diese Blume ist rosa.",
+  "es": "Esta flor es rosa.",
   "moundang": "Faĩ fan mai a pə roze."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "La table est ronde.",
   "en": "The table is round.",
   "de": "Der Tisch ist rund.",
+  "es": "La mesa es redonda.",
   "moundang": "Tabəl mai a cyãhrĩ."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Cette porte est carrée.",
   "en": "This door is square.",
   "de": "Diese Tür ist quadratisch.",
+  "es": "Esta puerta es cuadrada.",
   "moundang": "Zahfah mai a ne kare."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Le toit est triangulaire.",
   "en": "The roof is triangular.",
   "de": "Das Dach ist dreieckig.",
+  "es": "El techo es triangular.",
   "moundang": "Tal a ne fah kə'l'ah cam cam sai."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Cette boîte est rectangulaire.",
   "en": "This box is rectangular.",
   "de": "Diese Schachtel ist rechteckig.",
+  "es": "Esta caja es rectangular.",
   "moundang": "Gbel mai a ne fah kə'l'ah cam cam nai."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Le ballon est rond.",
   "en": "The ball is round.",
   "de": "Der Ball ist rund.",
+  "es": "El balón es redondo.",
   "moundang": "Baloŋ a gərləŋ."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "La règle est longue.",
   "en": "The ruler is long.",
   "de": "Das Lineal ist lang.",
+  "es": "La regla es larga.",
   "moundang": "Regəl a pə wahe."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Ce bâton est court.",
   "en": "This stick is short.",
   "de": "Dieser Stock ist kurz.",
+  "es": "Este palo es corto.",
   "moundang": "Kəndaŋ mai a pə cõo."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Ce livre est épais.",
   "en": "This book is thick.",
   "de": "Dieses Buch ist dick.",
+  "es": "Este libro es grueso.",
   "moundang": "Liivər mai a ne zahsyel pə yəkki."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Cette feuille est fine.",
   "en": "This sheet of paper is thin.",
   "de": "Dieses Blatt ist dünn.",
+  "es": "Esta hoja es fina.",
   "moundang": "Ɗerewol mai a pə gwahe."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Quelle est ta couleur préférée ?",
   "en": "What is your favorite color?",
   "de": "Was ist deine Lieblingsfarbe?",
+  "es": "¿Cuál es tu color favorito?",
   "moundang": "Bii fan ma 'yãh suu ɓo ako ye ma kẽne?"
  }
 ]

@@ -4,6 +4,7 @@
   "fr": "Excusez-moi, pouvez-vous m'aider ?",
   "en": "Excuse me, can you help me?",
   "de": "Entschuldigen Sie, können Sie mir helfen?",
+  "es": "Disculpe, ¿puede ayudarme?",
   "moundang": "Me joŋ bai keesuu ɗao, mo gak gbahjol ɓe no ne?"
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Où se trouve la mairie ?",
   "en": "Where is the town hall?",
   "de": "Wo ist das Rathaus?",
+  "es": "¿Dónde está el ayuntamiento?",
   "moundang": "Mẽri a kẽne?"
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Où est le marché ?",
   "en": "Where is the market?",
   "de": "Wo ist der Markt?",
+  "es": "¿Dónde está el mercado?",
   "moundang": "Luma a kẽne?"
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Où est l'hôpital ?",
   "en": "Where is the hospital?",
   "de": "Wo ist das Krankenhaus?",
+  "es": "¿Dónde está el hospital?",
   "moundang": "Lopital a kẽne?"
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Où est l'école ?",
   "en": "Where is the school?",
   "de": "Wo ist die Schule?",
+  "es": "¿Dónde está la escuela?",
   "moundang": "Lekwal a kẽne?"
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Allez tout droit.",
   "en": "Go straight ahead.",
   "de": "Gehen Sie geradeaus.",
+  "es": "Vaya todo recto.",
   "moundang": "Mo syee ge jaŋjaŋ."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Prenez la première rue à gauche.",
   "en": "Take the first street on the left.",
   "de": "Nehmen Sie die erste Straße links.",
+  "es": "Tome la primera calle a la izquierda.",
   "moundang": "Mo ɓaŋ fahlii ma cak ne jolkələbai."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "Prenez la deuxième rue à droite.",
   "en": "Take the second street on the right.",
   "de": "Nehmen Sie die zweite Straße rechts.",
+  "es": "Tome la segunda calle a la derecha.",
   "moundang": "Mo soɓ fahlii ma cak nə jolkəsãh vaŋno, mo ɓaŋ patə gwaa ahe."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "C'est près d'ici.",
   "en": "It is near here.",
   "de": "Es ist ganz in der Nähe.",
+  "es": "Está cerca de aquí.",
   "moundang": "A gwaari ne cok nyẽeko."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "C'est loin d'ici.",
   "en": "It is far from here.",
   "de": "Es ist weit von hier.",
+  "es": "Está lejos de aquí.",
   "moundang": "A pə ɗək ne cok nyẽeko."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "C'est en face de l'église.",
   "en": "It is opposite the church.",
   "de": "Es ist gegenüber der Kirche.",
+  "es": "Está frente a la iglesia.",
   "moundang": "A pel yaŋ Masəŋ jaŋjaŋ."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "C'est à côté de la banque.",
   "en": "It is next to the bank.",
   "de": "Es ist neben der Bank.",
+  "es": "Está al lado del banco.",
   "moundang": "A kah baŋkə."
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Traversez la route.",
   "en": "Cross the road.",
   "de": "Überqueren Sie die Straße.",
+  "es": "Cruce la carretera.",
   "moundang": "We zəə fahlii."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Continuez jusqu'au carrefour.",
   "en": "Continue to the crossroads.",
   "de": "Gehen Sie weiter bis zur Kreuzung.",
+  "es": "Continúe hasta el cruce.",
   "moundang": "Mo syee ge dai təwaŋga fahlii."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Tournez après le pont.",
   "en": "Turn after the bridge.",
   "de": "Biegen Sie hinter der Brücke ab.",
+  "es": "Gire después del puente.",
   "moundang": "Mo zəə poŋ ɓe ka mo cakke."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Vous ne pouvez pas le manquer.",
   "en": "You can't miss it.",
   "de": "Sie können es nicht verfehlen.",
+  "es": "No tiene pérdida.",
   "moundang": "Mo ka kaa bai lwaa ah ya."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Merci pour votre aide.",
   "en": "Thank you for your help.",
   "de": "Danke für Ihre Hilfe.",
+  "es": "Gracias por su ayuda.",
   "moundang": "Soko mor gbahjol ɓo."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Je suis arrivé grâce à vous.",
   "en": "I found my way thanks to you.",
   "de": "Dank Ihnen bin ich angekommen.",
+  "es": "Llegué gracias a usted.",
   "moundang": "Nənah ɓo ye me ge dai cokki."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Passez une bonne journée.",
   "en": "Have a nice day.",
   "de": "Einen schönen Tag noch.",
+  "es": "Que tenga un buen día.",
   "moundang": "Mo zok com jam."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Au revoir !",
   "en": "Goodbye!",
   "de": "Auf Wiedersehen!",
+  "es": "¡Adiós!",
   "moundang": "Na soo zyaŋ ba."
  }
 ]

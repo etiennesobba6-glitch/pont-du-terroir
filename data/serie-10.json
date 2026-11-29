@@ -4,6 +4,7 @@
   "fr": "Je porte une chemise.",
   "en": "I am wearing a shirt.",
   "de": "Ich trage ein Hemd.",
+  "es": "Llevo una camisa.",
   "moundang": "Me ɓoo mbəro buton ɓo."
  },
  {
@@ -11,6 +12,7 @@
   "fr": "Elle porte une robe.",
   "en": "She is wearing a dress.",
   "de": "Sie trägt ein Kleid.",
+  "es": "Ella lleva un vestido.",
   "moundang": "Ɓoo ko roɓ ɓo."
  },
  {
@@ -18,6 +20,7 @@
   "fr": "Il porte un pantalon.",
   "en": "He is wearing trousers.",
   "de": "Er trägt eine Hose.",
+  "es": "Él lleva pantalones.",
   "moundang": "Mãako sələə ɓo."
  },
  {
@@ -25,6 +28,7 @@
   "fr": "Mets tes chaussures.",
   "en": "Put on your shoes.",
   "de": "Zieh deine Schuhe an.",
+  "es": "Ponte los zapatos.",
   "moundang": "Mo mãa səɓalle."
  },
  {
@@ -32,6 +36,7 @@
   "fr": "Enlève ton manteau.",
   "en": "Take off your coat.",
   "de": "Zieh deinen Mantel aus.",
+  "es": "Quítate el abrigo.",
   "moundang": "Mo wəə mbəro cel ɓo ge lalle."
  },
  {
@@ -39,6 +44,7 @@
   "fr": "Ce vêtement est propre.",
   "en": "This clothing is clean.",
   "de": "Dieses Kleidungsstück ist sauber.",
+  "es": "Esta prenda está limpia.",
   "moundang": "Zyim mai ka ne 'nahm ya."
  },
  {
@@ -46,6 +52,7 @@
   "fr": "Ce vêtement est sale.",
   "en": "This clothing is dirty.",
   "de": "Dieses Kleidungsstück ist schmutzig.",
+  "es": "Esta prenda está sucia.",
   "moundang": "Zyim mai ii ɓo."
  },
  {
@@ -53,6 +60,7 @@
   "fr": "J'aime cette couleur.",
   "en": "I like this color.",
   "de": "Ich mag diese Farbe.",
+  "es": "Me gusta este color.",
   "moundang": "Me 'yah bii zyim maino."
  },
  {
@@ -60,6 +68,7 @@
   "fr": "Cette chemise me va bien.",
   "en": "This shirt fits me well.",
   "de": "Dieses Hemd steht mir gut.",
+  "es": "Esta camisa me queda bien.",
   "moundang": "Yerri mai a ga ne me pəsãhe."
  },
  {
@@ -67,6 +76,7 @@
   "fr": "Ces chaussures sont confortables.",
   "en": "These shoes are comfortable.",
   "de": "Diese Schuhe sind bequem.",
+  "es": "Estos zapatos son cómodos.",
   "moundang": "Səɓal mai a mãa pə'nyãhre."
  },
  {
@@ -74,6 +84,7 @@
   "fr": "Mon chapeau est neuf.",
   "en": "My hat is new.",
   "de": "Mein Hut ist neu.",
+  "es": "Mi sombrero es nuevo.",
   "moundang": "Njok ɓe a pəfuu."
  },
  {
@@ -81,6 +92,7 @@
   "fr": "Où est ma veste ?",
   "en": "Where is my jacket?",
   "de": "Wo ist meine Jacke?",
+  "es": "¿Dónde está mi chaqueta?",
   "moundang": "Vestə ɓe a kẽne?"
  },
  {
@@ -88,6 +100,7 @@
   "fr": "Il fait froid, couvre-toi.",
   "en": "It is cold, cover yourself.",
   "de": "Es ist kalt, zieh dich warm an.",
+  "es": "Hace frío, abrígate.",
   "moundang": "Cok pə wokki, mo rii fan wo suu."
  },
  {
@@ -95,6 +108,7 @@
   "fr": "Il fait chaud aujourd'hui.",
   "en": "It is hot today.",
   "de": "Es ist heute heiß.",
+  "es": "Hoy hace calor.",
   "moundang": "Cok ləə ɓo tə'nah ko."
  },
  {
@@ -102,6 +116,7 @@
   "fr": "Je vais laver mes vêtements.",
   "en": "I am going to wash my clothes.",
   "de": "Ich werde meine Kleidung waschen.",
+  "es": "Voy a lavar mi ropa.",
   "moundang": "Me ga vãh zyim ɓe."
  },
  {
@@ -109,6 +124,7 @@
   "fr": "Les vêtements sèchent au soleil.",
   "en": "The clothes are drying in the sun.",
   "de": "Die Kleidung trocknet in der Sonne.",
+  "es": "La ropa se seca al sol.",
   "moundang": "Zyim a yak ne come."
  },
  {
@@ -116,6 +132,7 @@
   "fr": "Cette taille me convient.",
   "en": "This size fits me.",
   "de": "Diese Größe passt mir.",
+  "es": "Esta talla me queda bien.",
   "moundang": "Lamba mai a ga ne me."
  },
  {
@@ -123,6 +140,7 @@
   "fr": "Je voudrais essayer ce pantalon.",
   "en": "I would like to try on these trousers.",
   "de": "Ich möchte diese Hose anprobieren.",
+  "es": "Quisiera probarme estos pantalones.",
   "moundang": "Me 'yah me lii sələə maino."
  },
  {
@@ -130,6 +148,7 @@
   "fr": "Cette robe est très belle.",
   "en": "This dress is very beautiful.",
   "de": "Dieses Kleid ist sehr schön.",
+  "es": "Este vestido es muy bonito.",
   "moundang": "Roɓ mai a pəsãh pəlii."
  },
  {
@@ -137,6 +156,7 @@
   "fr": "Habille-toi rapidement.",
   "en": "Get dressed quickly.",
   "de": "Zieh dich schnell an.",
+  "es": "Vístete rápido.",
   "moundang": "Mo ɓoo zyim gwaari."
  }
 ]
