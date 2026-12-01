@@ -5,7 +5,7 @@
   "en": "How was your day?",
   "de": "Wie war dein Tag?",
   "es": "¿Cómo fue tu día?",
-  "moundang": ""
+  "moundang": "Com ah syee ɗəne?"
  },
  {
   "id": "s48-02",
@@ -13,7 +13,7 @@
   "en": "My day went well.",
   "de": "Mein Tag war gut.",
   "es": "Mi día fue bien.",
-  "moundang": ""
+  "moundang": "Com ah syee nə me ɓe."
  },
  {
   "id": "s48-03",
@@ -21,7 +21,7 @@
   "en": "What did you do today?",
   "de": "Was hast du heute gemacht?",
   "es": "¿Qué hiciste hoy?",
-  "moundang": ""
+  "moundang": "Mo joŋ fẽe tə'nah ne?"
  },
  {
   "id": "s48-04",
@@ -29,7 +29,7 @@
   "en": "I went to the market.",
   "de": "Ich war auf dem Markt.",
   "es": "Fui al mercado.",
-  "moundang": ""
+  "moundang": "Me ge luma."
  },
  {
   "id": "s48-05",
@@ -37,7 +37,7 @@
   "en": "Did you sleep well?",
   "de": "Hast du gut geschlafen?",
   "es": "¿Dormiste bien?",
-  "moundang": ""
+  "moundang": "Mo nənəm pəsãh ɓe ne?"
  },
  {
   "id": "s48-06",
@@ -45,7 +45,7 @@
   "en": "Yes, I slept very well.",
   "de": "Ja, ich habe sehr gut geschlafen.",
   "es": "Sí, dormí muy bien.",
-  "moundang": ""
+  "moundang": "Awo. Me nənəm pəsãh pəlii."
  },
  {
   "id": "s48-07",
@@ -53,7 +53,7 @@
   "en": "What are you doing now?",
   "de": "Was machst du gerade?",
   "es": "¿Qué haces ahora?",
-  "moundang": ""
+  "moundang": "Mo tə joŋ fẽe pə jol ne?"
  },
  {
   "id": "s48-08",
@@ -61,7 +61,7 @@
   "en": "I am reading a book.",
   "de": "Ich lese ein Buch.",
   "es": "Estoy leyendo un libro.",
-  "moundang": ""
+  "moundang": "Me tə kee liivər"
  },
  {
   "id": "s48-09",
@@ -69,7 +69,7 @@
   "en": "Can you come and help me?",
   "de": "Kannst du kommen und mir helfen?",
   "es": "¿Puedes venir a ayudarme?",
-  "moundang": ""
+  "moundang": "Mo gak ge ka gbahjol ɓe no ne?"
  },
  {
   "id": "s48-10",
@@ -77,7 +77,7 @@
   "en": "Of course, I'm coming.",
   "de": "Natürlich, ich komme.",
   "es": "Claro, ya voy.",
-  "moundang": ""
+  "moundang": "Ka nə ɓə ki koo biŋ ya, me no ga ni."
  },
  {
   "id": "s48-11",
@@ -85,7 +85,7 @@
   "en": "Thank you for your help.",
   "de": "Danke für deine Hilfe.",
   "es": "Gracias por tu ayuda.",
-  "moundang": ""
+  "moundang": "Soko mor gbahjol ɓo."
  },
  {
   "id": "s48-12",
@@ -93,7 +93,7 @@
   "en": "It's my pleasure.",
   "de": "Gern geschehen.",
   "es": "Con mucho gusto.",
-  "moundang": ""
+  "moundang": "Nə laa pə'nãhre."
  },
  {
   "id": "s48-13",
@@ -101,7 +101,7 @@
   "en": "What time are we leaving?",
   "de": "Um wie viel Uhr fahren wir los?",
   "es": "¿A qué hora salimos?",
-  "moundang": ""
+  "moundang": "Na ga kal ne vãm kəɗəne?"
  },
  {
   "id": "s48-14",
@@ -109,7 +109,7 @@
   "en": "We will leave at nine o'clock.",
   "de": "Wir fahren um neun Uhr los.",
   "es": "Saldremos a las nueve.",
-  "moundang": ""
+  "moundang": "Na ga kal ne vãm doraŋ."
  },
  {
   "id": "s48-15",
@@ -117,7 +117,7 @@
   "en": "Take care of yourself.",
   "de": "Pass auf dich auf.",
   "es": "Cuídate.",
-  "moundang": ""
+  "moundang": "Mo əŋ̃ suu ɓo."
  },
  {
   "id": "s48-16",
@@ -125,7 +125,7 @@
   "en": "Have a nice day.",
   "de": "Hab einen schönen Tag.",
   "es": "Que pases un buen día.",
-  "moundang": ""
+  "moundang": "Mo kaa com jam o."
  },
  {
   "id": "s48-17",
@@ -133,7 +133,7 @@
   "en": "See you tomorrow, God willing.",
   "de": "Bis morgen, so Gott will.",
   "es": "Hasta mañana, si Dios quiere.",
-  "moundang": ""
+  "moundang": "Sai tə'nane, Masəŋ mo zyii ɓe."
  },
  {
   "id": "s48-18",
@@ -141,7 +141,7 @@
   "en": "Have a safe trip home.",
   "de": "Gute Heimreise.",
   "es": "Buen regreso a casa.",
-  "moundang": ""
+  "moundang": "Mo ge dai yaŋ nə jam."
  },
  {
   "id": "s48-19",
@@ -149,7 +149,7 @@
   "en": "Thank you for this conversation.",
   "de": "Danke für dieses Gespräch.",
   "es": "Gracias por esta conversación.",
-  "moundang": ""
+  "moundang": "Soko mor ɓəfaa man təgəə ki."
  },
  {
   "id": "s48-20",
@@ -157,6 +157,6 @@
   "en": "Goodbye and see you soon.",
   "de": "Auf Wiedersehen und bis bald.",
   "es": "Adiós y hasta pronto.",
-  "moundang": ""
+  "moundang": "Me kal ɓe, sai pel njee o."
  }
 ]

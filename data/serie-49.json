@@ -5,7 +5,7 @@
   "en": "What is your name?",
   "de": "Wie heißt du?",
   "es": "¿Cómo te llamas?",
-  "moundang": ""
+  "moundang": "A ɗiira mo ɗəne?"
  },
  {
   "id": "s49-02",
@@ -13,7 +13,7 @@
   "en": "How old are you?",
   "de": "Wie alt bist du?",
   "es": "¿Cuántos años tienes?",
-  "moundang": ""
+  "moundang": "Mo nə syii kəɗəne?"
  },
  {
   "id": "s49-03",
@@ -21,7 +21,7 @@
   "en": "Where do you live?",
   "de": "Wo wohnst du?",
   "es": "¿Dónde vives?",
-  "moundang": ""
+  "moundang": "Yaŋ ɓo kẽne?"
  },
  {
   "id": "s49-04",
@@ -29,7 +29,7 @@
   "en": "Where are you from?",
   "de": "Woher kommst du?",
   "es": "¿De dónde eres?",
-  "moundang": ""
+  "moundang": "Mo ur kẽe ge ne?"
  },
  {
   "id": "s49-05",
@@ -37,7 +37,7 @@
   "en": "What is your profession?",
   "de": "Was ist dein Beruf?",
   "es": "¿A qué te dedicas?",
-  "moundang": ""
+  "moundang": "Mo joŋ yeɓ fẽe ne?"
  },
  {
   "id": "s49-06",
@@ -45,7 +45,7 @@
   "en": "What time is it?",
   "de": "Wie spät ist es?",
   "es": "¿Qué hora es?",
-  "moundang": ""
+  "moundang": "Cok com kəɗəne?"
  },
  {
   "id": "s49-07",
@@ -53,7 +53,7 @@
   "en": "What day is it today?",
   "de": "Welcher Tag ist heute?",
   "es": "¿Qué día es hoy?",
-  "moundang": ""
+  "moundang": "Com fẽe ye tə'nah ne?"
  },
  {
   "id": "s49-08",
@@ -61,7 +61,7 @@
   "en": "What is today's date?",
   "de": "Welches Datum haben wir heute?",
   "es": "¿Cuál es la fecha de hoy?",
-  "moundang": ""
+  "moundang": "Na pə zah'nan ma kẽne?"
  },
  {
   "id": "s49-09",
@@ -69,7 +69,7 @@
   "en": "How much does it cost?",
   "de": "Wie viel kostet das?",
   "es": "¿Cuánto cuesta?",
-  "moundang": ""
+  "moundang": "Lee ah kəɗəne?"
  },
  {
   "id": "s49-10",
@@ -77,7 +77,7 @@
   "en": "May I help you?",
   "de": "Kann ich Ihnen helfen?",
   "es": "¿Puedo ayudarle?",
-  "moundang": ""
+  "moundang": "Me gak bgahjol ɓo no ne?"
  },
  {
   "id": "s49-11",
@@ -85,7 +85,7 @@
   "en": "Where are you going?",
   "de": "Wohin gehen Sie?",
   "es": "¿A dónde va?",
-  "moundang": ""
+  "moundang": "We ga kẽne?"
  },
  {
   "id": "s49-12",
@@ -93,7 +93,7 @@
   "en": "What are you looking for?",
   "de": "Was suchen Sie?",
   "es": "¿Qué busca?",
-  "moundang": ""
+  "moundang": "We kyeɓ fẽene?"
  },
  {
   "id": "s49-13",
@@ -101,7 +101,7 @@
   "en": "Can you repeat, please?",
   "de": "Können Sie das bitte wiederholen?",
   "es": "¿Puede repetir, por favor?",
-  "moundang": ""
+  "moundang": "Mo gak jin faa no ne?"
  },
  {
   "id": "s49-14",
@@ -109,7 +109,7 @@
   "en": "What does this word mean?",
   "de": "Was bedeutet dieses Wort?",
   "es": "¿Qué significa esta palabra?",
-  "moundang": ""
+  "moundang": "Syel ɓəfaa mai 'yah faa ɗəne?"
  },
  {
   "id": "s49-15",
@@ -117,7 +117,7 @@
   "en": "How do you say that in English?",
   "de": "Wie sagt man das auf Englisch?",
   "es": "¿Cómo se dice eso en inglés?",
-  "moundang": ""
+  "moundang": "A faara nə zah angəle ɗəne?"
  },
  {
   "id": "s49-16",
@@ -125,7 +125,7 @@
   "en": "How do you say that in French?",
   "de": "Wie sagt man das auf Französisch?",
   "es": "¿Cómo se dice eso en francés?",
-  "moundang": ""
+  "moundang": "A faara nə zah nasara ɗəne?"
  },
  {
   "id": "s49-17",
@@ -133,7 +133,7 @@
   "en": "Can you speak more slowly?",
   "de": "Können Sie bitte langsamer sprechen?",
   "es": "¿Puede hablar más despacio?",
-  "moundang": ""
+  "moundang": "Mo gak faa suu sak no ne?"
  },
  {
   "id": "s49-18",
@@ -141,7 +141,7 @@
   "en": "Have you understood?",
   "de": "Haben Sie verstanden?",
   "es": "¿Ha entendido?",
-  "moundang": ""
+  "moundang": "We laa ɓe ne?"
  },
  {
   "id": "s49-19",
@@ -149,7 +149,7 @@
   "en": "Yes, I have understood.",
   "de": "Ja, ich habe verstanden.",
   "es": "Sí, he entendido.",
-  "moundang": ""
+  "moundang": "Awo, me laa ɓe."
  },
  {
   "id": "s49-20",
@@ -157,6 +157,6 @@
   "en": "No, I have not understood.",
   "de": "Nein, ich habe nicht verstanden.",
   "es": "No, no he entendido.",
-  "moundang": ""
+  "moundang": "Ka, me laa ya."
  }
 ]

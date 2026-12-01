@@ -5,7 +5,7 @@
   "en": "I am happy.",
   "de": "Ich bin glücklich.",
   "es": "Estoy feliz.",
-  "moundang": ""
+  "moundang": "Me tə laapə'nyãhre."
  },
  {
   "id": "s41-02",
@@ -13,7 +13,7 @@
   "en": "I am sad.",
   "de": "Ich bin traurig.",
   "es": "Estoy triste.",
-  "moundang": ""
+  "moundang": "Me tə swaa ɓə."
  },
  {
   "id": "s41-03",
@@ -21,7 +21,7 @@
   "en": "I am worried.",
   "de": "Ich mache mir Sorgen.",
   "es": "Estoy preocupado.",
-  "moundang": ""
+  "moundang": "Me ne galle."
  },
  {
   "id": "s41-04",
@@ -29,7 +29,7 @@
   "en": "I am calm.",
   "de": "Ich bin ruhig.",
   "es": "Estoy tranquilo.",
-  "moundang": ""
+  "moundang": "Me kaa ɓo 'waa."
  },
  {
   "id": "s41-05",
@@ -37,7 +37,7 @@
   "en": "I am angry.",
   "de": "Ich bin wütend.",
   "es": "Estoy enfadado.",
-  "moundang": ""
+  "moundang": "Me nə zahzyil syenne."
  },
  {
   "id": "s41-06",
@@ -45,7 +45,7 @@
   "en": "I am afraid.",
   "de": "Ich habe Angst.",
   "es": "Tengo miedo.",
-  "moundang": ""
+  "moundang": "Gal tə ren me."
  },
  {
   "id": "s41-07",
@@ -53,7 +53,7 @@
   "en": "I am surprised.",
   "de": "Ich bin überrascht.",
   "es": "Estoy sorprendido.",
-  "moundang": ""
+  "moundang": "Me kaa ɓo gərĩŋ."
  },
  {
   "id": "s41-08",
@@ -61,7 +61,7 @@
   "en": "I am proud of you.",
   "de": "Ich bin stolz auf dich.",
   "es": "Estoy orgulloso de ti.",
-  "moundang": ""
+  "moundang": "Me laa ɓə ɓo ɓo pə'nãhre."
  },
  {
   "id": "s41-09",
@@ -69,7 +69,7 @@
   "en": "I love you.",
   "de": "Ich liebe dich.",
   "es": "Te quiero.",
-  "moundang": ""
+  "moundang": "Me tə 'yah mo."
  },
  {
   "id": "s41-10",
@@ -77,7 +77,7 @@
   "en": "Thank you for your affection.",
   "de": "Danke für deine Zuneigung.",
   "es": "Gracias por tu cariño.",
-  "moundang": ""
+  "moundang": "Soko mor 'yah ɓo"
  },
  {
   "id": "s41-11",
@@ -85,7 +85,7 @@
   "en": "Keep hope alive.",
   "de": "Verlier die Hoffnung nicht.",
   "es": "Mantén la esperanza.",
-  "moundang": ""
+  "moundang": "Mo kaa nə tə'yak kyaŋ fanne."
  },
  {
   "id": "s41-12",
@@ -93,7 +93,7 @@
   "en": "Do not lose heart.",
   "de": "Lass den Mut nicht sinken.",
   "es": "No te desanimes.",
-  "moundang": ""
+  "moundang": "Mo soɓ suu wok mo ka."
  },
  {
   "id": "s41-13",
@@ -101,7 +101,7 @@
   "en": "Everything will be fine.",
   "de": "Alles wird gut.",
   "es": "Todo irá bien.",
-  "moundang": ""
+  "moundang": "Fan daŋ ga ga no."
  },
  {
   "id": "s41-14",
@@ -109,7 +109,7 @@
   "en": "Trust in God.",
   "de": "Vertrau auf Gott.",
   "es": "Confía en Dios.",
-  "moundang": ""
+  "moundang": "Mo kan zahzyil ɓo tə Masəŋ."
  },
  {
   "id": "s41-15",
@@ -117,7 +117,7 @@
   "en": "Be brave!",
   "de": "Mut!",
   "es": "¡Ánimo!",
-  "moundang": ""
+  "moundang": "Mo uu pəswahe !"
  },
  {
   "id": "s41-16",
@@ -125,7 +125,7 @@
   "en": "I share your joy.",
   "de": "Ich teile deine Freude.",
   "es": "Comparto tu alegría.",
-  "moundang": ""
+  "moundang": "Me pəzyil laapə'nyãh ne mo."
  },
  {
   "id": "s41-17",
@@ -133,7 +133,7 @@
   "en": "I understand your sorrow.",
   "de": "Ich verstehe deinen Kummer.",
   "es": "Comprendo tu pena.",
-  "moundang": ""
+  "moundang": "Me tə gaɓ ma wol ɓo ɓe."
  },
  {
   "id": "s41-18",
@@ -141,7 +141,7 @@
   "en": "Smile, life is beautiful.",
   "de": "Lächle, das Leben ist schön.",
   "es": "Sonríe, la vida es bella.",
-  "moundang": ""
+  "moundang": "Mo ree syahke, cee a pə'nyãhre."
  },
  {
   "id": "s41-19",
@@ -149,7 +149,7 @@
   "en": "Thank you for your encouragement.",
   "de": "Danke für deine Ermutigung.",
   "es": "Gracias por tu aliento.",
-  "moundang": ""
+  "moundang": "Soko tə ɓə mai mo swaa me:"
  },
  {
   "id": "s41-20",
@@ -157,6 +157,6 @@
   "en": "May peace be with you.",
   "de": "Friede sei mit dir.",
   "es": "Que la paz sea contigo.",
-  "moundang": ""
+  "moundang": "Jam mo yea nə mo."
  }
 ]
